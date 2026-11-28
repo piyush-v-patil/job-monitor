@@ -323608,6 +323608,19 @@
    "title": "Lead Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4477634583"
   },
+  "the-billy-company:ab214465d321": {
+   "company": "The Billy Company",
+   "first_seen": "2026-11-28",
+   "location": "Newport Beach, CA, USA",
+   "posted_at": "2026-11-27",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Frontend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4495861404"
+  },
   "the-bluebird-group:8e38e8f5e88d": {
    "checked_at": "2026-11-27",
    "closed_at": "2026-11-27",
@@ -336532,6 +336545,18 @@
    "tier": "intern",
    "title": "Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4478705794"
+  },
+  "trinzic:2cbcfc6285c7": {
+   "company": "Trinzic",
+   "first_seen": "2026-11-28",
+   "location": "Beavercreek, OH",
+   "posted_at": "2026-11-19",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Junior Software Engineer",
+   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Beavercreek-Ohio/Junior-Software-Engineer_R3001689"
   },
   "trinzic:7210268244d3": {
    "company": "Trinzic",
@@ -361615,7 +361640,7 @@
   },
   "Databricks": {
    "best": 928,
-   "last": 889,
+   "last": 888,
    "last_ok": "2026-11-28"
   },
   "Datadog": {
@@ -361655,12 +361680,12 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 369,
+   "last": 371,
    "last_ok": "2026-11-28"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 108,
+   "last": 109,
    "last_ok": "2026-11-28"
   },
   "Emerson Electric": {
@@ -361775,7 +361800,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 377,
+   "last": 123,
    "last_ok": "2026-11-28"
   },
   "Lyft": {
@@ -361855,7 +361880,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 360,
+   "last": 359,
    "last_ok": "2026-11-28"
   },
   "OpenAI": {
@@ -361940,7 +361965,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 294,
+   "last": 297,
    "last_ok": "2026-11-28"
   },
   "Scale AI": {
@@ -361955,7 +361980,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1687,
+   "last": 1683,
    "last_ok": "2026-11-28"
   },
   "Snowflake": {
@@ -362057,12 +362082,12 @@
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 74,
+   "last": 71,
    "last_ok": "2026-11-28"
   },
   "Waymo": {
    "best": 382,
-   "last": 352,
+   "last": 354,
    "last_ok": "2026-11-28"
   },
   "Webflow": {
@@ -362081,6 +362106,6 @@
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-11-28T12:13:43Z",
+ "updated": "2026-11-28T17:06:02Z",
  "version": 1
 }
