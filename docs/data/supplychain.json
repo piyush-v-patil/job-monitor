@@ -56230,6 +56230,19 @@
    "title": "Production Control Planner",
    "url": "https://www.linkedin.com/jobs/view/4493818477"
   },
+  "fpc-of-savannah:64c11a56c915": {
+   "company": "FPC of Savannah",
+   "first_seen": "2026-11-28",
+   "location": "Scranton, PA, USA",
+   "posted_at": "2026-11-28",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Production Planner",
+   "url": "https://www.linkedin.com/jobs/view/4496046438"
+  },
   "fpc-of-savannah:8b5934e30b75": {
    "company": "FPC of Savannah",
    "first_seen": "2026-11-11",
@@ -131472,6 +131485,20 @@
    "title": "Supplier Development Engineer, Materials & Metals (Starship)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8815035002?gh_jid=8815035002"
   },
+  "spacex:ecacd00d58d5": {
+   "company": "SpaceX",
+   "employer_url": "https://boards.greenhouse.io/spacex/jobs/8696459002?gh_jid=8696459002",
+   "first_seen": "2026-11-28",
+   "location": "Bastrop, TX, USA",
+   "posted_at": "2026-11-28",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Supply Chain Planner (SpaceXSI)",
+   "url": "https://www.linkedin.com/jobs/view/4452623624"
+  },
   "spacex:ef87ec70ee53": {
    "company": "SpaceX",
    "first_seen": "2026-09-22",
@@ -146774,6 +146801,18 @@
    "title": "Distribution Associate - Logistics",
    "url": "https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Springdale-AR-Terminal-Office---Springdale-Arkansas/Distribution-Associate---Logistics_R0495594-2"
   },
+  "tyson-foods:6c4e227020e9": {
+   "company": "Tyson Foods",
+   "first_seen": "2026-11-28",
+   "location": "Finney County DC - Holcomb, Kansas",
+   "posted_at": "2026-11-24",
+   "role": "logistics",
+   "source": "workday",
+   "status": "new",
+   "tier": "manager",
+   "title": "Warehousing Supervisor - Logistics (D Shift) | Finney County DC",
+   "url": "https://tysonfoods.wd5.myworkdayjobs.com/en-US/TSN/job/Finney-County-DC---Holcomb-Kansas/Warehousing-Supervisor---Logistics--D-Shift----Finney-County-DC_R0496766-2"
+  },
   "tyson-foods:889140baa9b0": {
    "checked_at": "2026-11-24",
    "company": "Tyson Foods",
@@ -161990,8 +162029,8 @@
   },
   "Abbott": {
    "best": 535,
-   "last": 0,
-   "last_ok": "2026-11-27"
+   "last": 174,
+   "last_ok": "2026-11-28"
   },
   "Airbnb": {
    "best": 217,
@@ -162020,17 +162059,17 @@
   },
   "Becton Dickinson": {
    "best": 341,
-   "last": 68,
+   "last": 0,
    "last_ok": "2026-11-28"
   },
   "Boeing": {
    "best": 326,
-   "last": 137,
+   "last": 0,
    "last_ok": "2026-11-28"
   },
   "CVS Health": {
    "best": 356,
-   "last": 0,
+   "last": 100,
    "last_ok": "2026-11-28"
   },
   "Carvana": {
@@ -162045,7 +162084,7 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 888,
+   "last": 889,
    "last_ok": "2026-11-28"
   },
   "DoorDash": {
@@ -162075,8 +162114,8 @@
   },
   "General Mills": {
    "best": 251,
-   "last": 0,
-   "last_ok": "2026-11-26"
+   "last": 47,
+   "last_ok": "2026-11-28"
   },
   "Glossier": {
    "best": 29,
@@ -162095,7 +162134,7 @@
   },
   "Illumina": {
    "best": 127,
-   "last": 9,
+   "last": 16,
    "last_ok": "2026-11-28"
   },
   "Instacart": {
@@ -162105,12 +162144,12 @@
   },
   "Land O'Lakes": {
    "best": 138,
-   "last": 1,
+   "last": 0,
    "last_ok": "2026-11-28"
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 18,
+   "last": 92,
    "last_ok": "2026-11-28"
   },
   "Liquid Death": {
@@ -162150,7 +162189,7 @@
   },
   "Nike": {
    "best": 182,
-   "last": 0,
+   "last": 2,
    "last_ok": "2026-11-28"
   },
   "Nuro": {
@@ -162160,7 +162199,7 @@
   },
   "Nvidia": {
    "best": 310,
-   "last": 0,
+   "last": 28,
    "last_ok": "2026-11-28"
   },
   "Olipop": {
@@ -162190,12 +162229,12 @@
   },
   "Pinterest": {
    "best": 188,
-   "last": 165,
+   "last": 164,
    "last_ok": "2026-11-28"
   },
   "Samsara": {
    "best": 340,
-   "last": 297,
+   "last": 299,
    "last_ok": "2026-11-28"
   },
   "Saronic": {
@@ -162215,12 +162254,12 @@
   },
   "Stryker": {
    "best": 420,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-11-28"
   },
   "Target": {
    "best": 445,
-   "last": 0,
+   "last": 28,
    "last_ok": "2026-11-28"
   },
   "Thrive Market": {
@@ -162230,7 +162269,7 @@
   },
   "Tyson Foods": {
    "best": 144,
-   "last": 0,
+   "last": 14,
    "last_ok": "2026-11-28"
   },
   "Unilever": {
@@ -162255,10 +162294,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 4,
+   "last": 11,
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-11-28T18:03:10Z",
+ "updated": "2026-11-28T23:40:26Z",
  "version": 1
 }
