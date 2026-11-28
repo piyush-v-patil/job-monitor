@@ -21522,6 +21522,19 @@
    "url": "https://www.amazon.jobs/en/jobs/10609889/software-dev-engineer-iii-amazon-opensearch",
    "yoe": 5
   },
+  "amazon:7a7391566ca9": {
+   "company": "Amazon",
+   "first_seen": "2026-11-28",
+   "location": "Seattle, WA, USA",
+   "posted_at": "2026-11-28",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Data Engineer I, SPIV Data Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4496018773"
+  },
   "amazon:7a833ecccd31": {
    "company": "Amazon",
    "employer_url": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
@@ -63458,6 +63471,18 @@
    "tier": "experienced",
    "title": "COBOL Software Developer",
    "url": "https://aoins.wd5.myworkdayjobs.com/en-US/AutoOwners/job/Lansing-MI/COBOL-Software-Developer_R_14568"
+  },
+  "auto-owners-insurance:815b5dda9cb8": {
+   "company": "Auto-Owners Insurance",
+   "first_seen": "2026-11-28",
+   "location": "Lansing, MI",
+   "posted_at": "2026-11-16",
+   "role": "security",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "IT Security Engineer",
+   "url": "https://aoins.wd5.myworkdayjobs.com/en-US/AutoOwners/job/Lansing-MI/IT-Security-Analyst_R_4464"
   },
   "auto-owners-insurance:8567eec5dc77": {
    "company": "Auto-Owners Insurance",
@@ -320544,6 +320569,20 @@
    "title": "Software Engineer (Early Career)",
    "url": "https://www.linkedin.com/jobs/view/4479871994"
   },
+  "tech-ladies:3715787cb023": {
+   "company": "Tech Ladies®",
+   "first_seen": "2026-11-28",
+   "location": "Santa Ana, CA, USA",
+   "posted_at": "2026-11-26",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4495017905",
+   "workplace": "Remote"
+  },
   "tech-ladies:4fab97b6f275": {
    "company": "Tech Ladies®",
    "first_seen": "2026-10-30",
@@ -361504,7 +361543,7 @@
   },
   "American Express": {
    "best": 500,
-   "last": 362,
+   "last": 356,
    "last_ok": "2026-11-28"
   },
   "Anduril": {
@@ -361549,8 +361588,8 @@
   },
   "Auto-Owners Insurance": {
    "best": 105,
-   "last": 0,
-   "last_ok": "2026-11-16"
+   "last": 105,
+   "last_ok": "2026-11-28"
   },
   "Berkshire Hathaway Energy": {
    "best": 184,
@@ -361640,7 +361679,7 @@
   },
   "Databricks": {
    "best": 928,
-   "last": 888,
+   "last": 889,
    "last_ok": "2026-11-28"
   },
   "Datadog": {
@@ -361680,7 +361719,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 371,
+   "last": 376,
    "last_ok": "2026-11-28"
   },
   "ElevenLabs": {
@@ -361715,7 +361754,7 @@
   },
   "Flexport": {
    "best": 213,
-   "last": 209,
+   "last": 207,
    "last_ok": "2026-11-28"
   },
   "GM Financial": {
@@ -361780,7 +361819,7 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 402,
+   "last": 403,
    "last_ok": "2026-11-28"
   },
   "Komodo Health": {
@@ -361800,7 +361839,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 123,
+   "last": 77,
    "last_ok": "2026-11-28"
   },
   "Lyft": {
@@ -361880,7 +361919,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 359,
+   "last": 360,
    "last_ok": "2026-11-28"
   },
   "OpenAI": {
@@ -361920,7 +361959,7 @@
   },
   "Pinterest": {
    "best": 225,
-   "last": 165,
+   "last": 164,
    "last_ok": "2026-11-28"
   },
   "Plaid": {
@@ -361965,7 +362004,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 297,
+   "last": 299,
    "last_ok": "2026-11-28"
   },
   "Scale AI": {
@@ -361980,7 +362019,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1683,
+   "last": 1673,
    "last_ok": "2026-11-28"
   },
   "Snowflake": {
@@ -362031,8 +362070,8 @@
   },
   "The Walt Disney Company": {
    "best": 168,
-   "last": 0,
-   "last_ok": "2026-11-23"
+   "last": 100,
+   "last_ok": "2026-11-28"
   },
   "Trimble": {
    "best": 158,
@@ -362082,7 +362121,7 @@
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 71,
+   "last": 66,
    "last_ok": "2026-11-28"
   },
   "Waymo": {
@@ -362106,6 +362145,6 @@
    "last_ok": "2026-11-28"
   }
  },
- "updated": "2026-11-28T21:12:36Z",
+ "updated": "2026-11-28T23:52:20Z",
  "version": 1
 }
