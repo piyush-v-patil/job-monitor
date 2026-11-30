@@ -21006,6 +21006,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10603510/sde-ii-catalog-system-services-spcl",
    "yoe": 1
   },
+  "amazon:708b5219e1c2": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-11-26",
+   "role": "fullstack",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10610609/full-stack-software-engineer-aws-data-center-engineering",
+   "yoe": 4
+  },
   "amazon:70a1a4365803": {
    "company": "Amazon",
    "department": "Software Development",
@@ -30643,6 +30658,21 @@
    "tier": "experienced",
    "title": "Software Development Engineer II, Drift Defender",
    "url": "https://www.amazon.jobs/en/jobs/10604346/software-development-engineer-ii-drift-defender",
+   "yoe": 1
+  },
+  "amazon:f31912631e47": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "Bellevue, Washington, USA",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, Frontier AI - Data Tranformation",
+   "url": "https://www.amazon.jobs/en/jobs/10616189/software-development-engineer-ii-frontier-ai-data-tranformation",
    "yoe": 1
   },
   "amazon:f35c38b0654b": {
@@ -363284,7 +363314,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 771,
+   "last": 770,
    "last_ok": "2026-11-30"
   },
   "Suno": {
@@ -363385,6 +363415,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-11-30T00:38:09Z",
+ "updated": "2026-11-30T02:52:40Z",
  "version": 1
 }
