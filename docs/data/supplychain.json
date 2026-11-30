@@ -11641,6 +11641,18 @@
    "title": "Operations & Logistics Associate",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5025316007?gh_jid=5025316007"
   },
+  "anduril:78670e3e2679": {
+   "company": "Anduril",
+   "first_seen": "2026-11-30",
+   "location": "Quincy, Massachusetts, United States",
+   "posted_at": "2026-11-29",
+   "role": "logistics",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "manager",
+   "title": "Export Logistics Manager",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5311317007?gh_jid=5311317007"
+  },
   "anduril:79213441c961": {
    "company": "Anduril",
    "first_seen": "2026-10-02",
@@ -129026,6 +129038,19 @@
    "title": "Logistics Analyst",
    "url": "https://www.linkedin.com/jobs/view/4469764601"
   },
+  "sotalent:a619e6520d74": {
+   "company": "SoTalent",
+   "first_seen": "2026-11-30",
+   "location": "Torrance, CA, USA",
+   "posted_at": "2026-11-29",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Senior Supply Planning Analyst",
+   "url": "https://www.linkedin.com/jobs/view/4494270806"
+  },
   "sotalent:b9be8f53dcef": {
    "checked_at": "2026-11-29",
    "closed_at": "2026-11-29",
@@ -159258,6 +159283,19 @@
    "title": "Inventory Planning Analyst",
    "url": "https://www.linkedin.com/jobs/view/4486957081"
   },
+  "westlake-pipe-fittings:223f2e792970": {
+   "company": "Westlake Pipe & Fittings",
+   "first_seen": "2026-11-30",
+   "location": "Houston, TX, USA",
+   "posted_at": "2026-11-30",
+   "role": "inventory",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Inventory Planning Analyst, Pipe & Fittings Manufacturer (Houston, TX)",
+   "url": "https://www.linkedin.com/jobs/view/4495696617"
+  },
   "westlake-pipe-fittings:47d594e59845": {
    "checked_at": "2026-11-25",
    "company": "Westlake Pipe & Fittings",
@@ -162673,37 +162711,37 @@
   "AMD": {
    "best": 600,
    "last": 600,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Abbott": {
    "best": 535,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Airbnb": {
    "best": 217,
-   "last": 200,
-   "last_ok": "2026-11-29"
+   "last": 199,
+   "last_ok": "2026-11-30"
   },
   "Amazon": {
    "best": 74,
    "last": 72,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Anduril": {
    "best": 2640,
    "last": 2598,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Applied Materials": {
    "best": 470,
-   "last": 0,
-   "last_ok": "2026-11-29"
+   "last": 86,
+   "last_ok": "2026-11-30"
   },
   "Astranis": {
    "best": 189,
    "last": 163,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Becton Dickinson": {
    "best": 341,
@@ -162712,53 +162750,53 @@
   },
   "Boeing": {
    "best": 326,
-   "last": 0,
-   "last_ok": "2026-11-28"
+   "last": 17,
+   "last_ok": "2026-11-30"
   },
   "CVS Health": {
    "best": 356,
-   "last": 136,
-   "last_ok": "2026-11-29"
+   "last": 110,
+   "last_ok": "2026-11-30"
   },
   "Carvana": {
    "best": 1843,
    "last": 1552,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Coinbase": {
    "best": 286,
    "last": 257,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Databricks": {
    "best": 929,
-   "last": 889,
-   "last_ok": "2026-11-29"
+   "last": 888,
+   "last_ok": "2026-11-30"
   },
   "DoorDash": {
    "best": 468,
    "last": 401,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Duolingo": {
    "best": 89,
    "last": 54,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Faire": {
    "best": 82,
    "last": 71,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Flexport": {
    "best": 214,
    "last": 207,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Formlabs": {
    "best": 283,
    "last": 283,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "General Mills": {
    "best": 251,
@@ -162768,152 +162806,152 @@
   "Glossier": {
    "best": 29,
    "last": 16,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Google": {
    "best": 205,
    "last": 184,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Gusto": {
    "best": 104,
-   "last": 85,
-   "last_ok": "2026-11-29"
+   "last": 86,
+   "last_ok": "2026-11-30"
   },
   "Illumina": {
    "best": 127,
-   "last": 16,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Instacart": {
    "best": 131,
    "last": 97,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Land O'Lakes": {
    "best": 138,
-   "last": 0,
-   "last_ok": "2026-11-28"
+   "last": 3,
+   "last_ok": "2026-11-30"
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 111,
-   "last_ok": "2026-11-29"
+   "last": 86,
+   "last_ok": "2026-11-30"
   },
   "Liquid Death": {
    "best": 3,
    "last": 2,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Lucid Motors": {
    "best": 521,
    "last": 518,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Lyft": {
    "best": 196,
    "last": 143,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Medtronic": {
    "best": 451,
-   "last": 0,
-   "last_ok": "2026-11-28"
+   "last": 96,
+   "last_ok": "2026-11-30"
   },
   "Micron": {
    "best": 324,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Misfits Market": {
    "best": 96,
    "last": 43,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Mondelez": {
    "best": 470,
-   "last": 451,
-   "last_ok": "2026-11-29"
+   "last": 445,
+   "last_ok": "2026-11-30"
   },
   "Nike": {
    "best": 182,
-   "last": 26,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Nuro": {
    "best": 111,
    "last": 107,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Nvidia": {
    "best": 310,
-   "last": 47,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Olipop": {
    "best": 15,
    "last": 15,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "OpenAI": {
    "best": 877,
-   "last": 877,
-   "last_ok": "2026-11-29"
+   "last": 875,
+   "last_ok": "2026-11-30"
   },
   "Oura": {
    "best": 111,
    "last": 99,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Peloton": {
    "best": 61,
    "last": 40,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "PepsiCo": {
    "best": 319,
-   "last": 192,
-   "last_ok": "2026-11-29"
+   "last": 183,
+   "last_ok": "2026-11-30"
   },
   "Pinterest": {
    "best": 188,
    "last": 164,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Samsara": {
    "best": 340,
-   "last": 311,
-   "last_ok": "2026-11-29"
+   "last": 312,
+   "last_ok": "2026-11-30"
   },
   "Saronic": {
    "best": 312,
    "last": 312,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "SpaceX": {
-   "best": 2913,
-   "last": 2892,
-   "last_ok": "2026-11-29"
+   "best": 2939,
+   "last": 2939,
+   "last_ok": "2026-11-30"
   },
   "Stripe": {
    "best": 794,
-   "last": 771,
-   "last_ok": "2026-11-29"
+   "last": 769,
+   "last_ok": "2026-11-30"
   },
   "Stryker": {
    "best": 420,
-   "last": 0,
-   "last_ok": "2026-11-29"
+   "last": 10,
+   "last_ok": "2026-11-30"
   },
   "Target": {
    "best": 445,
-   "last": 3,
+   "last": 0,
    "last_ok": "2026-11-29"
   },
   "Thrive Market": {
    "best": 20,
    "last": 18,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Tyson Foods": {
    "best": 144,
@@ -162928,24 +162966,24 @@
   "Verkada": {
    "best": 354,
    "last": 349,
-   "last_ok": "2026-11-29"
+   "last_ok": "2026-11-30"
   },
   "Walmart Global Tech": {
    "best": 268,
-   "last": 236,
-   "last_ok": "2026-11-29"
+   "last": 223,
+   "last_ok": "2026-11-30"
   },
   "Waymo": {
    "best": 381,
-   "last": 352,
-   "last_ok": "2026-11-29"
+   "last": 351,
+   "last_ok": "2026-11-30"
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 111,
-   "last_ok": "2026-11-29"
+   "last": 11,
+   "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-11-29T22:36:14Z",
+ "updated": "2026-11-30T06:41:40Z",
  "version": 1
 }
