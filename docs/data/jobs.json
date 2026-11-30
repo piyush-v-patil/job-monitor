@@ -15885,6 +15885,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10604939/software-development-engineer-audible-ai-voice-production",
    "yoe": 3
   },
+  "amazon:285062fbd1df": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-11-30",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, AWS Identity",
+   "url": "https://www.amazon.jobs/en/jobs/10610531/software-development-engineer-aws-identity",
+   "yoe": 3
+  },
   "amazon:28cd54f5c983": {
    "company": "Amazon",
    "department": "Software Development",
@@ -163016,6 +163031,17 @@
    "title": "Software Engineer III, Full Stack",
    "url": "https://www.google.com/about/careers/applications/jobs/results/97812573251871430-software-engineer-iii-full-stack"
   },
+  "google:0424ac626a36": {
+   "company": "Google",
+   "first_seen": "2026-11-30",
+   "location": "Boulder, CO, USA",
+   "role": "fullstack",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, Full Stack",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/100657851378082502-software-engineer-iii-full-stack"
+  },
   "google:05128ea8d97e": {
    "company": "Google",
    "first_seen": "2026-09-18",
@@ -163129,6 +163155,17 @@
    "tier": "experienced",
    "title": "Software Engineer, Automatic Prompt Optimization, AI Answers Quality",
    "url": "https://www.google.com/about/careers/applications/jobs/results/85710013347046086-software-engineer-automatic-prompt-optimization-ai-answers-quality"
+  },
+  "google:08d8cb6f864e": {
+   "company": "Google",
+   "first_seen": "2026-11-30",
+   "location": "Kirkland, WA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer IV, Generative AI, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/103864714479444678-forward-deployed-engineer-iv-generative-ai-google-cloud"
   },
   "google:09308c2ba5f5": {
    "company": "Google",
@@ -164983,6 +165020,17 @@
    "tier": "experienced",
    "title": "Software Engineer III, Engineering Productivity, Google Cloud Platforms",
    "url": "https://www.google.com/about/careers/applications/jobs/results/123462034191721158-software-engineer-iii-engineering-productivity-google-cloud-platforms"
+  },
+  "google:45a6479da563": {
+   "company": "Google",
+   "first_seen": "2026-11-30",
+   "location": "Raleigh, NC, USA; Durham, NC, USA",
+   "role": "devops-sre",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, Site Reliability Engineering",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/143919373323510470-software-engineer-iii-site-reliability-engineering"
   },
   "google:45aa912693d7": {
    "company": "Google",
@@ -168672,6 +168720,17 @@
    "tier": "experienced",
    "title": "Software Engineer III, Cloud Service Mesh",
    "url": "https://www.google.com/about/careers/applications/jobs/results/105769135459181254-software-engineer-iii-cloud-service-mesh"
+  },
+  "google:c6dd6213f159": {
+   "company": "Google",
+   "first_seen": "2026-11-30",
+   "location": "Pittsburgh, PA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer III, Generative AI, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/139846782254228166-forward-deployed-engineer-iii-generative-ai-google-cloud"
   },
   "google:c8bf8e63e33c": {
    "company": "Google",
@@ -260672,6 +260731,21 @@
    "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
    "url": "https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9"
   },
+  "perplexity:2b568f169409": {
+   "comp": "$250K – $405K • Offers Equity",
+   "company": "Perplexity",
+   "department": "AI Research & Systems",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/a095d600-f2a8-456b-bfc5-a6767be0a90b"
+  },
   "perplexity:311f62ac820e": {
    "comp": "$250K – $405K • Offers Equity",
    "company": "Perplexity",
@@ -261006,6 +261080,22 @@
    "url": "https://jobs.ashbyhq.com/perplexity/fcb4cc78-d4bd-4489-8756-7d39e755ac76",
    "yoe": 3
   },
+  "perplexity:5e2b5efb77d3": {
+   "comp": "$220K – $405K • Offers Equity",
+   "company": "Perplexity",
+   "department": "AI Research & Systems",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Member of Technical Staff (Software Engineer, Training Infrastructure)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/ec527647-fa98-4a40-bd7b-531daceab188",
+   "yoe": 2
+  },
   "perplexity:5f57c351a030": {
    "comp": "$200K – $350K",
    "company": "Perplexity",
@@ -261195,6 +261285,21 @@
    "title": "Member of Technical Staff (AI Software Engineer, Agents)",
    "url": "https://jobs.ashbyhq.com/perplexity/a172ada5-1a6e-4646-8e0d-26747422af24"
   },
+  "perplexity:98f5c34d913a": {
+   "comp": "$220K – $405K • Offers Equity",
+   "company": "Perplexity",
+   "department": "AI Research & Systems",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Member of Technical Staff (Secure Intelligence Institute)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/27fd5ab3-472e-42c8-b7b0-2526d42507a5"
+  },
   "perplexity:9eb4fb4e43de": {
    "comp": "$220K – $405K • Offers Equity",
    "company": "Perplexity",
@@ -261240,6 +261345,21 @@
    "title": "Member of Technical Staff (AI Researcher)",
    "url": "https://jobs.ashbyhq.com/perplexity/8fe61c73-0daf-4432-a47d-44714c1ef764",
    "yoe": 2
+  },
+  "perplexity:a8ad8c50ebd7": {
+   "comp": "$220K – $405K • Offers Equity",
+   "company": "Perplexity",
+   "department": "AI Research & Systems",
+   "employment_type": "Full-time",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0"
   },
   "perplexity:af4d387f11cc": {
    "comp": "$250K – $405K • Offers Equity",
@@ -272422,6 +272542,19 @@
    "title": "DevOps Engineer (Remote)",
    "url": "https://www.linkedin.com/jobs/view/4494769426",
    "workplace": "Remote"
+  },
+  "recruiterforge:94194c14e902": {
+   "company": "RecruiterForge",
+   "first_seen": "2026-11-30",
+   "location": "USA",
+   "posted_at": "2026-11-30",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Full Stack Developer - $120,000/year",
+   "url": "https://www.linkedin.com/jobs/view/4495680550"
   },
   "recruiterforge:95bb21b17a03": {
    "company": "RecruiterForge",
@@ -300502,6 +300635,18 @@
    "title": "Software Engineer (Starfall)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8642274002?gh_jid=8642274002"
   },
+  "spacex:0564c4b60e72": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "New York City, NY",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002"
+  },
   "spacex:05b58509bf09": {
    "company": "SpaceX",
    "first_seen": "2026-08-22",
@@ -301013,6 +301158,18 @@
    "tier": "experienced",
    "title": "Test Engineer - Electric Propulsion, Satellites (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8569580002?gh_jid=8569580002"
+  },
+  "spacex:189eb49bec44": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "Remote - CA",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Strategist",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8952322002?gh_jid=8952322002"
   },
   "spacex:19a750f1f188": {
    "company": "SpaceX",
@@ -303981,6 +304138,30 @@
    "title": "Security Engineer (Detection Engineering)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8650242002?gh_jid=8650242002"
   },
+  "spacex:8c9c4cfa5c0b": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002"
+  },
+  "spacex:8cb9dd41974e": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "Remote - NY",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Strategist",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8946152002?gh_jid=8946152002"
+  },
   "spacex:8cf03fc188ef": {
    "company": "SpaceX",
    "first_seen": "2026-08-20",
@@ -304045,6 +304226,18 @@
    "tier": "experienced",
    "title": "Security Engineer (OT)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8893744002?gh_jid=8893744002"
+  },
+  "spacex:8ed16a23ff44": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer - Public Sector",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002"
   },
   "spacex:8eff1bd77539": {
    "company": "SpaceX",
@@ -305655,6 +305848,18 @@
    "tier": "experienced",
    "title": "AI Engineer, Special Programs - Top Secret Clearance",
    "url": "https://boards.greenhouse.io/spacex/jobs/8557073002?gh_jid=8557073002"
+  },
+  "spacex:cf6d7d42e33f": {
+   "company": "SpaceX",
+   "first_seen": "2026-11-30",
+   "location": "Remote, United States",
+   "posted_at": "2026-11-29",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002"
   },
   "spacex:cfe6b90a9617": {
    "company": "SpaceX",
@@ -319764,6 +319969,19 @@
    "tier": "intern",
    "title": "SW Engineer Intern, AI Engineering",
    "url": "https://www.linkedin.com/jobs/view/4486944416"
+  },
+  "task-force-talent:5b9a4f045f87": {
+   "company": "Task Force Talent",
+   "first_seen": "2026-11-30",
+   "location": "Chantilly, VA, USA",
+   "posted_at": "2026-11-29",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Platform and DevOps Engineers (Kubernetes, Terraform) - TS/SCI with Full Scope Polygraph - Chantilly, VA",
+   "url": "https://www.linkedin.com/jobs/view/4495623416"
   },
   "task-impetus-inc:64e76e969199": {
    "company": "Task Impetus Inc.",
@@ -342216,6 +342434,19 @@
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4483121419"
   },
+  "unlok:6c5d1e6b4419": {
+   "company": "Unlok",
+   "first_seen": "2026-11-30",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-11-30",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering Intern (AI & FinTech)",
+   "url": "https://www.linkedin.com/jobs/view/4495932688"
+  },
   "unum:ad49b4c7a805": {
    "checked_at": "2026-11-23",
    "closed_at": "2026-11-23",
@@ -345762,6 +345993,18 @@
    "title": "Engineer - Full Stack",
    "url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Engineer---Full-Stack_R-1103369-1"
   },
+  "verizon:550b20070712": {
+   "company": "Verizon",
+   "first_seen": "2026-11-30",
+   "location": "3 Locations",
+   "posted_at": "2026-11-23",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Engineer III - Software Engineer",
+   "url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Irving-Texas/Engineer-III---Software-Engineer_R-1104182"
+  },
   "verizon:598debd91081": {
    "company": "Verizon",
    "employer_url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Branchburg-New-Jersey/Identity-Access-Management-Security-Engineer_R-1103450-1",
@@ -345897,6 +346140,18 @@
    "tier": "experienced",
    "title": "Network Cyber Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4457394371"
+  },
+  "verizon:a6faf4ea9a4f": {
+   "company": "Verizon",
+   "first_seen": "2026-11-30",
+   "location": "2 Locations",
+   "posted_at": "2026-11-20",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed AI Engineer",
+   "url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1102337-1"
   },
   "verizon:a966a2b5afb1": {
    "company": "Verizon",
@@ -348090,6 +348345,18 @@
    "title": "Software Engineer Intern",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Intern---2027-Austin--TX_REF088544W-1"
   },
+  "visa:168a3c8fa2ce": {
+   "company": "Visa",
+   "first_seen": "2026-11-30",
+   "location": "IN - Bengaluru, India",
+   "posted_at": "2026-11-26",
+   "role": "frontend",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W"
+  },
   "visa:1729c66082fe": {
    "company": "Visa",
    "first_seen": "2026-10-27",
@@ -348175,6 +348442,18 @@
    "tier": "intern",
    "title": "Software Engineer, Intern - Foster City 2027",
    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF089875W-1"
+  },
+  "visa:4269f1f844e3": {
+   "company": "Visa",
+   "first_seen": "2026-11-30",
+   "location": "US - Austin, TX",
+   "posted_at": "2026-11-25",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Associate Data Engineer, AI Studio",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/Associate-Data-Engineer--AI-Studio_REF090692W"
   },
   "visa:4586b304039c": {
    "company": "Visa",
@@ -348323,6 +348602,18 @@
    "tier": "intern",
    "title": "2027 Sophomore Internship Program - Software Engineer Intern, Austin, TX - 2027",
    "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Austin-TX/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Austin--TX---2027_REF089882W-1"
+  },
+  "visa:9034d4a4d34d": {
+   "company": "Visa",
+   "first_seen": "2026-11-30",
+   "location": "IN - Bengaluru, India",
+   "posted_at": "2026-11-26",
+   "role": "frontend",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)",
+   "url": "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090567W"
   },
   "visa:922abf7a43af": {
    "checked_at": "2026-11-29",
@@ -362798,7 +363089,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 199,
+   "last": 198,
    "last_ok": "2026-11-30"
   },
   "Airtable": {
@@ -362813,7 +363104,7 @@
   },
   "American Express": {
    "best": 500,
-   "last": 333,
+   "last": 332,
    "last_ok": "2026-11-30"
   },
   "Anduril": {
@@ -362823,12 +363114,12 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 634,
+   "last": 631,
    "last_ok": "2026-11-30"
   },
   "Anysphere": {
    "best": 137,
-   "last": 87,
+   "last": 86,
    "last_ok": "2026-11-30"
   },
   "Apple": {
@@ -362863,7 +363154,7 @@
   },
   "Berkshire Hathaway Energy": {
    "best": 184,
-   "last": 180,
+   "last": 175,
    "last_ok": "2026-11-30"
   },
   "Betterment": {
@@ -362873,7 +363164,7 @@
   },
   "Block": {
    "best": 231,
-   "last": 184,
+   "last": 183,
    "last_ok": "2026-11-30"
   },
   "Boeing": {
@@ -362928,8 +363219,8 @@
    "reported_dead": "2026-08-24"
   },
   "Cloudflare": {
-   "best": 533,
-   "last": 533,
+   "best": 539,
+   "last": 539,
    "last_ok": "2026-11-30"
   },
   "Cognition": {
@@ -362944,17 +363235,17 @@
   },
   "DTCC": {
    "best": 459,
-   "last": 429,
+   "last": 426,
    "last_ok": "2026-11-30"
   },
   "Databricks": {
    "best": 928,
-   "last": 887,
+   "last": 892,
    "last_ok": "2026-11-30"
   },
   "Datadog": {
    "best": 456,
-   "last": 392,
+   "last": 390,
    "last_ok": "2026-11-30"
   },
   "Decagon": {
@@ -362974,7 +363265,7 @@
   },
   "DoorDash": {
    "best": 475,
-   "last": 401,
+   "last": 400,
    "last_ok": "2026-11-30"
   },
   "Dropbox": {
@@ -362989,12 +363280,12 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 375,
+   "last": 373,
    "last_ok": "2026-11-30"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 107,
+   "last": 105,
    "last_ok": "2026-11-30"
   },
   "Emerson Electric": {
@@ -363019,7 +363310,7 @@
   },
   "Figma": {
    "best": 165,
-   "last": 140,
+   "last": 138,
    "last_ok": "2026-11-30"
   },
   "Flexport": {
@@ -363029,7 +363320,7 @@
   },
   "GM Financial": {
    "best": 132,
-   "last": 116,
+   "last": 115,
    "last_ok": "2026-11-30"
   },
   "General Motors": {
@@ -363039,12 +363330,12 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 244,
+   "last": 243,
    "last_ok": "2026-11-30"
   },
   "Glean": {
    "best": 137,
-   "last": 121,
+   "last": 120,
    "last_ok": "2026-11-30"
   },
   "Google": {
@@ -363059,7 +363350,7 @@
   },
   "Harvey": {
    "best": 396,
-   "last": 387,
+   "last": 385,
    "last_ok": "2026-11-30"
   },
   "Hewlett Packard Enterprise": {
@@ -363089,7 +363380,7 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 401,
+   "last": 403,
    "last_ok": "2026-11-30"
   },
   "Komodo Health": {
@@ -363099,7 +363390,7 @@
   },
   "Lazard": {
    "best": 137,
-   "last": 93,
+   "last": 87,
    "last_ok": "2026-11-30"
   },
   "Linear": {
@@ -363109,7 +363400,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 180,
+   "last": 112,
    "last_ok": "2026-11-30"
   },
   "Lyft": {
@@ -363149,7 +363440,7 @@
   },
   "MongoDB": {
    "best": 425,
-   "last": 424,
+   "last": 423,
    "last_ok": "2026-11-30"
   },
   "NOV": {
@@ -363159,7 +363450,7 @@
   },
   "Navy Federal": {
    "best": 189,
-   "last": 126,
+   "last": 120,
    "last_ok": "2026-11-30"
   },
   "Netflix": {
@@ -363174,7 +363465,7 @@
   },
   "Notion": {
    "best": 174,
-   "last": 174,
+   "last": 173,
    "last_ok": "2026-11-30"
   },
   "Nuro": {
@@ -363189,12 +363480,12 @@
   },
   "Okta": {
    "best": 400,
-   "last": 360,
+   "last": 357,
    "last_ok": "2026-11-30"
   },
   "OpenAI": {
    "best": 877,
-   "last": 877,
+   "last": 875,
    "last_ok": "2026-11-30"
   },
   "OpenEvidence": {
@@ -363229,7 +363520,7 @@
   },
   "Pinterest": {
    "best": 225,
-   "last": 164,
+   "last": 165,
    "last_ok": "2026-11-30"
   },
   "Plaid": {
@@ -363264,7 +363555,7 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 257,
+   "last": 256,
    "last_ok": "2026-11-30"
   },
   "Salesforce": {
@@ -363274,7 +363565,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 312,
+   "last": 314,
    "last_ok": "2026-11-30"
   },
   "Scale AI": {
@@ -363289,12 +363580,12 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1634,
+   "last": 1600,
    "last_ok": "2026-11-30"
   },
   "Snowflake": {
    "best": 393,
-   "last": 380,
+   "last": 382,
    "last_ok": "2026-11-30"
   },
   "SoFi": {
@@ -363303,8 +363594,8 @@
    "last_ok": "2026-11-30"
   },
   "SpaceX": {
-   "best": 2911,
-   "last": 2892,
+   "best": 2938,
+   "last": 2938,
    "last_ok": "2026-11-30"
   },
   "Spotify": {
@@ -363314,7 +363605,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 770,
+   "last": 771,
    "last_ok": "2026-11-30"
   },
   "Suno": {
@@ -363350,7 +363641,7 @@
   },
   "Twilio": {
    "best": 154,
-   "last": 114,
+   "last": 113,
    "last_ok": "2026-11-30"
   },
   "Two Sigma": {
@@ -363376,27 +363667,27 @@
   },
   "Verizon": {
    "best": 142,
-   "last": 0,
-   "last_ok": "2026-11-18"
+   "last": 122,
+   "last_ok": "2026-11-30"
   },
   "Verkada": {
    "best": 354,
-   "last": 349,
+   "last": 348,
    "last_ok": "2026-11-30"
   },
   "Visa": {
    "best": 183,
-   "last": 0,
-   "last_ok": "2026-11-16"
+   "last": 178,
+   "last_ok": "2026-11-30"
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 70,
+   "last": 75,
    "last_ok": "2026-11-30"
   },
   "Waymo": {
    "best": 382,
-   "last": 352,
+   "last": 351,
    "last_ok": "2026-11-30"
   },
   "Webflow": {
@@ -363415,6 +363706,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-11-30T02:52:40Z",
+ "updated": "2026-11-30T12:01:57Z",
  "version": 1
 }
