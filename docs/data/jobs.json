@@ -31062,6 +31062,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10504431/software-dev-engineer-amazon-leo-ai-foundations",
    "yoe": 2
   },
+  "amazon:f0b4adc8b90a": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-02",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-02",
+   "role": "security",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, AWS Compliance & Security Assurance, AWS Compliance & Security Assurance",
+   "url": "https://www.amazon.jobs/en/jobs/10618513/software-development-engineer-ii-aws-compliance-security-assurance-aws-compliance-security-assurance",
+   "yoe": 2
+  },
   "amazon:f0ba85e2eb43": {
    "company": "Amazon",
    "department": "Software Development",
@@ -51962,6 +51977,19 @@
    "title": "AIML - ML Engineer, Safety Human Evaluation",
    "url": "https://jobs.apple.com/en-us/details/200692531/aiml-ml-engineer-safety-human-evaluation"
   },
+  "apple:45ac307ff4e5": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-02",
+   "location": "Cupertino",
+   "posted_at": "2026-12-02",
+   "role": "mobile",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "iOS Software Engineer - Video Applications",
+   "url": "https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications"
+  },
   "apple:471d9212727b": {
    "company": "Apple",
    "department": "Software and Services",
@@ -52183,6 +52211,19 @@
    "tier": "experienced",
    "title": "RF Modeling Systems Engineer",
    "url": "https://jobs.apple.com/en-us/details/200695966/rf-modeling-systems-engineer"
+  },
+  "apple:4e90bfa1147c": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-02",
+   "location": "Austin",
+   "posted_at": "2026-12-01",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Apple Ads",
+   "url": "https://jobs.apple.com/en-us/details/200680232/software-engineer-apple-ads"
   },
   "apple:50750bf98f72": {
    "company": "Apple",
@@ -369189,8 +369230,8 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 190,
-   "last_ok": "2026-12-01"
+   "last": 187,
+   "last_ok": "2026-12-02"
   },
   "Airtable": {
    "best": 16,
@@ -369200,7 +369241,7 @@
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-01"
+   "last_ok": "2026-12-02"
   },
   "American Express": {
    "best": 500,
@@ -369214,8 +369255,8 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 640,
-   "last_ok": "2026-12-01"
+   "last": 636,
+   "last_ok": "2026-12-02"
   },
   "Anysphere": {
    "best": 137,
@@ -369224,8 +369265,8 @@
   },
   "Apple": {
    "best": 186,
-   "last": 185,
-   "last_ok": "2026-12-01"
+   "last": 166,
+   "last_ok": "2026-12-02"
   },
   "Applied Intuition": {
    "best": 336,
@@ -369441,7 +369482,7 @@
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-01"
+   "last_ok": "2026-12-02"
   },
   "Gusto": {
    "best": 104,
@@ -369535,8 +369576,8 @@
   },
   "Microsoft": {
    "best": 150,
-   "last": 150,
-   "last_ok": "2026-12-01"
+   "last": 149,
+   "last_ok": "2026-12-02"
   },
   "MongoDB": {
    "best": 425,
@@ -369556,7 +369597,7 @@
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-01"
+   "last_ok": "2026-12-02"
   },
   "Nokia": {
    "best": 500,
@@ -369585,8 +369626,8 @@
   },
   "OpenAI": {
    "best": 877,
-   "last": 865,
-   "last_ok": "2026-12-01"
+   "last": 863,
+   "last_ok": "2026-12-02"
   },
   "OpenEvidence": {
    "best": 11,
@@ -369705,8 +369746,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 763,
-   "last_ok": "2026-12-01"
+   "last": 765,
+   "last_ok": "2026-12-02"
   },
   "Suno": {
    "best": 73,
@@ -369806,6 +369847,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-01T22:59:56Z",
+ "updated": "2026-12-02T04:52:08Z",
  "version": 1
 }
