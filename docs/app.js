@@ -749,11 +749,7 @@ function jobRow(g) {
         ${badges(rj, lead)}
       </div>
       <div class="btns">
-        ${mk("applied", "\u2713 Applied")}${mk("skip", "\u2717 Skip")}${mk("interview", "\u2605 Interview")}${
-          // one per role, not per req: the people to contact are the same for
-          // every opening in a cluster. Absent on a page without outreach.js.
-          member || !window.openOutreach ? "" : `<button class="reach" data-reach="${esc(rid)}"
-            title="Who to contact about this role, and a message to send them">\u2709 Reach out</button>`}
+        ${mk("applied", "\u2713 Applied")}${mk("skip", "\u2717 Skip")}${mk("interview", "\u2605 Interview")}
       </div>
     </div>`;
   }
@@ -1206,8 +1202,6 @@ $("list").addEventListener("click", e => {
     render();
     return;
   }
-  const r = e.target.closest("button[data-reach]");
-  if (r) { window.openOutreach(r.dataset.reach); return; }
   const l = e.target.closest("button[data-link]");
   if (l) { setLink(l.dataset.link); return; }
   const b = e.target.closest("button[data-act]");
