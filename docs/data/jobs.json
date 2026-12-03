@@ -16575,6 +16575,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10570704/software-dev-engineer-amazon-leo-customer-terminal-software",
    "yoe": 3
   },
+  "amazon:2c41bd5b01d2": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-03",
+   "location": "Redmond, Washington, USA",
+   "posted_at": "2026-12-03",
+   "role": "devops-sre",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Network Observability, Leo Networking Software",
+   "url": "https://www.amazon.jobs/en/jobs/10619591/software-development-engineer-network-observability-leo-networking-software",
+   "yoe": 1
+  },
   "amazon:2c6fd0d0d88d": {
    "company": "Amazon",
    "department": "Software Development",
@@ -22138,6 +22153,21 @@
    "title": "Software Development Engineer II, AWS Cross Domain Services (CDS)",
    "url": "https://www.amazon.jobs/en/jobs/10552679/software-development-engineer-ii-aws-cross-domain-services-cds",
    "yoe": 2
+  },
+  "amazon:77d6fc0c6ca0": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-03",
+   "location": "Redmond, Washington, USA",
+   "posted_at": "2026-12-02",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Networking, Amazon Leo",
+   "url": "https://www.amazon.jobs/en/jobs/10619541/software-development-engineer-networking-amazon-leo",
+   "yoe": 1
   },
   "amazon:77da05be3319": {
    "company": "Amazon",
@@ -32124,6 +32154,21 @@
    "tier": "experienced",
    "title": "Data Engineer, Support Product&Services",
    "url": "https://www.linkedin.com/jobs/view/4482444110"
+  },
+  "amazon:fb2891401de0": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-03",
+   "location": "Redmond, Washington, USA",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Network Operations",
+   "url": "https://www.amazon.jobs/en/jobs/10619653/software-development-engineer-network-operations",
+   "yoe": 1
   },
   "amazon:fb2e7745b1d2": {
    "company": "Amazon",
@@ -51411,6 +51456,19 @@
    "title": "ML Data Operations Engineer",
    "url": "https://jobs.apple.com/en-us/details/200694740/ml-data-operations-engineer"
   },
+  "apple:1d5a56cc195c": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-03",
+   "location": "Cupertino",
+   "posted_at": "2026-12-03",
+   "role": "devops-sre",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Embedded Software Infrastructure Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697616/embedded-software-infrastructure-engineer"
+  },
   "apple:1d8e244662e6": {
    "company": "Apple",
    "department": "Software and Services",
@@ -52009,6 +52067,19 @@
    "title": "Wireless Systems Engineer",
    "url": "https://jobs.apple.com/en-us/details/200691311/wireless-systems-engineer"
   },
+  "apple:3459fb69823f": {
+   "company": "Apple",
+   "department": "Machine Learning and AI",
+   "first_seen": "2026-12-03",
+   "location": "Cupertino",
+   "posted_at": "2026-12-03",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer, NLP,  Personal Intelligence & Experiences (PIEx)",
+   "url": "https://jobs.apple.com/en-us/details/200697510/machine-learning-engineer-nlp-personal-intelligence-experiences-piex"
+  },
   "apple:345de27e528a": {
    "company": "Apple",
    "department": "Machine Learning and AI",
@@ -52242,6 +52313,19 @@
    "tier": "experienced",
    "title": "ML Data Operations Engineer, AI-Assisted Annotation",
    "url": "https://jobs.apple.com/en-us/details/200693198/ml-data-operations-engineer-ai-assisted-annotation"
+  },
+  "apple:3dbf7cfb3d29": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-03",
+   "location": "Cupertino",
+   "posted_at": "2026-12-03",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Camera Embedded Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697542/camera-embedded-software-engineer"
   },
   "apple:3e1b8952043d": {
    "company": "Apple",
@@ -54011,6 +54095,19 @@
    "title": "Design for Test Engineer",
    "url": "https://jobs.apple.com/en-us/details/200691284/design-for-test-engineer"
   },
+  "apple:866e6c669b12": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-03",
+   "location": "Cupertino",
+   "posted_at": "2026-12-02",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Video Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697321/machine-learning-video-engineer"
+  },
   "apple:8687beb1b01c": {
    "company": "Apple",
    "department": "Software and Services",
@@ -54453,6 +54550,19 @@
    "tier": "experienced",
    "title": "Battery Algorithm ML Engineer",
    "url": "https://jobs.apple.com/en-us/details/200692554/battery-algorithm-ml-engineer"
+  },
+  "apple:926676b74db3": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-03",
+   "location": "Sunnyvale",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200697461/realitykit-os-integration-platform-rendering-software-engineer-vision-products-software"
   },
   "apple:926a6c3d61a5": {
    "company": "Apple",
@@ -229358,6 +229468,20 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557039428",
    "workplace": "On-site"
   },
+  "microsoft:3f940e20f12f": {
+   "company": "Microsoft",
+   "department": "Cloud Network Engineering",
+   "first_seen": "2026-12-03",
+   "location": "MD,US; Reston, VA, US",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud Network Engineer - CTJ - Poly",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078459",
+   "workplace": "On-site"
+  },
   "microsoft:3fd2e1030a37": {
    "company": "Microsoft",
    "department": "Applied Sciences",
@@ -230754,6 +230878,20 @@
    "tier": "experienced",
    "title": "Software Engineer II - CTJ- POLY",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557000103",
+   "workplace": "On-site"
+  },
+  "microsoft:c3a59ec508c8": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-03",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer - Red Team",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557045558",
    "workplace": "On-site"
   },
   "microsoft:c3d12c541b54": {
@@ -252738,6 +252876,21 @@
    "title": "Software Engineer, Identity Infrastructure ",
    "url": "https://jobs.ashbyhq.com/openai/551b0d0d-46c2-42fb-bb05-46e2fba8d4db",
    "workplace": "Hybrid"
+  },
+  "openai:3507dfc0d6d1": {
+   "comp": "$266K – $400K • Offers Equity",
+   "company": "OpenAI",
+   "department": "Scaling",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-03",
+   "location": "San Francisco",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Inference Services - Multicloud",
+   "url": "https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b"
   },
   "openai:354f7c03f78b": {
    "comp": "$230K – $405K • Offers Equity",
@@ -373161,8 +373314,8 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 188,
-   "last_ok": "2026-12-02"
+   "last": 189,
+   "last_ok": "2026-12-03"
   },
   "Airtable": {
    "best": 16,
@@ -373172,7 +373325,7 @@
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-02"
+   "last_ok": "2026-12-03"
   },
   "American Express": {
    "best": 500,
@@ -373186,8 +373339,8 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 642,
-   "last_ok": "2026-12-02"
+   "last": 644,
+   "last_ok": "2026-12-03"
   },
   "Anysphere": {
    "best": 137,
@@ -373196,8 +373349,8 @@
   },
   "Apple": {
    "best": 186,
-   "last": 160,
-   "last_ok": "2026-12-02"
+   "last": 136,
+   "last_ok": "2026-12-03"
   },
   "Applied Intuition": {
    "best": 336,
@@ -373413,7 +373566,7 @@
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-02"
+   "last_ok": "2026-12-03"
   },
   "Gusto": {
    "best": 104,
@@ -373508,7 +373661,7 @@
   "Microsoft": {
    "best": 150,
    "last": 150,
-   "last_ok": "2026-12-02"
+   "last_ok": "2026-12-03"
   },
   "MongoDB": {
    "best": 425,
@@ -373528,7 +373681,7 @@
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-02"
+   "last_ok": "2026-12-03"
   },
   "Nokia": {
    "best": 500,
@@ -373547,7 +373700,7 @@
   },
   "Nvidia": {
    "best": 197,
-   "last": 193,
+   "last": 0,
    "last_ok": "2026-12-02"
   },
   "Okta": {
@@ -373557,8 +373710,8 @@
   },
   "OpenAI": {
    "best": 877,
-   "last": 867,
-   "last_ok": "2026-12-02"
+   "last": 872,
+   "last_ok": "2026-12-03"
   },
   "OpenEvidence": {
    "best": 11,
@@ -373677,8 +373830,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 762,
-   "last_ok": "2026-12-02"
+   "last": 761,
+   "last_ok": "2026-12-03"
   },
   "Suno": {
    "best": 73,
@@ -373778,6 +373931,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-03T02:36:34Z",
+ "updated": "2026-12-03T05:28:21Z",
  "version": 1
 }
