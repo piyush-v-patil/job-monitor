@@ -54687,6 +54687,19 @@
    "title": "Embedded Firmware Verification Engineer",
    "url": "https://jobs.apple.com/en-us/details/200685902/embedded-firmware-verification-engineer"
   },
+  "apple:81eaea0be787": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-04",
+   "location": "Santa Clara",
+   "posted_at": "2026-12-04",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Compiler Circuit Designer",
+   "url": "https://jobs.apple.com/en-us/details/200681567/compiler-circuit-designer"
+  },
   "apple:824eea3eb38b": {
    "company": "Apple",
    "department": "Software and Services",
@@ -168205,6 +168218,17 @@
    "title": "PHP Developer",
    "url": "https://www.linkedin.com/jobs/view/4487123198"
   },
+  "google:00ecb43f7994": {
+   "company": "Google",
+   "first_seen": "2026-12-04",
+   "location": "Kirkland, WA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III,  BigQuery BigSearch",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/94368181010735814-software-engineer-iii-bigquery-bigsearch"
+  },
   "google:01a3786f6a63": {
    "company": "Google",
    "first_seen": "2026-09-28",
@@ -168549,6 +168573,17 @@
    "tier": "experienced",
    "title": "Software Engineer III, Infrastructure, Google Play",
    "url": "https://www.google.com/about/careers/applications/jobs/results/142467825775059654-software-engineer-iii-infrastructure-google-play"
+  },
+  "google:0b15a2b889d7": {
+   "company": "Google",
+   "first_seen": "2026-12-04",
+   "location": "Mountain View, CA, USA; New York, NY, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Monetization Engineering, DeepMind",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/140817599481946822-software-engineer-monetization-engineering-deepmind"
   },
   "google:0b1b019b04a9": {
    "company": "Google",
@@ -231069,6 +231104,20 @@
    "tier": "intern",
    "title": "Software Engineering Intern",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557044771",
+   "workplace": "On-site"
+  },
+  "microsoft:091d1b9d5d2d": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-04",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075461",
    "workplace": "On-site"
   },
   "microsoft:0a24b60f303a": {
@@ -377205,7 +377254,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 191,
+   "last": 190,
    "last_ok": "2026-12-04"
   },
   "Airtable": {
@@ -377230,7 +377279,7 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 650,
+   "last": 654,
    "last_ok": "2026-12-04"
   },
   "Anysphere": {
@@ -377721,7 +377770,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 758,
+   "last": 756,
    "last_ok": "2026-12-04"
   },
   "Suno": {
@@ -377822,6 +377871,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-04T11:12:58Z",
+ "updated": "2026-12-04T16:18:21Z",
  "version": 1
 }
