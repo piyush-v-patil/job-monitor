@@ -9317,6 +9317,19 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4447998450"
   },
+  "air:66dd5c2d8fc5": {
+   "company": "Air",
+   "first_seen": "2026-12-05",
+   "location": "Pittsburgh, PA, USA",
+   "posted_at": "2026-12-02",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4496971898"
+  },
   "air:e77e3e89422c": {
    "checked_at": "2026-12-04",
    "company": "Air",
@@ -16701,6 +16714,19 @@
    "url": "https://www.amazon.jobs/en/jobs/10536429/software-dev-engineer-ii-luna",
    "yoe": 2
   },
+  "amazon:2a7b2c730c62": {
+   "company": "Amazon",
+   "first_seen": "2026-12-05",
+   "location": "Tempe, AZ, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4498584470"
+  },
   "amazon:2ad6f4dd1e81": {
    "company": "Amazon",
    "department": "Software Development",
@@ -19877,6 +19903,19 @@
    "title": "Software Development Engineer, AWS CloudWatch OpenTelemetry",
    "url": "https://www.amazon.jobs/en/jobs/10534632/software-development-engineer-aws-cloudwatch-opentelemetry",
    "yoe": 2
+  },
+  "amazon:55afde3ed1a5": {
+   "company": "Amazon",
+   "first_seen": "2026-12-05",
+   "location": "Bellevue, WA, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4498800073"
   },
   "amazon:55f772665d55": {
    "company": "Amazon",
@@ -33653,6 +33692,20 @@
    "tier": "experienced",
    "title": "Software Engineer – AI Inference and Performance Optimization",
    "url": "https://careers-amd.icims.com/jobs/96190/login"
+  },
+  "amd:2c5e69e3acd7": {
+   "company": "AMD",
+   "department": "Engineering",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-05",
+   "location": "San Jose, California",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "phenom",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Compiler Engineer",
+   "url": "https://careers-amd.icims.com/jobs/108502/login"
   },
   "amd:2c6e53b1ea11": {
    "company": "AMD",
@@ -55859,6 +55912,19 @@
    "title": "Build, Release & Infrastructure Engineer",
    "url": "https://jobs.apple.com/en-us/details/200695030/build-release-infrastructure-engineer"
   },
+  "apple:9896e899dee8": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "San Diego",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Applied ML Connected Experiences, Sensing & Connectivity",
+   "url": "https://jobs.apple.com/en-us/details/200697971/software-engineer-applied-ml-connected-experiences-sensing-connectivity"
+  },
   "apple:989ad4bbd0f8": {
    "company": "Apple",
    "department": "Hardware",
@@ -56326,6 +56392,19 @@
    "tier": "experienced",
    "title": "Applied Research Scientist, Proactive Intelligence, — Agentic Systems and Generative Modeling",
    "url": "https://jobs.apple.com/en-us/details/200651116/applied-research-scientist-proactive-intelligence-agentic-systems-and-generative-modeling"
+  },
+  "apple:ad46d76a9883": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "Cupertino",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Incubation Software Engineer - Proactive",
+   "url": "https://jobs.apple.com/en-us/details/200698026/incubation-software-engineer-proactive"
   },
   "apple:ad58a8289eb0": {
    "company": "Apple",
@@ -60687,6 +60766,18 @@
    "title": "Software Engineer, Bachelors Degree, New College Grad (Santa Clara)",
    "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Software-Engineer--Bachelors-Degree--New-College-Grad--Santa-Clara-_R2630683"
   },
+  "applied-materials:27a9a1b0ca85": {
+   "company": "Applied Materials",
+   "first_seen": "2026-12-05",
+   "location": "Santa Clara, CA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer New Grad - BS/MS Degree",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-New-College-Grad---BS-MS-Degree--Santa-Clara--CA-_R2635328-1"
+  },
   "applied-materials:2b00a9717986": {
    "company": "Applied Materials",
    "first_seen": "2026-10-09",
@@ -61269,6 +61360,18 @@
    "tier": "experienced",
    "title": "Software Engineer IV - (E4)",
    "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/Santa-ClaraCA/Software-Engineer-IV----E4-_R2628553"
+  },
+  "applied-materials:964fb4baab6e": {
+   "company": "Applied Materials",
+   "first_seen": "2026-12-05",
+   "location": "Santa Clara, CA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Systems Engineering Intern - Optics",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526"
   },
   "applied-materials:9994f3c1a096": {
    "company": "Applied Materials",
@@ -62448,6 +62551,19 @@
    "tier": "experienced",
    "title": "Software Engineer III - Java Spring and API (Commercial & Investment Bank)",
    "url": "https://www.linkedin.com/jobs/view/4492549904"
+  },
+  "archer:0d5a5cd6c69a": {
+   "company": "Archer",
+   "first_seen": "2026-12-05",
+   "location": "Atlanta, GA, USA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern - 2027 Summer",
+   "url": "https://www.linkedin.com/jobs/view/4497506139"
   },
   "archer:0d8940242c12": {
    "company": "Archer",
@@ -91651,6 +91767,18 @@
    "title": "Systems Engineering Co-op Intern",
    "url": "https://caci.wd1.myworkdayjobs.com/external/job/Rochester-NY-US/Systems-Engineering-Co-op-Intern---Spring-2027_334157"
   },
+  "caci:5d1817ae0c31": {
+   "company": "CACI",
+   "first_seen": "2026-12-05",
+   "location": "Houston, TX",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+   "url": "https://caci.wd1.myworkdayjobs.com/external/job/Houston-TX-US/Early-Career-NASA-Spacecraft-Flight-Software-Development-Engineer_335800"
+  },
   "caci:77387697d71d": {
    "company": "CACI",
    "first_seen": "2026-11-12",
@@ -93864,6 +93992,18 @@
    "title": "Mobile Engineer 5",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Mobile-Engineer-5_R1005190-1"
   },
+  "capital-one:01d557ef80e0": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006732-1"
+  },
   "capital-one:02094e1f23f5": {
    "company": "Capital One",
    "first_seen": "2026-10-07",
@@ -94296,6 +94436,18 @@
    "title": "Full-stack Engineer 4 (Java, Scala, AWS)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1"
   },
+  "capital-one:0bc4c6d6ed26": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-05",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006840-2"
+  },
   "capital-one:0c19469cd218": {
    "checked_at": "2026-11-27",
    "closed_at": "2026-11-27",
@@ -94576,6 +94728,18 @@
    "title": "Data Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Data-Engineer-4_R1001699-1"
   },
+  "capital-one:11620a2caaf8": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-04",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 4 (AWS, Java, Python, Go)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--AWS--Java--Python--Go-_R1006765-2"
+  },
   "capital-one:1181eacb8a9b": {
    "company": "Capital One",
    "first_seen": "2026-09-24",
@@ -94675,6 +94839,18 @@
    "title": "Full-stack Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1002701-1"
   },
+  "capital-one:13d2cd2ebaa0": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "McLean, VA",
+   "posted_at": "2026-12-04",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006450-1"
+  },
   "capital-one:13db59c33756": {
    "company": "Capital One",
    "first_seen": "2026-10-09",
@@ -94725,6 +94901,18 @@
    "tier": "experienced",
    "title": "Lead Software Engineer, Full Stack",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Lead-Software-Engineer--Full-Stack_R248121-1"
+  },
+  "capital-one:143eaaa1196c": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "5 Locations",
+   "posted_at": "2026-12-03",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871"
   },
   "capital-one:144c03432e6d": {
    "checked_at": "2026-10-02",
@@ -96246,6 +96434,18 @@
    "title": "Front-end Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Front-end-Engineer-4_R1003213-1"
   },
+  "capital-one:32ceb4d81ff1": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4 (Java, Python, AWS)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006754-1"
+  },
   "capital-one:33093926f3da": {
    "company": "Capital One",
    "first_seen": "2026-09-24",
@@ -96818,6 +97018,18 @@
    "tier": "experienced",
    "title": "Full-stack Engineer 4 (Java, Go, CI/CD, AWS)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Java--Go--CI-CD--AWS-_R1001696-2"
+  },
+  "capital-one:3dfa830c2708": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "Plano, TX",
+   "posted_at": "2026-12-05",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4_R1006933-2"
   },
   "capital-one:3e10c22ed2b6": {
    "company": "Capital One",
@@ -97788,6 +98000,18 @@
    "title": "Full-Stack Engineer 4 (Java, Python, Cloud) (Enterprise Platforms Technology)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--Cloud---Enterprise-Platforms-Technology-_R1005693-1"
   },
+  "capital-one:5034fc47e93f": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-03",
+   "role": "devops-sre",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Integration Engineer 4 - (DevOps, CI/CD, Kubernetes, Terraform)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Integration-Engineer-4_R1006503-1"
+  },
   "capital-one:5073cee86b0a": {
    "company": "Capital One",
    "first_seen": "2026-09-12",
@@ -97990,6 +98214,18 @@
    "tier": "experienced",
    "title": "Lead Software Engineer - MLOps",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Lead-Software-Engineer---MLOps_R249947-1"
+  },
+  "capital-one:5597b19431c9": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "6 Locations",
+   "posted_at": "2026-12-02",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-Stack Engineer 4 (Cloud Operations Resilience Engineering)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Cloud-Operations-Resilience-Engineering-_R1006547-1"
   },
   "capital-one:55fa973ef7cb": {
    "company": "Capital One",
@@ -99237,6 +99473,18 @@
    "title": "AI Engineer 3",
    "url": "https://www.linkedin.com/jobs/view/4473788224"
   },
+  "capital-one:71748700f642": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Network Engineer 4 - CORE Technologies - (AWS, Azure, Terraform, Ansible)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Network-Engineer-4---CORE-Technologies----AWS--Azure--Terraform--Ansible-_R1006556-2"
+  },
   "capital-one:7197a94ced57": {
    "company": "Capital One",
    "first_seen": "2026-09-21",
@@ -99470,6 +99718,18 @@
    "tier": "experienced",
    "title": "Security Engineer 4 - Akamai",
    "url": "https://www.linkedin.com/jobs/view/4495505837"
+  },
+  "capital-one:74f48355a37b": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "Wilmington, DE",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Full-stack-Engineer-4_R1006743-1"
   },
   "capital-one:7548e0ac0f80": {
    "company": "Capital One",
@@ -100062,6 +100322,18 @@
    "tier": "experienced",
    "title": "Lead Software Engineer, Full Stack",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Lead-Software-Engineer--Full-Stack_R1000425-1"
+  },
+  "capital-one:80b81331fa83": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "Plano, TX",
+   "posted_at": "2026-12-05",
+   "role": "data",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer 4, Auto Data Platforms",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1"
   },
   "capital-one:80c87a645a05": {
    "company": "Capital One",
@@ -101086,6 +101358,18 @@
    "title": "AI Engineer 4 (AI Foundations: Benchmarking, Evaluation, and Explainability)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/AI-Engineer-4--AI-Foundations--Benchmarking--Evaluation--and-Explainability-_R1002778-1"
   },
+  "capital-one:96504a37b98f": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-04",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 4 (Global Payment Network)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-4--Global-Payment-Network-_R1006844-1"
+  },
   "capital-one:96562c8c0def": {
    "company": "Capital One",
    "first_seen": "2026-11-27",
@@ -101097,6 +101381,18 @@
    "tier": "experienced",
    "title": "Full-stack Engineer 4 (Java, Python, AWS)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--AWS-_R1006438-1"
+  },
+  "capital-one:9691d4d8c92d": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "5 Locations",
+   "posted_at": "2026-12-03",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1"
   },
   "capital-one:96964c140911": {
    "company": "Capital One",
@@ -101987,6 +102283,18 @@
    "title": "Full-stack Engineer 4 (Bank Tech)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Bank-Tech-_R1004516-1"
   },
+  "capital-one:a7c5d45ec529": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-stack-Engineer-4_R1006772"
+  },
   "capital-one:a864fce609d4": {
    "company": "Capital One",
    "first_seen": "2026-09-01",
@@ -101998,6 +102306,18 @@
    "tier": "experienced",
    "title": "Lead Data Engineer",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Wilmington-DE/Lead-Data-Engineer_R243698-1"
+  },
+  "capital-one:a86b028d67ef": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "5 Locations",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI Engineer 5 (FM Hosting, LLM inference)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--FM-Hosting--LLM-inference-_R1007022-1"
   },
   "capital-one:a8a27e4895c9": {
    "company": "Capital One",
@@ -102941,6 +103261,18 @@
    "title": "Data Engineer 4 - Payment Networks",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4---Payment-Networks_R1001573-1"
   },
+  "capital-one:b9ae9a2d5e74": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-05",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 5 (Go, AWS)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-5--Go--AWS-_R1006548"
+  },
   "capital-one:ba595f13673f": {
    "company": "Capital One",
    "first_seen": "2026-11-10",
@@ -103108,6 +103440,18 @@
    "tier": "experienced",
    "title": "Lead AI Engineer (AI Foundations, LLM Core and Agentic AI)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Lead-AI-Engineer--AI-Foundations--LLM-Core-and-Agentic-AI-_R229391-1"
+  },
+  "capital-one:bdce96c56570": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "Richmond, VA",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 4 (Full Stack Engineer 4 (Angular, React, AI tools)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Full-Stack-Engineer-4--Angular--React--AI-tools-_R1006964-1"
   },
   "capital-one:bdd0b9a7302e": {
    "company": "Capital One",
@@ -103751,6 +104095,18 @@
    "title": "AI Engineer 3 (AI Foundations)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-3--AI-Foundations-_R1005770-1"
   },
+  "capital-one:ca809c1fcf25": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-04",
+   "role": "security",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer 4 - Akamai",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Security-Engineer-4---Akamai_R1006879-1"
+  },
   "capital-one:cb1ea1e33dfb": {
    "company": "Capital One",
    "first_seen": "2026-09-29",
@@ -103798,6 +104154,18 @@
    "tier": "experienced",
    "title": "Lead Data Engineer-IC",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Lead-Data-Engineer-IC_R245873-2"
+  },
+  "capital-one:cc7052edf99e": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-05",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 5, Debit (Global Payment Network)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Riverwoods-IL/Full-Stack-Engineer-5--Debit--Global-Payment-Network-_R1006881-1"
   },
   "capital-one:ccb88b14a3b1": {
    "company": "Capital One",
@@ -104367,6 +104735,18 @@
    "title": "Data Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-4_R1002403-1"
   },
+  "capital-one:d7de4c02ee61": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 5",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1"
+  },
   "capital-one:d80c8d5b0be5": {
    "company": "Capital One",
    "first_seen": "2026-11-27",
@@ -104438,6 +104818,30 @@
    "tier": "experienced",
    "title": "Machine Learning Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Machine-Learning-Engineer-4_R1001563-1"
+  },
+  "capital-one:da42557d580f": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Network Engineer 5",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Network-Engineer-5_R1006132-1"
+  },
+  "capital-one:da442af271db": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-03",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-stack Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1006490-1"
   },
   "capital-one:da4932eca362": {
    "checked_at": "2026-11-29",
@@ -105455,6 +105859,18 @@
    "tier": "experienced",
    "title": "Full-stack Engineer 4 (Java, Python, JavaScript)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Plano-TX/Full-stack-Engineer-4--Java--Python--JavaScript-_R1002992-1"
+  },
+  "capital-one:f3a2474ad159": {
+   "company": "Capital One",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-04",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Engineer 4 (Java, Python, AWS)",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--Python--AWS-_R1005728-1"
   },
   "capital-one:f3aa630651b4": {
    "company": "Capital One",
@@ -122964,6 +123380,18 @@
    "title": "Data Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4464814952"
   },
+  "crane-co:eb9b5aee2d33": {
+   "company": "Crane Co.",
+   "first_seen": "2026-12-05",
+   "location": "Lynnwood, WA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Software-Engineering-Intern_JR103036"
+  },
   "crawford-thomas-recruiting:1227da8c0bc3": {
    "checked_at": "2026-11-28",
    "company": "Crawford Thomas Recruiting",
@@ -126709,6 +127137,18 @@
    "title": "Software Development Engineer",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AZ---Scottsdale/Software-Development-Engineer_R1081505-1"
   },
+  "cvs-health:d1340eec51df": {
+   "company": "CVS Health",
+   "first_seen": "2026-12-05",
+   "location": "49 Locations",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Work-At-Home-Texas/Software-Development-Engineer_R1119269"
+  },
   "cvs-health:d210d8a1b7c8": {
    "company": "CVS Health",
    "first_seen": "2026-10-15",
@@ -126830,6 +127270,20 @@
    "tier": "intern",
    "title": "Innovation & Technology Internship -Software Engineering: Data & Intelligence Summer 2027 Graduate",
    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128"
+  },
+  "cvs-health:e5aa90390219": {
+   "company": "CVS Health",
+   "employer_url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/IL---Work-from-home/Data-Engineer_R0990454-1",
+   "first_seen": "2026-12-05",
+   "location": "Sacramento, CA, USA",
+   "posted_at": "2026-12-03",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497867712"
   },
   "cvs-health:ea162c932602": {
    "checked_at": "2026-12-01",
@@ -141797,6 +142251,19 @@
    "title": "PKPD & PMx  Data Scientist – PK Data Delivery",
    "url": "https://www.linkedin.com/jobs/view/4477464525"
   },
+  "eli-lilly-and-company:3c71b3de835d": {
+   "company": "Eli Lilly and Company",
+   "first_seen": "2026-12-05",
+   "location": "Indianapolis, IN, USA",
+   "posted_at": "2026-12-03",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4498263401"
+  },
   "eli-lilly-and-company:6419ed9fa068": {
    "checked_at": "2026-12-03",
    "closed_at": "2026-12-03",
@@ -149468,6 +149935,18 @@
    "title": "Software Development Engineer II - Payments",
    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-107932-1"
   },
+  "expedia-group:0c2adf60bc2c": {
+   "company": "Expedia Group",
+   "first_seen": "2026-12-05",
+   "location": "Washington - Seattle Campus",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer III",
+   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Software-Development-Engineer-III_R-111493"
+  },
   "expedia-group:0f36c5b0ea6b": {
    "company": "Expedia Group",
    "first_seen": "2026-11-12",
@@ -150123,6 +150602,18 @@
    "tier": "experienced",
    "title": "Software Development Engineer III",
    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/USA---Missouri---Springfield/Software-Development-Engineer-III_R-110564-1"
+  },
+  "expedia-group:a9184a732218": {
+   "company": "Expedia Group",
+   "first_seen": "2026-12-05",
+   "location": "Washington - Seattle Campus",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer III",
+   "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search/job/Washington---Seattle-Campus/Machine-Learning-Engineer-III_R-111567"
   },
   "expedia-group:aae2f68ea319": {
    "company": "Expedia Group",
@@ -155778,6 +156269,18 @@
    "title": "Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4456326391"
   },
+  "flexport:18251866ffef": {
+   "company": "Flexport",
+   "first_seen": "2026-12-05",
+   "location": "Bellevue, Washington, United States",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II, Warehouse Management Systems",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8448613"
+  },
   "flexport:42652589901e": {
    "company": "Flexport",
    "first_seen": "2026-08-22",
@@ -160435,6 +160938,7 @@
   },
   "garmin:37385cf7c822": {
    "company": "Garmin",
+   "employer_url": "https://careers.garmin.com/jobs/23236?icims=1&lang=en-us",
    "first_seen": "2026-12-03",
    "location": "Olathe, KS",
    "posted_at": "2026-12-02",
@@ -163879,6 +164383,18 @@
    "title": "Machine Learning Engineer Intern - AV/AI Platform",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--AV-AI-Platform_JR-202621695"
   },
+  "general-motors:01d8d40916a8": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Bowling Green, Kentucky, United States of America",
+   "posted_at": "2026-12-05",
+   "role": "qa-test",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Quality Engineering Lead - Exterior, Body and Dimensional",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Bowling-Green-Kentucky-United-States-of-America/Quality-Engineering-Lead---Exterior--Body-and-Dimensional_JR-202624409"
+  },
   "general-motors:02eaa19b34b9": {
    "company": "General Motors",
    "first_seen": "2026-10-09",
@@ -164051,6 +164567,18 @@
    "title": "Entry-Level – AI/Machine Learning Researcher",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753"
   },
+  "general-motors:1af0efe2aeb4": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "5 Locations",
+   "posted_at": "2026-11-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "intern",
+   "title": "2027 Summer Intern - Digital Product: Software Engineering",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Software-Engineering_JR-202620546"
+  },
   "general-motors:1b9e8ba8192b": {
    "checked_at": "2026-11-27",
    "company": "General Motors",
@@ -164079,6 +164607,18 @@
    "tier": "experienced",
    "title": "Software Developer - Virtualization and SIL Integration",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Developer---Virtualization-and-SIL-Integration_JR-202610792"
+  },
+  "general-motors:1ce4161954aa": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Seattle, Washington, United States of America",
+   "posted_at": "2026-12-03",
+   "role": "embedded",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Embedded Software Engineer",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Seattle-Washington-United-States-of-America/Embedded-Software-Engineer_JR-202623947"
   },
   "general-motors:1f0240ae5108": {
    "checked_at": "2026-11-28",
@@ -164148,6 +164688,18 @@
    "tier": "experienced",
    "title": "Product Cybersecurity Engineer, Secure Product Engineering",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Product-Cybersecurity-Engineer--Secure-Product-Engineering_JR-202621266"
+  },
+  "general-motors:2ae672ff2acb": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Warren, Michigan, United States of America",
+   "posted_at": "2026-12-03",
+   "role": "data",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Robotics Data Engineer / Data Scientist",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Robotics-Data-Engineer---Data-Scientist_JR-202623197"
   },
   "general-motors:2c950adadda2": {
    "company": "General Motors",
@@ -164455,12 +165007,11 @@
    "location": "Sunnyvale, CA",
    "posted_at": "2026-09-23",
    "role": "software",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "workday",
    "status": "new",
    "tier": "newgrad",
    "title": "Software Engineer AV HIL Platform and Services (Early Career))",
-   "url": "https://www.linkedin.com/jobs/view/4471134243"
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
   },
   "general-motors:5770290a9eb1": {
    "company": "General Motors",
@@ -165059,6 +165610,18 @@
    "title": "Software Engineer, Data Software Engineering and Cloud Platforms, Early Careers",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418"
   },
+  "general-motors:a07dc457ec24": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Lockport, New York, United States of America",
+   "posted_at": "2026-12-04",
+   "role": "qa-test",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Quality Assurance Lead - Lockport",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Lockport-New-York-United-States-of-America/Quality-Assurance-Lead---Lockport_JR-202624552"
+  },
   "general-motors:a24923f0a5b0": {
    "company": "General Motors",
    "first_seen": "2026-11-11",
@@ -165082,6 +165645,18 @@
    "tier": "intern",
    "title": "Summer Intern - Research and Development - Machine Learning for Automation 🎓",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Machine-Learning-for-Automation_JR-202621724"
+  },
+  "general-motors:a40a9cdf8e3c": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Sunnyvale, CA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer AV HIL Platform and Services – Early Career",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer-AV-HIL-Platform-and-Services--Early-Career-_JR-202625139"
   },
   "general-motors:a54322fe0846": {
    "company": "General Motors",
@@ -165148,6 +165723,18 @@
    "tier": "experienced",
    "title": "Interior Vehicle Systems Engineer (VSE)",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Interior-Vehicle-Systems-Engineer--VSE-_JR-202620685"
+  },
+  "general-motors:b64e40a7b1d8": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Warren, Michigan, United States of America",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Product Software Engineering Designer - NX & CAD Designer",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Engineering-Designer_JR-202624033"
   },
   "general-motors:ba0bf31a9e2e": {
    "company": "General Motors",
@@ -165228,6 +165815,18 @@
    "tier": "intern",
    "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
    "url": "https://www.linkedin.com/jobs/view/4475086381"
+  },
+  "general-motors:c7a59878a40a": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Warren, Michigan, United States of America",
+   "posted_at": "2026-12-05",
+   "role": "qa-test",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Supplier Quality Engineer",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Supplier-Quality-Engineer_JR-202624929"
   },
   "general-motors:c820128348b7": {
    "company": "General Motors",
@@ -165369,6 +165968,18 @@
    "tier": "intern",
    "title": "ADAS Software Engineer Intern - Adpt",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern--ADAS-Software-Engineer--ADPT_JR-202621820"
+  },
+  "general-motors:d7236a5aea21": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Romulus, Michigan, United States of America",
+   "posted_at": "2026-12-05",
+   "role": "qa-test",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Quality Engineer — Machining",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Romulus-Michigan-United-States-of-America/Quality-Engineer---Machining_JR-202624922"
   },
   "general-motors:d75591d0436a": {
    "company": "General Motors",
@@ -165594,6 +166205,18 @@
    "tier": "experienced",
    "title": "Lead AI Software Engineer - (Enterprise Transformation)",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Lead-AI-Workflow-Engineer---Enterprise-Transformation_JR-202615997"
+  },
+  "general-motors:f47cace2efaa": {
+   "company": "General Motors",
+   "first_seen": "2026-12-05",
+   "location": "Milford, Michigan, United States of America",
+   "posted_at": "2026-12-02",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202624990"
   },
   "general-motors:f509d9ccc71f": {
    "company": "General Motors",
@@ -178548,6 +179171,18 @@
    "tier": "newgrad",
    "title": "Software Engineer 1 - Multiple Teams",
    "url": "https://careers.heb.com/jobs/231773?icims=1"
+  },
+  "h-e-b:c4ffbbdac5ca": {
+   "company": "H-E-B",
+   "first_seen": "2026-12-05",
+   "location": "Austin, TX; San Antonio, TX",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1",
+   "url": "https://recruiting-gateway-heb.icims.com/jobs/238089/job?mobile=true&needsRedirect=false"
   },
   "h-r-block:203761e2ffee": {
    "checked_at": "2026-11-24",
@@ -194816,6 +195451,18 @@
    "title": "Embedded Systems Reverse Engineer Intern",
    "url": "https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us"
   },
+  "integration-innovation-i3:ea5ee34d3f6e": {
+   "company": "Integration Innovation (i3)",
+   "first_seen": "2026-12-05",
+   "location": "Huntsville, AL",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering Intern",
+   "url": "https://i3-corps.jibeapply.com/jobs/5819?icims=1&lang=en-us"
+  },
   "integration-innovation-inc:3d92be28e38a": {
    "checked_at": "2026-11-22",
    "closed_at": "2026-11-22",
@@ -194970,6 +195617,18 @@
    "tier": "experienced",
    "title": "Ocotillo Technology Fabrication Defect Metrology Systems Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Ocotillo-Technology-Fabrication-Defect-Metrology-Systems-Engineer_JR0287017"
+  },
+  "intel:106c837ab37b": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-05",
+   "role": "frontend",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Front End Finance Analyst",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Arizona-Phoenix/Front-End-Finance-Analyst_JR0289265-1"
   },
   "intel:14d9db75847e": {
    "checked_at": "2026-11-30",
@@ -195287,6 +195946,30 @@
    "tier": "experienced",
    "title": "Data Scientist",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Data-Scientist_JR0288775"
+  },
+  "intel:48099afaee1f": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "US, Oregon, Hillsboro",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "EDA Tools Software Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/EDA-Tools-Software-Engineer_JR0289632"
+  },
+  "intel:490467804705": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "US, Oregon, Hillsboro",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "WPM Planar Chemical Delivery Systems Engineer Contract",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/WPM-Planar-Chemical-Delivery-Systems-Engineer-Contract_JR0289752"
   },
   "intel:4e227cfdf4fb": {
    "company": "Intel",
@@ -195673,6 +196356,18 @@
    "title": "GPU Driver and Graphics Performance Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479365622"
   },
+  "intel:8535452d9a5d": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "3 Locations",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Graphics Software Development Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/Graphics-Software-Development-Engineer_JR0289263"
+  },
   "intel:882323bcf73b": {
    "company": "Intel",
    "first_seen": "2026-10-16",
@@ -195748,6 +196443,18 @@
    "tier": "experienced",
    "title": "GPU Software Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/GPU-Software-Engineer_JR0288223"
+  },
+  "intel:a149c378ef4f": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "US, California, Folsom",
+   "posted_at": "2026-11-18",
+   "role": "embedded",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "GPU Compiler Software Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/GPU-Compiler-Software-Engineer_JR0289160"
   },
   "intel:a43c144d1610": {
    "company": "Intel",
@@ -195975,6 +196682,18 @@
    "tier": "experienced",
    "title": "Memory Firmware Engineer",
    "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Memory-Firmware-Engineer_JR0288422"
+  },
+  "intel:c1c0d7d8a21e": {
+   "company": "Intel",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-12-01",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Development Tools Software Engineer",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621"
   },
   "intel:c694b4455d94": {
    "company": "Intel",
@@ -214948,6 +215667,19 @@
    "title": "AI Frontend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4471112487"
   },
+  "klas-research:9accf3fb7e3e": {
+   "company": "KLAS Research",
+   "first_seen": "2026-12-05",
+   "location": "Pleasant Grove, UT, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Scientist",
+   "url": "https://www.linkedin.com/jobs/view/4497563919"
+  },
   "klas-research:aba8dda5e2e5": {
    "checked_at": "2026-11-27",
    "closed_at": "2026-11-27",
@@ -218273,6 +219005,19 @@
    "tier": "experienced",
    "title": "AWS Cloud Engineer",
    "url": "https://www.linkedin.com/jobs/view/4449410616"
+  },
+  "leidos:0f7b12e8d36d": {
+   "company": "Leidos",
+   "first_seen": "2026-12-05",
+   "location": "Annapolis Junction, MD, USA",
+   "posted_at": "2026-12-02",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer 25k Sign on Bonus",
+   "url": "https://www.linkedin.com/jobs/view/4495148266"
   },
   "leidos:0fad26e56c06": {
    "checked_at": "2026-11-21",
@@ -224144,6 +224889,19 @@
    "title": "Experienced DevOps Engineer",
    "url": "https://www.linkedin.com/jobs/view/4441022423"
   },
+  "lux-aeterna:40df01978aa1": {
+   "company": "Lux Aeterna",
+   "first_seen": "2026-12-05",
+   "location": "Denver, CO, USA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Summer Internship - Software Engineering Intern, Ground & Operations",
+   "url": "https://www.linkedin.com/jobs/view/4498595635"
+  },
   "luxoft:1fd7c70e951c": {
    "checked_at": "2026-11-28",
    "closed_at": "2026-11-28",
@@ -228640,6 +229398,18 @@
    "title": "Platform Data Engineer - US Defense Public Sector",
    "url": "https://www.linkedin.com/jobs/view/4382952536"
   },
+  "mckinstry:e6bd63d9187a": {
+   "company": "McKinstry",
+   "first_seen": "2026-12-05",
+   "location": "Seattle, WA",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI Software Development Intern",
+   "url": "https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false"
+  },
   "mclane-company-inc:87b7c41dfee2": {
    "checked_at": "2026-11-21",
    "company": "McLane Company, Inc.",
@@ -232760,6 +233530,20 @@
    "tier": "experienced",
    "title": "Data Scientist, CoreAI",
    "url": "https://www.linkedin.com/jobs/view/4490346959"
+  },
+  "microsoft:4048ac3117d1": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-05",
+   "location": "Redmond, WA, US; Reston, VA, US",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II - CTJ - Poly",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115246",
+   "workplace": "On-site"
   },
   "microsoft:40f9c9c45fc6": {
    "company": "Microsoft",
@@ -241133,6 +241917,18 @@
    "title": "Site Reliability Engineer",
    "url": "https://www.linkedin.com/jobs/view/4472648121"
   },
+  "ncr-voyix:8c665e83ca6d": {
+   "company": "NCR Voyix",
+   "first_seen": "2026-12-05",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-3"
+  },
   "ncr-voyix:a9788ce07b49": {
    "checked_at": "2026-11-30",
    "company": "NCR Voyix",
@@ -241239,6 +242035,19 @@
    "tier": "intern",
    "title": "Forward Deployed AI Engineer Intern",
    "url": "https://nebraskamed.wd5.myworkdayjobs.com/nm/job/Omaha-NE/Intern---Forward-Deployed-AI-Engineer_REQ-38924"
+  },
+  "nectar:0b6253c8c508": {
+   "company": "Nectar",
+   "first_seen": "2026-12-05",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Member of Technical Staff, Infrastructure",
+   "url": "https://www.linkedin.com/jobs/view/4498816728"
   },
   "nectar:54046b5eb163": {
    "checked_at": "2026-11-30",
@@ -244573,6 +245382,18 @@
    "tier": "experienced",
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4468927148"
+  },
+  "nike:15c56577fcf0": {
+   "company": "Nike",
+   "first_seen": "2026-12-05",
+   "location": "Beaverton, OR",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1 - CP&I",
+   "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-98392"
   },
   "nike:3d9539720864": {
    "company": "Nike",
@@ -251912,6 +252733,18 @@
    "title": "Inference Performance Engineer, Agent Driven Inference Optimization",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Inference-Performance-Engineer--AI-Inference-Configuration-Optimization_JR2021689"
   },
+  "nvidia:76f1c1ddf2f4": {
+   "company": "NVIDIA",
+   "first_seen": "2026-12-05",
+   "location": "Canada; Santa Clara, CA; United States",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Agentic AI Engineer Intern - Summer 2027 🎓",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524"
+  },
   "nvidia:76ffdd018335": {
    "company": "Nvidia",
    "first_seen": "2026-12-02",
@@ -254033,6 +254866,19 @@
    "title": "Robotics Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4485387637"
   },
+  "oclc:543be6f6de9a": {
+   "company": "OCLC",
+   "first_seen": "2026-12-05",
+   "location": "Dublin, OH, USA",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Summer Intern",
+   "url": "https://www.linkedin.com/jobs/view/4498846141"
+  },
   "oclc:5c0fb0097357": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -254047,6 +254893,18 @@
    "tier": "newgrad",
    "title": "Associate Software Engineer - Search Team",
    "url": "https://www.linkedin.com/jobs/view/4483161801"
+  },
+  "oclc:7e7921dbac51": {
+   "company": "OCLC",
+   "first_seen": "2026-12-05",
+   "location": "Dublin, OH",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982"
   },
   "octant-bio:594d23c3d0ef": {
    "company": "Octant Bio",
@@ -270576,6 +271434,19 @@
    "title": "Information Security Systems Engineer (ISSE)",
    "url": "https://www.linkedin.com/jobs/view/4469945370"
   },
+  "peraton:fd0edd9ad4c5": {
+   "company": "Peraton",
+   "first_seen": "2026-12-05",
+   "location": "Chantilly, VA, USA",
+   "posted_at": "2026-12-05",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497597369"
+  },
   "percepta:f1b8b937e181": {
    "checked_at": "2026-11-28",
    "company": "Percepta",
@@ -274701,6 +275572,20 @@
    "tier": "intern",
    "title": "Software Engineer Intern - Summer 2027",
    "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true"
+  },
+  "podium-automation:ee3c61af483e": {
+   "company": "Podium Automation",
+   "employer_url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8/application?embed=true",
+   "first_seen": "2026-12-05",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-03",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern (Summer 2027)",
+   "url": "https://www.linkedin.com/jobs/view/4498180845"
   },
   "podium:48c1ecbd0663": {
    "company": "Podium",
@@ -295538,6 +296423,18 @@
    "title": "Systems Engineer Co-op",
    "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Summer-2027-_R-03231-1"
   },
+  "saab:5d047f5e17f1": {
+   "company": "Saab",
+   "first_seen": "2026-12-05",
+   "location": "East Syracuse, NY",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Systems Engineering Co-op",
+   "url": "https://saabusa.wd1.myworkdayjobs.com/saab_careers/job/East-Syracuse-NY-Collamer/Systems-Engineering-Co-Op--Spring---Summer-2027-_R-03230-1"
+  },
   "saab:79209c2a7b41": {
    "company": "Saab",
    "first_seen": "2026-09-05",
@@ -315588,6 +316485,18 @@
    "title": "Full Stack Software Engineer (Components)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8839057002?gh_jid=8839057002"
   },
+  "spacex:684d95a885cf": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-05",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-04",
+   "role": "devops-sre",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer (Silicon Engineering)   ",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8973113002?gh_jid=8973113002"
+  },
   "spacex:689fdab516ab": {
    "company": "SpaceX",
    "first_seen": "2026-08-30",
@@ -322492,6 +323401,7 @@
   },
   "staples:8fdd981774d6": {
    "company": "Staples",
+   "employer_url": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
    "first_seen": "2026-12-03",
    "location": "Framingham, MA",
    "posted_at": "2026-12-03",
@@ -322559,6 +323469,18 @@
    "tier": "experienced",
    "title": "engineer lead, SRE - ST",
    "url": "https://www.linkedin.com/jobs/view/4478135271"
+  },
+  "starfish-space:6947e674ecaa": {
+   "company": "Starfish Space",
+   "first_seen": "2026-12-05",
+   "location": "Tukwila, WA",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e/application?embed=true"
   },
   "starkey-hearing:12550f301686": {
    "checked_at": "2026-12-04",
@@ -327289,6 +328211,20 @@
    "title": "Software Engineering Intern - Software Engineering",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Summer-2027-Internship---Software-Engineering---Michigan_R572632-1"
   },
+  "stryker:81dd2364aa38": {
+   "company": "Stryker",
+   "first_seen": "2026-12-05",
+   "location": "Weston, FL, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Data Engineer, Enterprise Data (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4497388543",
+   "workplace": "Remote"
+  },
   "stryker:9f6521d00198": {
    "company": "Stryker",
    "first_seen": "2026-08-31",
@@ -327312,6 +328248,20 @@
    "tier": "intern",
    "title": "Software Engineering Intern - Multiple Teams",
    "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Fort-Wayne-Indiana/Summer-2027-Internship---Software-Engineering---Indiana_R572631"
+  },
+  "stryker:b3e92e89f79d": {
+   "company": "Stryker",
+   "first_seen": "2026-12-05",
+   "location": "Kalamazoo, MI, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Data Engineer, Enterprise Data (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4497500111",
+   "workplace": "Remote"
   },
   "stryker:d2ab2ee223d0": {
    "checked_at": "2026-11-29",
@@ -330688,6 +331638,18 @@
    "title": "AI Engineering Intern",
    "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ380765"
   },
+  "t-mobile:9702342cfab6": {
+   "company": "T-Mobile",
+   "first_seen": "2026-12-05",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Intern_REQ384169"
+  },
   "t-mobile:97b609f08644": {
    "company": "T-Mobile",
    "first_seen": "2026-10-28",
@@ -330741,6 +331703,18 @@
    "tier": "intern",
    "title": "Summer 2027 Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4480341786"
+  },
+  "t-mobile:a07acee38995": {
+   "company": "T-Mobile",
+   "first_seen": "2026-12-05",
+   "location": "Bellevue, WA",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering AI & Data Intelligence Intern",
+   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Software-Engineering--AI---Data-Intelligence-Internship_REQ384364"
   },
   "t-mobile:a26ddae3d559": {
    "company": "T-Mobile",
@@ -331135,6 +332109,18 @@
    "tier": "experienced",
    "title": "Software Developer, Entry to Junior",
    "url": "https://www.linkedin.com/jobs/view/4485287809"
+  },
+  "tactile-medical:16206e70c6e8": {
+   "company": "Tactile Medical",
+   "first_seen": "2026-12-05",
+   "location": "Minneapolis, MN",
+   "posted_at": "2026-12-05",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Digital Firmware Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"
   },
   "tailscale:d4037af6c9e9": {
    "checked_at": "2026-12-04",
@@ -333139,6 +334125,18 @@
    "title": "Lead Security Engineer - Threat Management Platforms & Integrations",
    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Security-Engineer---Threat-Management-Platforms---Integrations_R0000477108"
   },
+  "target:078a4800897c": {
+   "company": "Target",
+   "first_seen": "2026-12-05",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+   "posted_at": "2026-12-03",
+   "role": "mobile",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Android Engineer - Stores Mobile App",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Stores-Mobile-App_R0000482045"
+  },
   "target:0f437de75cff": {
    "company": "Target",
    "first_seen": "2026-08-20",
@@ -333150,6 +334148,18 @@
    "tier": "experienced",
    "title": "Lead Data Scientist - Advanced AI (Applied ML, Agentic, Gen AI)",
    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Data-Scientist---Advanced-AI--Applied-ML--Agentic--Gen-AI-_R0000448527"
+  },
+  "target:1113abc7b03a": {
+   "company": "Target",
+   "first_seen": "2026-12-05",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+   "posted_at": "2026-12-02",
+   "role": "security",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Engineer, Security Engineering – Secrets Portal",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Engineer--Security-Engineering---Secrets-Portal_R0000480635"
   },
   "target:159d37e8ab37": {
    "company": "Target",
@@ -333548,6 +334558,18 @@
    "title": "Lead Data Scientist - Recommendations (applied ML, Reinforcement Learning, Contextual Bandit Design)",
    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Lead-Data-Scientist---Recommendations--applied-ML--Reinforcement-Learning--Contextual-Bandit-Design-_R0000475165"
   },
+  "target:a129d801bedb": {
+   "company": "Target",
+   "first_seen": "2026-12-05",
+   "location": "2 Locations",
+   "posted_at": "2026-11-25",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead AI Engineer - Advanced AI (Gen AI, LLM Ops, Applied ML, ML Ops)",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-AI-Engineer---Advanced-AI--Gen-AI--LLM-Ops--Applied-ML--ML-Ops-_R0000481265"
+  },
   "target:a449becbedef": {
    "applied_on": "2026-10-25",
    "applied_via": "autoapply",
@@ -333647,6 +334669,18 @@
    "tier": "experienced",
    "title": "Lead Engineer - Network Operating System, Software  Developer",
    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Lead-Engineer---Network-Operating-System--Software--Developer_R0000449204"
+  },
+  "target:bed45c7061a1": {
+   "company": "Target",
+   "first_seen": "2026-12-05",
+   "location": "7000 Target Pkwy N,NCD-0375 Brooklyn Park,MN 55445",
+   "posted_at": "2026-12-01",
+   "role": "mobile",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Android Engineer – Mobile Application Platform",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Android-Engineer---Mobile-Application-Platform_R0000480296-1"
   },
   "target:c95c873cfebf": {
    "company": "Target",
@@ -335705,6 +336739,20 @@
    "url": "https://www.linkedin.com/jobs/view/4495017905",
    "workplace": "Remote"
   },
+  "tech-ladies:48a75913b79a": {
+   "company": "Tech Ladies®",
+   "first_seen": "2026-12-05",
+   "location": "Kalamazoo, MI, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Data Engineer, Enterprise Data (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4497537175",
+   "workplace": "Remote"
+  },
   "tech-ladies:4fab97b6f275": {
    "checked_at": "2026-12-03",
    "company": "Tech Ladies®",
@@ -337024,6 +338072,30 @@
    "title": "Jr Software Development / Tech Support Engineer",
    "url": "https://www.linkedin.com/jobs/view/4473821472"
   },
+  "terrapower:b0e53bfe1ce0": {
+   "company": "TerraPower",
+   "first_seen": "2026-12-05",
+   "location": "Bellevue, WA",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Digital Twin Developer Intern",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"
+  },
+  "terrapower:cf49376278a2": {
+   "company": "TerraPower",
+   "first_seen": "2026-12-05",
+   "location": "Bellevue, WA",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI Developer Intern - Finance",
+   "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"
+  },
   "terzo:8146555ee78d": {
    "checked_at": "2026-11-25",
    "closed_at": "2026-11-25",
@@ -337151,6 +338223,19 @@
    "tier": "intern",
    "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)",
    "url": "https://www.linkedin.com/jobs/view/4491269711"
+  },
+  "tesla:a1a365b0aa40": {
+   "company": "Tesla",
+   "first_seen": "2026-12-05",
+   "location": "Austin, TX, USA",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+   "url": "https://www.linkedin.com/jobs/view/4498828737"
   },
   "tesla:aba7c1f703cc": {
    "company": "Tesla",
@@ -348205,6 +349290,19 @@
    "title": "Data Engineering Intern - Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4466127680"
   },
+  "tokio-marine-hcc:4866d1e37a80": {
+   "company": "Tokio Marine HCC",
+   "first_seen": "2026-12-05",
+   "location": "Maple Grove, MN, USA",
+   "posted_at": "2026-12-04",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "IT Security Engineer III",
+   "url": "https://www.linkedin.com/jobs/view/4497591293"
+  },
   "tokyo-electron-us:089fb05c7668": {
    "checked_at": "2026-11-27",
    "closed_at": "2026-11-27",
@@ -357635,6 +358733,18 @@
    "title": "2027 Summer Software Development Intern",
    "url": "https://www.linkedin.com/jobs/view/4482755881"
   },
+  "us-foods:364c93c9cc93": {
+   "company": "US Foods",
+   "first_seen": "2026-12-05",
+   "location": "Rosemont, IL",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Application Developer Intern",
+   "url": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447"
+  },
   "us-foods:781ed9f9f75d": {
    "checked_at": "2026-10-02",
    "company": "US Foods",
@@ -358637,6 +359747,19 @@
    "tier": "newgrad",
    "title": "Embedded Firmware Engineer 1",
    "url": "https://careers.gov2x.com/jobs/62490?icims=1"
+  },
+  "v4c-ai:ab802ecf7bd1": {
+   "company": "v4c.ai",
+   "first_seen": "2026-12-05",
+   "location": "Phoenix, AZ, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer (Hybrid - Frisco, TX or Phoenix, AZ)",
+   "url": "https://www.linkedin.com/jobs/view/4498814986"
   },
   "vaccine-vets:98e34f2b3020": {
    "checked_at": "2026-12-04",
@@ -371675,6 +372798,19 @@
    "title": "DevOps Systems Engineer with Security Clearance",
    "url": "https://www.linkedin.com/jobs/view/4488931380"
   },
+  "white-sky-technologies-llc:bf4f545b1b65": {
+   "company": "White Sky Technologies LLC",
+   "first_seen": "2026-12-05",
+   "location": "San Antonio, TX, USA",
+   "posted_at": "2026-12-04",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Cloud Engineer- Texas",
+   "url": "https://www.linkedin.com/jobs/view/4496143227"
+  },
   "white-sky-technologies-llc:f9d3dc4a90f1": {
    "checked_at": "2026-11-23",
    "company": "White Sky Technologies LLC",
@@ -378352,12 +379488,12 @@
   "AMD": {
    "best": 400,
    "last": 400,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Abridge": {
    "best": 50,
    "last": 35,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Adobe": {
    "best": 190,
@@ -378367,7 +379503,7 @@
   "Affirm": {
    "best": 246,
    "last": 226,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Airbnb": {
    "best": 218,
@@ -378377,7 +379513,7 @@
   "Airtable": {
    "best": 16,
    "last": 9,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Amazon": {
    "best": 100,
@@ -378386,17 +379522,17 @@
   },
   "American Express": {
    "best": 500,
-   "last": 362,
-   "last_ok": "2026-12-04"
+   "last": 361,
+   "last_ok": "2026-12-05"
   },
   "Anduril": {
    "best": 2636,
    "last": 2598,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Anthropic": {
    "best": 684,
-   "last": 664,
+   "last": 667,
    "last_ok": "2026-12-05"
   },
   "Anysphere": {
@@ -378406,13 +379542,13 @@
   },
   "Apple": {
    "best": 186,
-   "last": 142,
+   "last": 136,
    "last_ok": "2026-12-05"
   },
   "Applied Intuition": {
    "best": 336,
-   "last": 323,
-   "last_ok": "2026-12-04"
+   "last": 321,
+   "last_ok": "2026-12-05"
   },
   "Applied Materials": {
    "best": 195,
@@ -378421,13 +379557,13 @@
   },
   "Asana": {
    "best": 126,
-   "last": 110,
-   "last_ok": "2026-12-04"
+   "last": 111,
+   "last_ok": "2026-12-05"
   },
   "Attentive": {
    "best": 39,
    "last": 31,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Auto-Owners Insurance": {
    "best": 105,
@@ -378437,17 +379573,17 @@
   "Berkshire Hathaway Energy": {
    "best": 184,
    "last": 176,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Betterment": {
    "best": 32,
    "last": 20,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Block": {
    "best": 231,
-   "last": 180,
-   "last_ok": "2026-12-04"
+   "last": 178,
+   "last_ok": "2026-12-05"
   },
   "Boeing": {
    "best": 196,
@@ -378457,37 +379593,37 @@
   "Brex": {
    "best": 299,
    "last": 262,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "CVS Health": {
    "best": 200,
-   "last": 0,
-   "last_ok": "2026-12-02"
+   "last": 200,
+   "last_ok": "2026-12-05"
   },
   "Capital One": {
    "best": 171,
-   "last": 0,
-   "last_ok": "2026-11-27"
+   "last": 156,
+   "last_ok": "2026-12-05"
   },
   "Carta": {
    "best": 82,
    "last": 81,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Cerebras": {
    "best": 137,
-   "last": 112,
-   "last_ok": "2026-12-04"
+   "last": 111,
+   "last_ok": "2026-12-05"
   },
   "Checkr": {
    "best": 51,
-   "last": 35,
-   "last_ok": "2026-12-04"
+   "last": 36,
+   "last_ok": "2026-12-05"
   },
   "Chime": {
    "best": 84,
    "last": 77,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Cisco": {
    "best": 151,
@@ -378502,88 +379638,88 @@
   },
   "Cloudflare": {
    "best": 550,
-   "last": 538,
-   "last_ok": "2026-12-04"
+   "last": 539,
+   "last_ok": "2026-12-05"
   },
   "Cognition": {
    "best": 127,
    "last": 127,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Coinbase": {
    "best": 286,
-   "last": 260,
-   "last_ok": "2026-12-04"
+   "last": 259,
+   "last_ok": "2026-12-05"
   },
   "DTCC": {
    "best": 459,
-   "last": 434,
-   "last_ok": "2026-12-04"
+   "last": 422,
+   "last_ok": "2026-12-05"
   },
   "Databricks": {
    "best": 928,
-   "last": 848,
-   "last_ok": "2026-12-04"
+   "last": 846,
+   "last_ok": "2026-12-05"
   },
   "Datadog": {
    "best": 456,
-   "last": 391,
-   "last_ok": "2026-12-04"
+   "last": 392,
+   "last_ok": "2026-12-05"
   },
   "Decagon": {
    "best": 148,
-   "last": 91,
-   "last_ok": "2026-12-04"
+   "last": 90,
+   "last_ok": "2026-12-05"
   },
   "Dell Technologies": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Discord": {
    "best": 52,
-   "last": 31,
-   "last_ok": "2026-12-04"
+   "last": 32,
+   "last_ok": "2026-12-05"
   },
   "DoorDash": {
    "best": 475,
    "last": 399,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Dropbox": {
-   "best": 76,
-   "last": 76,
-   "last_ok": "2026-12-04"
+   "best": 78,
+   "last": 78,
+   "last_ok": "2026-12-05"
   },
   "Duolingo": {
    "best": 92,
    "last": 58,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Elastic": {
    "best": 430,
-   "last": 366,
-   "last_ok": "2026-12-04"
+   "last": 364,
+   "last_ok": "2026-12-05"
   },
   "ElevenLabs": {
    "best": 256,
    "last": 95,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Emerson Electric": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Expedia Group": {
    "best": 134,
-   "last": 0,
-   "last_ok": "2026-11-27"
+   "last": 112,
+   "last_ok": "2026-12-05"
   },
   "Faire": {
    "best": 82,
    "last": 73,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Fidelity National Information Services": {
    "best": 183,
@@ -378592,33 +379728,33 @@
   },
   "Figma": {
    "best": 165,
-   "last": 135,
-   "last_ok": "2026-12-04"
+   "last": 132,
+   "last_ok": "2026-12-05"
   },
   "Flexport": {
    "best": 218,
-   "last": 211,
-   "last_ok": "2026-12-04"
+   "last": 214,
+   "last_ok": "2026-12-05"
   },
   "GM Financial": {
    "best": 132,
    "last": 111,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "General Motors": {
    "best": 199,
-   "last": 0,
-   "last_ok": "2026-11-16"
+   "last": 193,
+   "last_ok": "2026-12-05"
   },
   "GitLab": {
    "best": 259,
-   "last": 228,
-   "last_ok": "2026-12-04"
+   "last": 231,
+   "last_ok": "2026-12-05"
   },
   "Glean": {
    "best": 137,
    "last": 116,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Google": {
    "best": 100,
@@ -378627,13 +379763,13 @@
   },
   "Gusto": {
    "best": 104,
-   "last": 83,
-   "last_ok": "2026-12-04"
+   "last": 84,
+   "last_ok": "2026-12-05"
   },
   "Harvey": {
    "best": 396,
-   "last": 366,
-   "last_ok": "2026-12-04"
+   "last": 367,
+   "last_ok": "2026-12-05"
   },
   "Hewlett Packard Enterprise": {
    "best": 200,
@@ -378643,52 +379779,52 @@
   "Honeywell": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "IMC Trading": {
    "best": 176,
    "last": 142,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Instacart": {
    "best": 131,
-   "last": 100,
-   "last_ok": "2026-12-04"
+   "last": 104,
+   "last_ok": "2026-12-05"
   },
   "Intel": {
    "best": 173,
-   "last": 0,
-   "last_ok": "2026-11-16"
+   "last": 160,
+   "last_ok": "2026-12-05"
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 425,
-   "last_ok": "2026-12-04"
+   "last": 429,
+   "last_ok": "2026-12-05"
   },
   "Komodo Health": {
    "best": 37,
-   "last": 18,
-   "last_ok": "2026-12-04"
+   "last": 19,
+   "last_ok": "2026-12-05"
   },
   "Lazard": {
    "best": 137,
    "last": 85,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Linear": {
    "best": 34,
-   "last": 31,
-   "last_ok": "2026-12-04"
+   "last": 30,
+   "last_ok": "2026-12-05"
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 198,
-   "last_ok": "2026-12-04"
+   "last": 262,
+   "last_ok": "2026-12-05"
   },
   "Lyft": {
    "best": 195,
    "last": 147,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Marqeta": {
    "best": 2,
@@ -378703,7 +379839,7 @@
   "Match Group": {
    "best": 81,
    "last": 74,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "McKesson": {
    "best": 194,
@@ -378713,7 +379849,7 @@
   "Mercury": {
    "best": 80,
    "last": 67,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Microsoft": {
    "best": 150,
@@ -378722,18 +379858,18 @@
   },
   "MongoDB": {
    "best": 433,
-   "last": 431,
-   "last_ok": "2026-12-04"
+   "last": 433,
+   "last_ok": "2026-12-05"
   },
   "NOV": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Navy Federal": {
    "best": 189,
    "last": 132,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Netflix": {
    "best": 10,
@@ -378743,17 +379879,17 @@
   "Nokia": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Notion": {
    "best": 179,
-   "last": 176,
-   "last_ok": "2026-12-04"
+   "last": 177,
+   "last_ok": "2026-12-05"
   },
   "Nuro": {
    "best": 111,
    "last": 99,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Nvidia": {
    "best": 197,
@@ -378762,12 +379898,12 @@
   },
   "Okta": {
    "best": 400,
-   "last": 361,
-   "last_ok": "2026-12-04"
+   "last": 360,
+   "last_ok": "2026-12-05"
   },
   "OpenAI": {
    "best": 885,
-   "last": 883,
+   "last": 884,
    "last_ok": "2026-12-05"
   },
   "OpenEvidence": {
@@ -378778,37 +379914,37 @@
   "Oracle": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "PagerDuty": {
    "best": 61,
    "last": 51,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Palantir": {
    "best": 324,
    "last": 302,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Peloton": {
    "best": 61,
    "last": 48,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Perplexity": {
    "best": 151,
    "last": 143,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Pinterest": {
    "best": 225,
-   "last": 146,
-   "last_ok": "2026-12-04"
+   "last": 144,
+   "last_ok": "2026-12-05"
   },
   "Plaid": {
    "best": 149,
    "last": 140,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "RELX": {
    "best": 196,
@@ -378817,28 +379953,28 @@
   },
   "Ramp": {
    "best": 187,
-   "last": 178,
-   "last_ok": "2026-12-04"
+   "last": 185,
+   "last_ok": "2026-12-05"
   },
   "Reddit": {
-   "best": 168,
-   "last": 168,
-   "last_ok": "2026-12-04"
+   "best": 171,
+   "last": 171,
+   "last_ok": "2026-12-05"
   },
   "Replit": {
    "best": 79,
    "last": 38,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Robinhood": {
    "best": 182,
-   "last": 179,
-   "last_ok": "2026-12-04"
+   "last": 182,
+   "last_ok": "2026-12-05"
   },
   "Roblox": {
    "best": 277,
-   "last": 258,
-   "last_ok": "2026-12-04"
+   "last": 257,
+   "last_ok": "2026-12-05"
   },
   "Salesforce": {
    "best": 178,
@@ -378847,43 +379983,43 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 299,
-   "last_ok": "2026-12-04"
+   "last": 298,
+   "last_ok": "2026-12-05"
   },
   "Scale AI": {
    "best": 228,
-   "last": 161,
-   "last_ok": "2026-12-04"
+   "last": 160,
+   "last_ok": "2026-12-05"
   },
   "Sierra": {
    "best": 220,
    "last": 203,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1535,
-   "last_ok": "2026-12-04"
+   "last": 1591,
+   "last_ok": "2026-12-05"
   },
   "Snowflake": {
    "best": 401,
-   "last": 401,
-   "last_ok": "2026-12-04"
+   "last": 398,
+   "last_ok": "2026-12-05"
   },
   "SoFi": {
    "best": 64,
    "last": 58,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "SpaceX": {
    "best": 3372,
-   "last": 3372,
-   "last_ok": "2026-12-04"
+   "last": 3361,
+   "last_ok": "2026-12-05"
   },
   "Spotify": {
    "best": 110,
    "last": 110,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Stripe": {
    "best": 795,
@@ -378893,12 +380029,12 @@
   "Suno": {
    "best": 73,
    "last": 49,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Target": {
    "best": 200,
-   "last": 0,
-   "last_ok": "2026-11-23"
+   "last": 192,
+   "last_ok": "2026-12-05"
   },
   "Tesla": {
    "best": 0,
@@ -378923,13 +380059,13 @@
   },
   "Twilio": {
    "best": 154,
-   "last": 101,
-   "last_ok": "2026-12-04"
+   "last": 102,
+   "last_ok": "2026-12-05"
   },
   "Two Sigma": {
    "best": 68,
    "last": 67,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Uber": {
    "best": 0,
@@ -378940,12 +380076,12 @@
   "Upstart": {
    "best": 101,
    "last": 74,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Vanta": {
    "best": 112,
    "last": 56,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Verizon": {
    "best": 142,
@@ -378955,7 +380091,7 @@
   "Verkada": {
    "best": 354,
    "last": 341,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Visa": {
    "best": 183,
@@ -378964,13 +380100,13 @@
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 77,
-   "last_ok": "2026-12-04"
+   "last": 88,
+   "last_ok": "2026-12-05"
   },
   "Waymo": {
    "best": 382,
-   "last": 337,
-   "last_ok": "2026-12-04"
+   "last": 334,
+   "last_ok": "2026-12-05"
   },
   "Webflow": {
    "best": 31,
@@ -378979,8 +380115,8 @@
   },
   "Whoop": {
    "best": 173,
-   "last": 105,
-   "last_ok": "2026-12-04"
+   "last": 106,
+   "last_ok": "2026-12-05"
   },
   "xAI": {
    "best": 312,
@@ -378988,6 +380124,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-05T00:02:11Z",
+ "updated": "2026-12-05T03:47:43Z",
  "version": 1
 }
