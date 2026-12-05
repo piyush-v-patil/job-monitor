@@ -31278,6 +31278,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10507287/software-development-engineer-aws",
    "yoe": 2
   },
+  "amazon:e858bca14e95": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-05",
+   "location": "Austin, Texas, USA",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, System Health",
+   "url": "https://www.amazon.jobs/en/jobs/10621462/software-development-engineer-ii-system-health",
+   "yoe": 1
+  },
   "amazon:e864cc6c50f9": {
    "company": "Amazon",
    "department": "Software Development",
@@ -48360,6 +48375,18 @@
    "title": "Software Engineer, Research Tools",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/4981828008"
   },
+  "anthropic:1741172a918d": {
+   "company": "Anthropic",
+   "first_seen": "2026-12-05",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-04",
+   "role": "security",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Offensive Hardware Security Engineer, Platform Security",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008"
+  },
   "anthropic:17578e6fd135": {
    "applied_on": "2026-10-27",
    "applied_via": "autoapply",
@@ -49640,6 +49667,18 @@
    "tier": "experienced",
    "title": "Security Engineer / Research Engineer, RL Security",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458420008"
+  },
+  "anthropic:e29a479ae9c5": {
+   "company": "Anthropic",
+   "first_seen": "2026-12-05",
+   "location": "San Francisco, CA",
+   "posted_at": "2026-12-04",
+   "role": "frontend",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Frontend Chip Design Engineer",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5500970008"
   },
   "anthropic:e2bebefaa051": {
    "company": "Anthropic",
@@ -53999,6 +54038,19 @@
    "title": "Site Reliability Engineer — Corporate Email Services",
    "url": "https://jobs.apple.com/en-us/details/200695686/site-reliability-engineer-corporate-email-services"
   },
+  "apple:5e067c6b53a4": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-05",
+   "location": "San Diego",
+   "posted_at": "2026-12-04",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697755/embedded-5g-4g-cellular-physical-layer-data-path-signal-processing-firmware-engineer"
+  },
   "apple:5e5411582ec4": {
    "company": "Apple",
    "department": "Software and Services",
@@ -56132,6 +56184,19 @@
    "title": "Learning Analytics Data Scientist, Employee Experience & Productivity, IS&T",
    "url": "https://jobs.apple.com/en-us/details/200672814/learning-analytics-data-scientist-employee-experience-productivity-is-t"
   },
+  "apple:a7216243b4a7": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Apple Services Engineering",
+   "url": "https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering"
+  },
   "apple:a97665736fed": {
    "company": "Apple",
    "department": "Hardware",
@@ -56729,6 +56794,19 @@
    "tier": "experienced",
    "title": "ML Data Operations Engineer",
    "url": "https://jobs.apple.com/en-us/details/200694411/ml-data-operations-engineer"
+  },
+  "apple:bf3e0c46b38d": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "Seattle",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Embedded Machine Learning Engineer, Wireless Technologies & Ecosystems",
+   "url": "https://jobs.apple.com/en-us/details/200626983/embedded-machine-learning-engineer-wireless-technologies-ecosystems"
   },
   "apple:bf8d482cea1d": {
    "company": "Apple",
@@ -57354,6 +57432,19 @@
    "title": "Machine Learning Engineer- Gen AI",
    "url": "https://jobs.apple.com/en-us/details/200694948/machine-learning-engineer-gen-ai"
   },
+  "apple:d676e7fb64c3": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "Cupertino",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning and Computer Vision Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697592/machine-learning-and-computer-vision-engineer"
+  },
   "apple:d6e6b7ef4952": {
    "company": "Apple",
    "department": "Software and Services",
@@ -57470,6 +57561,19 @@
    "tier": "experienced",
    "title": "DevOps Engineer - Retail Engineering Apps & Services ",
    "url": "https://jobs.apple.com/en-us/details/200693083/devops-engineer-retail-engineering-apps-services"
+  },
+  "apple:d9b0d19e5ecf": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "Cupertino",
+   "posted_at": "2026-12-04",
+   "role": "mobile",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems",
+   "url": "https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems"
   },
   "apple:d9d1f826e22d": {
    "company": "Apple",
@@ -58185,6 +58289,19 @@
    "tier": "experienced",
    "title": "Software Engineer, Triage Services",
    "url": "https://jobs.apple.com/en-us/details/200693271/software-engineer-triage-services"
+  },
+  "apple:f969a1db9161": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-05",
+   "location": "San Diego",
+   "posted_at": "2026-12-04",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200697751/embedded-5g-4g-cellular-physical-layer-data-path-signal-processing-firmware-engineer"
   },
   "apple:f9ac295bd6a0": {
    "company": "Apple",
@@ -255309,6 +255426,22 @@
    "url": "https://jobs.ashbyhq.com/openai/4f0d64b8-bfa7-4c30-9972-a10d74b49075",
    "workplace": "Hybrid"
   },
+  "openai:0b62107c37c0": {
+   "comp": "$401K – $445K • Offers Equity",
+   "company": "OpenAI",
+   "department": "Data Science",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-05",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Scientist, Experimentation Partnerships",
+   "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+   "workplace": "Hybrid"
+  },
   "openai:0c68cacf524d": {
    "comp": "$230K – $385K • Offers Equity",
    "company": "OpenAI",
@@ -256192,6 +256325,22 @@
    "url": "https://jobs.ashbyhq.com/openai/579595e5-0b16-485e-b7c5-102fc7467def",
    "workplace": "Hybrid",
    "yoe": 3
+  },
+  "openai:2dcac39f48bd": {
+   "comp": "$293K – $385K • Offers Equity",
+   "company": "OpenAI",
+   "department": "Research",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-05",
+   "location": "San Francisco",
+   "posted_at": "2026-12-04",
+   "role": "software",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Safety Data Flywheel",
+   "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+   "workplace": "Hybrid"
   },
   "openai:2de8a1cfc50b": {
    "comp": "$255K – $405K • Offers Equity",
@@ -378222,8 +378371,8 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 190,
-   "last_ok": "2026-12-04"
+   "last": 191,
+   "last_ok": "2026-12-05"
   },
   "Airtable": {
    "best": 16,
@@ -378233,7 +378382,7 @@
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "American Express": {
    "best": 500,
@@ -378247,8 +378396,8 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 657,
-   "last_ok": "2026-12-04"
+   "last": 664,
+   "last_ok": "2026-12-05"
   },
   "Anysphere": {
    "best": 137,
@@ -378257,8 +378406,8 @@
   },
   "Apple": {
    "best": 186,
-   "last": 147,
-   "last_ok": "2026-12-04"
+   "last": 142,
+   "last_ok": "2026-12-05"
   },
   "Applied Intuition": {
    "best": 336,
@@ -378474,7 +378623,7 @@
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Gusto": {
    "best": 104,
@@ -378569,7 +378718,7 @@
   "Microsoft": {
    "best": 150,
    "last": 150,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "MongoDB": {
    "best": 433,
@@ -378589,7 +378738,7 @@
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Nokia": {
    "best": 500,
@@ -378619,7 +378768,7 @@
   "OpenAI": {
    "best": 885,
    "last": 883,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "OpenEvidence": {
    "best": 11,
@@ -378739,7 +378888,7 @@
   "Stripe": {
    "best": 795,
    "last": 750,
-   "last_ok": "2026-12-04"
+   "last_ok": "2026-12-05"
   },
   "Suno": {
    "best": 73,
@@ -378839,6 +378988,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-04T21:07:39Z",
+ "updated": "2026-12-05T00:02:11Z",
  "version": 1
 }
