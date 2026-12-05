@@ -29402,6 +29402,21 @@
    "title": "Software Development Engineer, Neuron Collectives, Annapurna Labs",
    "url": "https://www.amazon.jobs/en/jobs/10587264/software-development-engineer-neuron-collectives-annapurna-labs"
   },
+  "amazon:cf4de9fb3ca8": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-05",
+   "location": "Sunnyvale, California, USA",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, Efficiency & Performance, Alloy, Region Flex Efficiency",
+   "url": "https://www.amazon.jobs/en/jobs/10621617/software-development-engineer-ii-efficiency-performance-alloy-region-flex-efficiency",
+   "yoe": 1
+  },
   "amazon:cf59a4107470": {
    "company": "Amazon",
    "department": "Software Development",
@@ -57601,6 +57616,19 @@
    "tier": "experienced",
    "title": "ML Data Operations Engineer",
    "url": "https://jobs.apple.com/en-us/details/200694741/ml-data-operations-engineer"
+  },
+  "apple:d95ae754150b": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-05",
+   "location": "Sunnyvale",
+   "posted_at": "2026-12-05",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Systems Software Engineer, Vision Products Team",
+   "url": "https://jobs.apple.com/en-us/details/200698017/systems-software-engineer-vision-products-team"
   },
   "apple:d962ef621909": {
    "company": "Apple",
@@ -379532,7 +379560,7 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 667,
+   "last": 668,
    "last_ok": "2026-12-05"
   },
   "Anysphere": {
@@ -380124,6 +380152,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-05T03:47:43Z",
+ "updated": "2026-12-05T09:38:04Z",
  "version": 1
 }
