@@ -150908,6 +150908,19 @@
    "title": "Demand Planner III",
    "url": "https://www.linkedin.com/jobs/view/4473102608"
   },
+  "thermo-fisher-scientific:742ff08e89da": {
+   "company": "Thermo Fisher Scientific",
+   "first_seen": "2026-12-06",
+   "location": "Pittsburgh, PA, USA",
+   "posted_at": "2026-12-06",
+   "role": "demand-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Sr. Supply Chain & Demand Planning Specialist",
+   "url": "https://www.linkedin.com/jobs/view/4496403578"
+  },
   "thermo-fisher-scientific:785bc6ccdc6a": {
    "checked_at": "2026-12-01",
    "company": "Thermo Fisher Scientific",
@@ -170003,7 +170016,7 @@
   },
   "Anduril": {
    "best": 2640,
-   "last": 2603,
+   "last": 2601,
    "last_ok": "2026-12-06"
   },
   "Applied Materials": {
@@ -170023,13 +170036,13 @@
   },
   "Boeing": {
    "best": 326,
-   "last": 12,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "CVS Health": {
    "best": 356,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 117,
+   "last_ok": "2026-12-06"
   },
   "Carvana": {
    "best": 1843,
@@ -170043,12 +170056,12 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 846,
+   "last": 845,
    "last_ok": "2026-12-06"
   },
   "DoorDash": {
    "best": 468,
-   "last": 401,
+   "last": 402,
    "last_ok": "2026-12-06"
   },
   "Duolingo": {
@@ -170103,12 +170116,12 @@
   },
   "Land O'Lakes": {
    "best": 138,
-   "last": 4,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 53,
+   "last": 30,
    "last_ok": "2026-12-06"
   },
   "Liquid Death": {
@@ -170117,8 +170130,8 @@
    "last_ok": "2026-12-06"
   },
   "Lucid Motors": {
-   "best": 524,
-   "last": 524,
+   "best": 525,
+   "last": 525,
    "last_ok": "2026-12-06"
   },
   "Lyft": {
@@ -170143,12 +170156,12 @@
   },
   "Mondelez": {
    "best": 470,
-   "last": 453,
+   "last": 454,
    "last_ok": "2026-12-06"
   },
   "Nike": {
    "best": 182,
-   "last": 3,
+   "last": 30,
    "last_ok": "2026-12-06"
   },
   "Nuro": {
@@ -170183,7 +170196,7 @@
   },
   "PepsiCo": {
    "best": 319,
-   "last": 190,
+   "last": 189,
    "last_ok": "2026-12-06"
   },
   "Pinterest": {
@@ -170193,7 +170206,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 291,
+   "last": 298,
    "last_ok": "2026-12-06"
   },
   "Saronic": {
@@ -170203,7 +170216,7 @@
   },
   "SpaceX": {
    "best": 3367,
-   "last": 3363,
+   "last": 3361,
    "last_ok": "2026-12-06"
   },
   "Stripe": {
@@ -170213,7 +170226,7 @@
   },
   "Stryker": {
    "best": 420,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "Target": {
@@ -170233,7 +170246,7 @@
   },
   "Unilever": {
    "best": 204,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-06"
   },
   "Verkada": {
@@ -170243,7 +170256,7 @@
   },
   "Walmart Global Tech": {
    "best": 268,
-   "last": 228,
+   "last": 214,
    "last_ok": "2026-12-06"
   },
   "Waymo": {
@@ -170253,10 +170266,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 16,
+   "last": 3,
    "last_ok": "2026-12-06"
   }
  },
- "updated": "2026-12-06T13:00:40Z",
+ "updated": "2026-12-06T21:43:15Z",
  "version": 1
 }
