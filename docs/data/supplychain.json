@@ -155394,12 +155394,11 @@
    "location": "Independence, MO, USA",
    "posted_at": "2026-12-03",
    "role": "supply-planning",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "workday",
    "status": "new",
    "tier": "mid",
    "title": "Material Planner",
-   "url": "https://www.linkedin.com/jobs/view/4497130919"
+   "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Independence-MO/Material-Planner_R-1191987-1"
   },
   "unilever:31be4fa4da84": {
    "company": "Unilever",
@@ -170024,8 +170023,8 @@
   },
   "Boeing": {
    "best": 326,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 12,
+   "last_ok": "2026-12-06"
   },
   "CVS Health": {
    "best": 356,
@@ -170104,12 +170103,12 @@
   },
   "Land O'Lakes": {
    "best": 138,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 4,
+   "last_ok": "2026-12-06"
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 97,
+   "last": 53,
    "last_ok": "2026-12-06"
   },
   "Liquid Death": {
@@ -170118,8 +170117,8 @@
    "last_ok": "2026-12-06"
   },
   "Lucid Motors": {
-   "best": 522,
-   "last": 521,
+   "best": 524,
+   "last": 524,
    "last_ok": "2026-12-06"
   },
   "Lyft": {
@@ -170149,7 +170148,7 @@
   },
   "Nike": {
    "best": 182,
-   "last": 1,
+   "last": 3,
    "last_ok": "2026-12-06"
   },
   "Nuro": {
@@ -170214,8 +170213,8 @@
   },
   "Stryker": {
    "best": 420,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 100,
+   "last_ok": "2026-12-06"
   },
   "Target": {
    "best": 445,
@@ -170234,8 +170233,8 @@
   },
   "Unilever": {
    "best": 204,
-   "last": 0,
-   "last_ok": "2026-11-29"
+   "last": 100,
+   "last_ok": "2026-12-06"
   },
   "Verkada": {
    "best": 354,
@@ -170244,7 +170243,7 @@
   },
   "Walmart Global Tech": {
    "best": 268,
-   "last": 215,
+   "last": 228,
    "last_ok": "2026-12-06"
   },
   "Waymo": {
@@ -170254,10 +170253,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 16,
+   "last_ok": "2026-12-06"
   }
  },
- "updated": "2026-12-06T12:16:45Z",
+ "updated": "2026-12-06T13:00:40Z",
  "version": 1
 }
