@@ -82232,6 +82232,19 @@
    "title": "DevOps Engineer, Lead",
    "url": "https://www.linkedin.com/jobs/view/4443930133"
   },
+  "booz-allen-hamilton:2884b713d31d": {
+   "company": "Booz Allen Hamilton",
+   "first_seen": "2026-12-06",
+   "location": "Alexandria, VA, USA",
+   "posted_at": "2026-12-05",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497728784"
+  },
   "booz-allen-hamilton:29187252d200": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -265859,6 +265872,18 @@
    "title": "Platform Software Engineer 2",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/348196"
   },
+  "oracle:cf9381f5ce27": {
+   "company": "Oracle",
+   "first_seen": "2026-12-06",
+   "location": "Nashville, TN, United States",
+   "posted_at": "2026-12-03",
+   "role": "devops-sre",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Site Reliability Engineer 1",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352615"
+  },
   "oracle:cfcac0b45e90": {
    "company": "Oracle",
    "first_seen": "2026-12-01",
@@ -311154,6 +311179,18 @@
    "title": "Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4484234868"
   },
+  "skyworks:8eddddc3ecf8": {
+   "company": "Skyworks",
+   "first_seen": "2026-12-06",
+   "location": "United States",
+   "posted_at": "2026-11-11",
+   "role": "qa-test",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Product Test Engineer Intern",
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors"
+  },
   "slack:02e4863cbcb3": {
    "checked_at": "2026-12-05",
    "company": "Slack",
@@ -338341,6 +338378,18 @@
    "tier": "experienced",
    "title": "DevOps Engineer",
    "url": "https://www.linkedin.com/jobs/view/4469778360"
+  },
+  "te-connectivity:d2fba6adfa64": {
+   "company": "TE Connectivity",
+   "first_seen": "2026-12-06",
+   "location": "Webster, NY",
+   "posted_at": "2026-11-06",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://careers.te.com/job/Webster-Software-Engineering-Intern-NY-14580-9709/1440124000/?ats=successfactors"
   },
   "teacher-retirement-system-of-texas:1de49f1aadcd": {
    "checked_at": "2026-12-05",
@@ -382004,7 +382053,7 @@
   },
   "American Express": {
    "best": 500,
-   "last": 348,
+   "last": 347,
    "last_ok": "2026-12-06"
   },
   "Anduril": {
@@ -382120,7 +382169,7 @@
   },
   "Cloudflare": {
    "best": 550,
-   "last": 539,
+   "last": 538,
    "last_ok": "2026-12-06"
   },
   "Cognition": {
@@ -382155,8 +382204,8 @@
   },
   "Dell Technologies": {
    "best": 500,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 500,
+   "last_ok": "2026-12-06"
   },
   "Discord": {
    "best": 52,
@@ -382165,7 +382214,7 @@
   },
   "DoorDash": {
    "best": 475,
-   "last": 401,
+   "last": 402,
    "last_ok": "2026-12-06"
   },
   "Dropbox": {
@@ -382180,7 +382229,7 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 365,
+   "last": 366,
    "last_ok": "2026-12-06"
   },
   "ElevenLabs": {
@@ -382195,7 +382244,7 @@
   },
   "Expedia Group": {
    "best": 134,
-   "last": 112,
+   "last": 109,
    "last_ok": "2026-12-06"
   },
   "Faire": {
@@ -382300,7 +382349,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 187,
+   "last": 80,
    "last_ok": "2026-12-06"
   },
   "Lyft": {
@@ -382380,7 +382429,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 359,
+   "last": 358,
    "last_ok": "2026-12-06"
   },
   "OpenAI": {
@@ -382460,12 +382509,12 @@
   },
   "Salesforce": {
    "best": 178,
-   "last": 163,
+   "last": 164,
    "last_ok": "2026-12-06"
   },
   "Samsara": {
    "best": 340,
-   "last": 291,
+   "last": 292,
    "last_ok": "2026-12-06"
   },
   "Scale AI": {
@@ -382480,12 +382529,12 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1545,
+   "last": 1546,
    "last_ok": "2026-12-06"
   },
   "Snowflake": {
    "best": 401,
-   "last": 398,
+   "last": 399,
    "last_ok": "2026-12-06"
   },
   "SoFi": {
@@ -382582,7 +382631,7 @@
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 83,
+   "last": 75,
    "last_ok": "2026-12-06"
   },
   "Waymo": {
@@ -382606,6 +382655,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-06T12:15:27Z",
+ "updated": "2026-12-06T13:50:33Z",
  "version": 1
 }
