@@ -101268,6 +101268,18 @@
    "title": "Full-stack Engineer 4",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1004166-1"
   },
+  "capital-one:8d2cd6df310e": {
+   "company": "Capital One",
+   "first_seen": "2026-12-06",
+   "location": "McLean, VA",
+   "posted_at": "2026-12-06",
+   "role": "data",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer 5, Global Payment Network",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Data-Engineer-5--Global-Payment-Network_R1007036-1"
+  },
   "capital-one:8d71af7bce30": {
    "company": "Capital One",
    "first_seen": "2026-10-01",
@@ -203342,6 +203354,19 @@
    "title": "Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4482406346"
   },
+  "joby-aviation:ff6d62d24845": {
+   "company": "Joby Aviation",
+   "first_seen": "2026-12-06",
+   "location": "Santa Cruz, CA, USA",
+   "posted_at": "2026-12-05",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Scientist",
+   "url": "https://www.linkedin.com/jobs/view/4498874435"
+  },
   "john-deere:095d9709a149": {
    "checked_at": "2026-12-01",
    "closed_at": "2026-12-01",
@@ -203774,6 +203799,19 @@
    "tier": "intern",
    "title": "Software Developer Intern - Tactical System Prototyping and Deployment",
    "url": "https://careers.jhuapl.edu/jobs/59564?icims=1"
+  },
+  "johns-hopkins-applied-physics-laboratory:b060eddc7e68": {
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "first_seen": "2026-12-06",
+   "location": "Laurel, MD, USA",
+   "posted_at": "2026-12-05",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4497719794"
   },
   "johns-hopkins-applied-physics-laboratory:b82577abaa62": {
    "checked_at": "2026-12-04",
@@ -204603,6 +204641,19 @@
    "tier": "experienced",
    "title": "Lead Software Engineer - Agentic AI",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811378"
+  },
+  "jp-morgan-chase:0b8bec819a34": {
+   "company": "JP Morgan Chase",
+   "department": "Infrastructure Engineering",
+   "first_seen": "2026-12-06",
+   "location": "Jersey City, NJ, United States",
+   "posted_at": "2026-12-06",
+   "role": "devops-sre",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Infrastructure Engineer II - MDS",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811649"
   },
   "jp-morgan-chase:0ba50fcce87f": {
    "company": "JP Morgan Chase",
@@ -263961,6 +264012,19 @@
    "workplace": "Hybrid",
    "yoe": 5
   },
+  "opendoor:506672e77429": {
+   "company": "Opendoor",
+   "first_seen": "2026-12-06",
+   "location": "Miami, FL, USA",
+   "posted_at": "2026-12-06",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Applied Scientist, AI/ML",
+   "url": "https://www.linkedin.com/jobs/view/4498952768"
+  },
   "opendoor:82884e8dd737": {
    "checked_at": "2026-11-29",
    "company": "Opendoor",
@@ -305502,6 +305566,19 @@
    "title": "Enterprise Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4463671187"
   },
+  "seneca-resources:be3a10673c5d": {
+   "company": "Seneca Resources",
+   "first_seen": "2026-12-06",
+   "location": "New York City Metropolitan Area",
+   "posted_at": "2026-12-03",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior AI/ML Security Engineer – Python, Machine Learning & Cybersecurity",
+   "url": "https://www.linkedin.com/jobs/view/4498266682"
+  },
   "seneca-resources:c74b79bf8158": {
    "checked_at": "2026-11-29",
    "closed_at": "2026-11-29",
@@ -317820,6 +317897,20 @@
    "tier": "experienced",
    "title": "Software Engineer, Flight Software (Starship)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8562450002?gh_jid=8562450002"
+  },
+  "spacex:54a776e1b11d": {
+   "company": "SpaceX",
+   "employer_url": "https://boards.greenhouse.io/spacex/jobs/8920514002?gh_jid=8920514002",
+   "first_seen": "2026-12-06",
+   "location": "Redmond, WA, USA",
+   "posted_at": "2026-12-03",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer (Starlink)",
+   "url": "https://www.linkedin.com/jobs/view/4498262295"
   },
   "spacex:54bb6daad6fd": {
    "company": "SpaceX",
@@ -335868,6 +335959,19 @@
    "tier": "newgrad",
    "title": "Software Engineer - New Grad, 2027",
    "url": "https://www.linkedin.com/jobs/view/4470817572"
+  },
+  "talentola:2e945dffd470": {
+   "company": "TalentOla",
+   "first_seen": "2026-12-06",
+   "location": "Hercules, CA, USA",
+   "posted_at": "2026-12-04",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Associate AI Developer",
+   "url": "https://www.linkedin.com/jobs/view/4497529594"
   },
   "talentola:8a3cd883ea99": {
    "company": "TalentOla",
@@ -365613,6 +365717,19 @@
    "title": "Associate Device Software Engineer - Irvine, CA",
    "url": "https://www.linkedin.com/jobs/view/4486045122"
   },
+  "vetjobs:3d3e572514d8": {
+   "company": "VetJobs",
+   "first_seen": "2026-12-06",
+   "location": "Springfield, VA, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer/Analyst - Springfield, VA (TS)",
+   "url": "https://www.linkedin.com/jobs/view/4497583243"
+  },
   "vetjobs:6e4d8d31ee83": {
    "checked_at": "2026-12-03",
    "closed_at": "2026-12-03",
@@ -377704,6 +377821,19 @@
    "title": "2027 Summer Software Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4461688627"
   },
+  "woods-co:837bd4cf3e47": {
+   "company": "Woods & Co",
+   "first_seen": "2026-12-06",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-04",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Research and Analytics Engineer / Scientist",
+   "url": "https://www.linkedin.com/jobs/view/4498582633"
+  },
   "woods-oviatt-gilman-llp:359fb0b8dcf6": {
    "checked_at": "2026-11-28",
    "closed_at": "2026-11-28",
@@ -382053,17 +382183,17 @@
   },
   "American Express": {
    "best": 500,
-   "last": 347,
+   "last": 339,
    "last_ok": "2026-12-06"
   },
   "Anduril": {
    "best": 2636,
-   "last": 2603,
+   "last": 2601,
    "last_ok": "2026-12-06"
   },
   "Anthropic": {
    "best": 684,
-   "last": 667,
+   "last": 666,
    "last_ok": "2026-12-06"
   },
   "Anysphere": {
@@ -382169,7 +382299,7 @@
   },
   "Cloudflare": {
    "best": 550,
-   "last": 538,
+   "last": 540,
    "last_ok": "2026-12-06"
   },
   "Cognition": {
@@ -382189,7 +382319,7 @@
   },
   "Databricks": {
    "best": 928,
-   "last": 846,
+   "last": 845,
    "last_ok": "2026-12-06"
   },
   "Datadog": {
@@ -382299,7 +382429,7 @@
   },
   "Harvey": {
    "best": 396,
-   "last": 366,
+   "last": 367,
    "last_ok": "2026-12-06"
   },
   "Hewlett Packard Enterprise": {
@@ -382349,7 +382479,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 80,
+   "last": 74,
    "last_ok": "2026-12-06"
   },
   "Lyft": {
@@ -382504,7 +382634,7 @@
   },
   "Roblox": {
    "best": 277,
-   "last": 257,
+   "last": 259,
    "last_ok": "2026-12-06"
   },
   "Salesforce": {
@@ -382514,7 +382644,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 292,
+   "last": 298,
    "last_ok": "2026-12-06"
   },
   "Scale AI": {
@@ -382529,7 +382659,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1546,
+   "last": 1543,
    "last_ok": "2026-12-06"
   },
   "Snowflake": {
@@ -382544,7 +382674,7 @@
   },
   "SpaceX": {
    "best": 3372,
-   "last": 3363,
+   "last": 3361,
    "last_ok": "2026-12-06"
   },
   "Spotify": {
@@ -382631,7 +382761,7 @@
   },
   "Walmart Global Tech": {
    "best": 200,
-   "last": 75,
+   "last": 91,
    "last_ok": "2026-12-06"
   },
   "Waymo": {
@@ -382655,6 +382785,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-06T18:06:30Z",
+ "updated": "2026-12-06T22:03:04Z",
  "version": 1
 }
