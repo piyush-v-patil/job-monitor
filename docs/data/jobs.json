@@ -30826,6 +30826,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10584630/software-development-engineer-aws-central-sde-team",
    "yoe": 1
   },
+  "amazon:df198dc8b62b": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-07",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-07",
+   "role": "data",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, AWS Analytics Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
+   "yoe": 1
+  },
   "amazon:df7c3f4042f0": {
    "company": "Amazon",
    "department": "Software Development",
@@ -170793,6 +170808,17 @@
    "title": "Security Engineer, GKE",
    "url": "https://www.google.com/about/careers/applications/jobs/results/115208303197201094-security-engineer-gke"
   },
+  "google:0f3db22cb8d7": {
+   "company": "Google",
+   "first_seen": "2026-12-07",
+   "location": "Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML, AI and Infrastructure",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/112153150957200070-software-engineer-iii-aiml-ai-and-infrastructure"
+  },
   "google:0f45435c5faf": {
    "company": "Google",
    "first_seen": "2026-09-22",
@@ -171867,6 +171893,17 @@
    "title": "EMC Test Engineer, Platforms Infrastructure Engineering",
    "url": "https://www.google.com/about/careers/applications/jobs/results/121101450372620998-emc-test-engineer-platforms-infrastructure-engineering"
   },
+  "google:311edd407393": {
+   "company": "Google",
+   "first_seen": "2026-12-07",
+   "location": "Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer III, Performance",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/128404207693636294-machine-learning-engineer-iii-performance"
+  },
   "google:3138892a2b25": {
    "company": "Google",
    "first_seen": "2026-10-12",
@@ -172855,6 +172892,17 @@
    "title": "Software Engineer III, Generative AI, Workspace Drive",
    "url": "https://www.google.com/about/careers/applications/jobs/results/137877730069750470-software-engineer-iii-generative-ai-workspace-drive"
   },
+  "google:4fcbd16ffb4b": {
+   "company": "Google",
+   "first_seen": "2026-12-07",
+   "location": "San Bruno, CA, USA",
+   "role": "mobile",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, Mobile (Android), YouTube",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/129846217193464518-software-engineer-iii-mobile-android-youtube"
+  },
   "google:50902f392041": {
    "company": "Google",
    "first_seen": "2026-09-08",
@@ -173273,6 +173321,17 @@
    "tier": "experienced",
    "title": "Supportability Technical Lead, AI/ML, Google Cloud",
    "url": "https://www.google.com/about/careers/applications/jobs/results/121694948012499654-supportability-technical-lead-aiml-google-cloud"
+  },
+  "google:5ea711a9f73e": {
+   "company": "Google",
+   "first_seen": "2026-12-07",
+   "location": "Kirkland, WA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Core Query Processing",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/123370506022724294-software-engineer-core-query-processing"
   },
   "google:5ed3da04311a": {
    "company": "Google",
@@ -174746,6 +174805,17 @@
    "tier": "intern",
    "title": "Forward Deployed Engineering Intern, BS/MS, Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4477526373"
+  },
+  "google:8f35f5d9360d": {
+   "company": "Google",
+   "first_seen": "2026-12-07",
+   "location": "Mountain View, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML, Shopping on Gemini Personalization",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/89239328634348230-software-engineer-iii-aiml-shopping-on-gemini-personalization"
   },
   "google:8f6a28d2e2cb": {
    "checked_at": "2026-11-30",
@@ -233951,6 +234021,20 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040468",
    "workplace": "On-site"
   },
+  "microsoft:0332cb13d7e4": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-07",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineering, CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+   "workplace": "On-site"
+  },
   "microsoft:036adfb51f9a": {
    "company": "Microsoft",
    "department": "Software Engineering",
@@ -236772,6 +236856,20 @@
    "tier": "intern",
    "title": "Cloud Network Engineering Internship Opportunities",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557037856",
+   "workplace": "On-site"
+  },
+  "microsoft:eb003491ddc3": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-07",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
    "workplace": "On-site"
   },
   "microsoft:ed84004bc61b": {
@@ -382319,7 +382417,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 191,
+   "last": 192,
    "last_ok": "2026-12-07"
   },
   "Airtable": {
@@ -382344,7 +382442,7 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 666,
+   "last": 668,
    "last_ok": "2026-12-07"
   },
   "Anysphere": {
@@ -382354,7 +382452,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 136,
+   "last": 137,
    "last_ok": "2026-12-07"
   },
   "Applied Intuition": {
@@ -382714,8 +382812,8 @@
    "last_ok": "2026-12-07"
   },
   "OpenAI": {
-   "best": 885,
-   "last": 883,
+   "best": 886,
+   "last": 886,
    "last_ok": "2026-12-07"
   },
   "OpenEvidence": {
@@ -382936,6 +383034,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-07T03:43:24Z",
+ "updated": "2026-12-07T10:20:51Z",
  "version": 1
 }
