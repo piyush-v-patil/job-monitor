@@ -1220,6 +1220,18 @@
    "title": "Senior Logistics Planner - Columbus, OH",
    "url": "https://www.linkedin.com/jobs/view/4478762103"
   },
+  "abbott:292dbf6b973e": {
+   "company": "Abbott",
+   "first_seen": "2026-12-07",
+   "location": "United States - Illinois - Des Plaines",
+   "posted_at": "2026-12-02",
+   "role": "supply-planning",
+   "source": "workday",
+   "status": "new",
+   "tier": "entry",
+   "title": "Scheduler I",
+   "url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Des-Plaines/Scheduler-I_31168586"
+  },
   "abbott:2ef38438e92a": {
    "company": "Abbott",
    "first_seen": "2026-11-10",
@@ -59100,6 +59112,19 @@
    "title": "Demand Planner",
    "url": "https://www.linkedin.com/jobs/view/4490387213"
   },
+  "fpc-of-savannah:e09983044700": {
+   "company": "FPC of Savannah",
+   "first_seen": "2026-12-07",
+   "location": "Goodyear, AZ, USA",
+   "posted_at": "2026-12-06",
+   "role": "demand-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Demand Planner",
+   "url": "https://www.linkedin.com/jobs/view/4498977380"
+  },
   "fr-conversions:06eb5ba59540": {
    "checked_at": "2026-11-22",
    "closed_at": "2026-11-22",
@@ -92384,6 +92409,19 @@
    "title": "Replenishment Buyer",
    "url": "https://www.linkedin.com/jobs/view/4473561969"
   },
+  "lumentum:17f03fea54e1": {
+   "company": "Lumentum",
+   "first_seen": "2026-12-07",
+   "location": "San Jose, CA, USA",
+   "posted_at": "2026-12-05",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Senior Fab Planner — Req. 20261598",
+   "url": "https://www.linkedin.com/jobs/view/4497778111"
+  },
   "lumentum:b27cb5987346": {
    "checked_at": "2026-12-07",
    "closed_at": "2026-12-07",
@@ -118949,6 +118987,19 @@
    "tier": "mid",
    "title": "Production Scheduler",
    "url": "https://www.linkedin.com/jobs/view/4469506794"
+  },
+  "pregis:1720c80dd323": {
+   "company": "Pregis",
+   "first_seen": "2026-12-07",
+   "location": "Aurora, IL, USA",
+   "posted_at": "2026-12-05",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Production Scheduler",
+   "url": "https://www.linkedin.com/jobs/view/4498862380"
   },
   "pregis:4d3bc4071467": {
    "checked_at": "2026-12-01",
@@ -170170,12 +170221,12 @@
   },
   "Abbott": {
    "best": 535,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 100,
+   "last_ok": "2026-12-07"
   },
   "Airbnb": {
    "best": 217,
-   "last": 191,
+   "last": 192,
    "last_ok": "2026-12-07"
   },
   "Amazon": {
@@ -170185,7 +170236,7 @@
   },
   "Anduril": {
    "best": 2640,
-   "last": 2599,
+   "last": 2602,
    "last_ok": "2026-12-07"
   },
   "Applied Materials": {
@@ -170205,17 +170256,17 @@
   },
   "Boeing": {
    "best": 326,
-   "last": 0,
-   "last_ok": "2026-12-06"
+   "last": 100,
+   "last_ok": "2026-12-07"
   },
   "CVS Health": {
    "best": 356,
-   "last": 18,
+   "last": 116,
    "last_ok": "2026-12-07"
   },
   "Carvana": {
    "best": 1843,
-   "last": 1504,
+   "last": 1498,
    "last_ok": "2026-12-07"
   },
   "Coinbase": {
@@ -170225,17 +170276,17 @@
   },
   "Databricks": {
    "best": 929,
-   "last": 846,
+   "last": 840,
    "last_ok": "2026-12-07"
   },
   "DoorDash": {
    "best": 468,
-   "last": 402,
+   "last": 403,
    "last_ok": "2026-12-07"
   },
   "Duolingo": {
    "best": 89,
-   "last": 58,
+   "last": 59,
    "last_ok": "2026-12-07"
   },
   "Faire": {
@@ -170244,13 +170295,13 @@
    "last_ok": "2026-12-07"
   },
   "Flexport": {
-   "best": 214,
-   "last": 214,
+   "best": 215,
+   "last": 215,
    "last_ok": "2026-12-07"
   },
   "Formlabs": {
    "best": 286,
-   "last": 278,
+   "last": 276,
    "last_ok": "2026-12-07"
   },
   "General Mills": {
@@ -170265,12 +170316,12 @@
   },
   "Google": {
    "best": 205,
-   "last": 182,
+   "last": 183,
    "last_ok": "2026-12-07"
   },
   "Gusto": {
    "best": 104,
-   "last": 84,
+   "last": 86,
    "last_ok": "2026-12-07"
   },
   "Illumina": {
@@ -170290,7 +170341,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 20,
+   "last": 67,
    "last_ok": "2026-12-07"
   },
   "Liquid Death": {
@@ -170299,8 +170350,8 @@
    "last_ok": "2026-12-07"
   },
   "Lucid Motors": {
-   "best": 525,
-   "last": 525,
+   "best": 526,
+   "last": 526,
    "last_ok": "2026-12-07"
   },
   "Lyft": {
@@ -170325,7 +170376,7 @@
   },
   "Mondelez": {
    "best": 470,
-   "last": 453,
+   "last": 451,
    "last_ok": "2026-12-07"
   },
   "Nike": {
@@ -170340,8 +170391,8 @@
   },
   "Nvidia": {
    "best": 310,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 52,
+   "last_ok": "2026-12-07"
   },
   "Olipop": {
    "best": 16,
@@ -170350,7 +170401,7 @@
   },
   "OpenAI": {
    "best": 885,
-   "last": 883,
+   "last": 885,
    "last_ok": "2026-12-07"
   },
   "Oura": {
@@ -170360,12 +170411,12 @@
   },
   "Peloton": {
    "best": 61,
-   "last": 46,
+   "last": 45,
    "last_ok": "2026-12-07"
   },
   "PepsiCo": {
    "best": 319,
-   "last": 188,
+   "last": 187,
    "last_ok": "2026-12-07"
   },
   "Pinterest": {
@@ -170375,7 +170426,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 299,
+   "last": 302,
    "last_ok": "2026-12-07"
   },
   "Saronic": {
@@ -170385,17 +170436,17 @@
   },
   "SpaceX": {
    "best": 3367,
-   "last": 3364,
+   "last": 3349,
    "last_ok": "2026-12-07"
   },
   "Stripe": {
    "best": 794,
-   "last": 751,
+   "last": 747,
    "last_ok": "2026-12-07"
   },
   "Stryker": {
    "best": 420,
-   "last": 58,
+   "last": 0,
    "last_ok": "2026-12-07"
   },
   "Target": {
@@ -170410,8 +170461,8 @@
   },
   "Tyson Foods": {
    "best": 144,
-   "last": 0,
-   "last_ok": "2026-12-05"
+   "last": 115,
+   "last_ok": "2026-12-07"
   },
   "Unilever": {
    "best": 204,
@@ -170425,7 +170476,7 @@
   },
   "Walmart Global Tech": {
    "best": 268,
-   "last": 209,
+   "last": 0,
    "last_ok": "2026-12-07"
   },
   "Waymo": {
@@ -170435,10 +170486,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 105,
+   "last": 25,
    "last_ok": "2026-12-07"
   }
  },
- "updated": "2026-12-07T13:39:32Z",
+ "updated": "2026-12-07T14:50:52Z",
  "version": 1
 }
