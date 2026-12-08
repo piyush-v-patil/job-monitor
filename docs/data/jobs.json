@@ -31026,6 +31026,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10620626/software-development-engineer-aws-analytics-engineering",
    "yoe": 1
   },
+  "amazon:df2d311f6e14": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Redmond, Washington, USA",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Amazon Leo e-commerce",
+   "url": "https://www.amazon.jobs/en/jobs/10619560/software-development-engineer-amazon-leo-e-commerce",
+   "yoe": 1
+  },
   "amazon:df7c3f4042f0": {
    "company": "Amazon",
    "department": "Software Development",
@@ -57770,6 +57785,19 @@
    "tier": "experienced",
    "title": "Software Engineer in Natural Language Processing (NLP) and Machine Learning (ML)",
    "url": "https://jobs.apple.com/en-us/details/200693310/software-engineer-in-natural-language-processing-nlp-and-machine-learning-ml"
+  },
+  "apple:c925e25cf7c7": {
+   "company": "Apple",
+   "department": "Machine Learning and AI",
+   "first_seen": "2026-12-08",
+   "location": "Chicago",
+   "posted_at": "2026-12-08",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Privacy-Preserving Machine Learning Researcher",
+   "url": "https://jobs.apple.com/en-us/details/200698329/privacy-preserving-machine-learning-researcher"
   },
   "apple:c960e6d5ed72": {
    "company": "Apple",
@@ -173373,6 +173401,17 @@
    "title": "Front End Infrastructure Software Engineer, AP Performance Google Ads",
    "url": "https://www.google.com/about/careers/applications/jobs/results/115412774779003590-front-end-infrastructure-software-engineer-ap-performance-google-ads"
   },
+  "google:38dd78f284a6": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Mountain View, CA, USA; Seattle, WA, USA; +2 more; +1 more",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Generative Media AI, Apparel ML",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/124598213834351302-software-engineer-generative-media-ai-apparel-ml"
+  },
   "google:38ff409a7034": {
    "company": "Google",
    "first_seen": "2026-11-05",
@@ -179042,6 +179081,17 @@
    "tier": "experienced",
    "title": "Software Engineer, Generative AI, Geo Data",
    "url": "https://www.google.com/about/careers/applications/jobs/results/93217840860930758-software-engineer-generative-ai-geo-data"
+  },
+  "google:f400740128bc": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Mountain View, CA, USA",
+   "role": "devops-sre",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, Data Infrastructure and Agentic Platforms, Google Ads",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/125161163787772614-software-engineer-iii-data-infrastructure-and-agentic-platforms-google-ads"
   },
   "google:f428aeb84415": {
    "company": "Google",
@@ -385252,7 +385302,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 191,
+   "last": 192,
    "last_ok": "2026-12-08"
   },
   "Airtable": {
@@ -385287,7 +385337,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 130,
+   "last": 132,
    "last_ok": "2026-12-08"
   },
   "Applied Intuition": {
@@ -385768,7 +385818,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 742,
+   "last": 738,
    "last_ok": "2026-12-08"
   },
   "Suno": {
@@ -385869,6 +385919,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-08T05:19:17Z",
+ "updated": "2026-12-08T12:12:53Z",
  "version": 1
 }
