@@ -14067,6 +14067,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10587677/software-development-engineer-tax-central-ai-engineering",
    "yoe": 2
   },
+  "amazon:05a24cfad257": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Ads Agentic Targeting Experience, Ads Demand Tech Products, Targeting",
+   "url": "https://www.amazon.jobs/en/jobs/10622197/software-development-engineer-ads-agentic-targeting-experience-ads-demand-tech-products-targeting",
+   "yoe": 6
+  },
   "amazon:05c38a2b4081": {
    "checked_at": "2026-10-02",
    "closed_at": "2026-10-02",
@@ -14502,6 +14517,21 @@
    "title": "Software Development Engineer , Leo Network Services - Network Orchestration",
    "url": "https://www.amazon.jobs/en/jobs/10567585/software-development-engineer-leo-network-services-network-orchestration",
    "yoe": 3
+  },
+  "amazon:0c1f6753f73a": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Bellevue, Washington, USA",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Fleet Telematics and Traceability",
+   "url": "https://www.amazon.jobs/en/jobs/10622229/software-development-engineer-fleet-telematics-and-traceability",
+   "yoe": 2
   },
   "amazon:0c52294774bf": {
    "company": "Amazon",
@@ -15216,6 +15246,21 @@
    "tier": "experienced",
    "title": "Software Development Engineer, Selling Partner Trust",
    "url": "https://www.amazon.jobs/en/jobs/10593526/software-development-engineer-selling-partner-trust",
+   "yoe": 1
+  },
+  "amazon:1553e221c85a": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-07",
+   "role": "security",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, Identity Security & Abuse Prevention, MAASK",
+   "url": "https://www.amazon.jobs/en/jobs/10622726/software-development-engineer-ii-identity-security-abuse-prevention-maask",
    "yoe": 1
   },
   "amazon:158a7e3768c2": {
@@ -26207,6 +26252,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10536359/software-development-engineer-amazon-leo-amazon-leo-commerce",
    "yoe": 1
   },
+  "amazon:a1dc45c13d0a": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Austin, Texas, USA",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, AWS Vulnerability Management (AVM)",
+   "url": "https://www.amazon.jobs/en/jobs/10622313/software-development-engineer-aws-vulnerability-management-avm",
+   "yoe": 1
+  },
   "amazon:a2048ece8729": {
    "company": "Amazon",
    "department": "Software Development",
@@ -26686,6 +26746,21 @@
    "title": "Machine Learning Engineer, Prime Video ML Platform",
    "url": "https://www.amazon.jobs/en/jobs/10535739/machine-learning-engineer-prime-video-ml-platform",
    "yoe": 1
+  },
+  "amazon:a865fbe2dede": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-08",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Checkout Applications Team",
+   "url": "https://www.amazon.jobs/en/jobs/10622642/software-development-engineer-checkout-applications-team",
+   "yoe": 2
   },
   "amazon:a8a11ae2c0df": {
    "company": "Amazon",
@@ -49428,6 +49503,18 @@
    "title": "Research Engineer, Cybersecurity RL",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5459191008"
   },
+  "anthropic:7cede33bdef4": {
+   "company": "Anthropic",
+   "first_seen": "2026-12-08",
+   "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07",
+   "role": "ml-ai",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Research Engineer, Visual Safety",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503602008"
+  },
   "anthropic:819bfaefb112": {
    "company": "Anthropic",
    "first_seen": "2026-09-09",
@@ -49811,6 +49898,18 @@
    "tier": "experienced",
    "title": "Research Scientist, Life Sciences",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5239733008"
+  },
+  "anthropic:b3e840d8cfa8": {
+   "company": "Anthropic",
+   "first_seen": "2026-12-08",
+   "location": "San Francisco, CA; Seattle, WA",
+   "posted_at": "2026-12-07",
+   "role": "security",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Platform Security Engineering — Robotics Security Researcher",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502405008"
   },
   "anthropic:b476a6f43a38": {
    "company": "Anthropic",
@@ -52523,6 +52622,19 @@
    "title": "Systems Software Developer, CAD Infrastructure",
    "url": "https://jobs.apple.com/en-us/details/200694969/systems-software-developer-cad-infrastructure"
   },
+  "apple:17d5a5681d2a": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "San Diego",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Production Systems",
+   "url": "https://jobs.apple.com/en-us/details/200698235/software-engineer-production-systems"
+  },
   "apple:180721a27a08": {
    "company": "Apple",
    "department": "Machine Learning and AI",
@@ -55084,6 +55196,19 @@
    "title": "Software Engineer, Information Systems & Technology",
    "url": "https://jobs.apple.com/en-us/details/200685186/software-engineer-information-systems-technology"
   },
+  "apple:78d2627b5d58": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "San Diego",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Wireless Bluetooth Software Engineer, Wireless Technologies & Ecosystems ",
+   "url": "https://jobs.apple.com/en-us/details/200694595/wireless-bluetooth-software-engineer-wireless-technologies-ecosystems"
+  },
   "apple:7a1050aa90b3": {
    "company": "Apple",
    "department": "Hardware",
@@ -55499,6 +55624,19 @@
    "tier": "experienced",
    "title": "Wi-Fi / Bluetooth Software System Performance Engineer, Wireless Technologies & Ecosystems",
    "url": "https://jobs.apple.com/en-us/details/200688584/wi-fi-bluetooth-software-system-performance-engineer-wireless-technologies-ecosystems"
+  },
+  "apple:8607c70b0f97": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-08",
+   "location": "Cupertino",
+   "posted_at": "2026-12-07",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Mixed-Signal IP Firmware Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200698171/mixed-signal-ip-firmware-engineer"
   },
   "apple:8641852edd5e": {
    "company": "Apple",
@@ -57516,6 +57654,19 @@
    "title": "Software Development Engineering Test (SDET) - Quality Engineer",
    "url": "https://jobs.apple.com/en-us/details/200686414/software-development-engineering-test-sdet-quality-engineer"
   },
+  "apple:ca6b1cb212d9": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "Cupertino",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Home Energy Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200693245/home-energy-software-engineer"
+  },
   "apple:ca80a5a5e3d5": {
    "company": "Apple",
    "department": "Corporate Functions",
@@ -57906,6 +58057,19 @@
    "title": "Cellular Performance Engineer",
    "url": "https://jobs.apple.com/en-us/details/200690759/cellular-performance-engineer"
   },
+  "apple:d82d5312ba98": {
+   "company": "Apple",
+   "department": "Machine Learning and AI",
+   "first_seen": "2026-12-08",
+   "location": "Austin",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer (Test), Retail & Marcom Engineering",
+   "url": "https://jobs.apple.com/en-us/details/200692732/software-development-engineer-test-retail-marcom-engineering"
+  },
   "apple:d849416089db": {
    "company": "Apple",
    "department": "Software and Services",
@@ -58087,6 +58251,19 @@
    "tier": "experienced",
    "title": "Software Engineer - SoC Level Validation Engineer",
    "url": "https://jobs.apple.com/en-us/details/200690787/software-engineer-soc-level-validation-engineer"
+  },
+  "apple:dc4fbc8c7305": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "Cupertino",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "OS Performance Engineer ",
+   "url": "https://jobs.apple.com/en-us/details/200697241/os-performance-engineer"
   },
   "apple:de3d5516b3ae": {
    "company": "Apple",
@@ -58361,6 +58538,19 @@
    "title": "Software Engineer, Apple Ads",
    "url": "https://jobs.apple.com/en-us/details/200694381/software-engineer-apple-ads"
   },
+  "apple:eadced67054e": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "Cupertino",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Home System Software - Photos and Intelligence Experiences",
+   "url": "https://jobs.apple.com/en-us/details/200698028/home-system-software-photos-and-intelligence-experiences"
+  },
   "apple:eb0d45f637de": {
    "company": "Apple",
    "department": "Software and Services",
@@ -58438,6 +58628,19 @@
    "tier": "experienced",
    "title": "Special Projects - Research Scientist/Engineer (Robotics)",
    "url": "https://jobs.apple.com/en-us/details/200663675/special-projects-research-scientist-engineer-robotics"
+  },
+  "apple:f122542bfe57": {
+   "company": "Apple",
+   "department": "Corporate Functions",
+   "first_seen": "2026-12-08",
+   "location": "Austin",
+   "posted_at": "2026-12-07",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, AI Tools - Retail & Marcom Engineering",
+   "url": "https://jobs.apple.com/en-us/details/200693630/software-engineer-ai-tools-retail-marcom-engineering"
   },
   "apple:f1930ee313d1": {
    "company": "Apple",
@@ -58906,6 +59109,19 @@
    "tier": "experienced",
    "title": "Software Integrity Engineer, Test Engineering & Engineering Efficiency",
    "url": "https://jobs.apple.com/en-us/details/200687779/software-integrity-engineer-test-engineering-engineering-efficiency"
+  },
+  "apple:ffb1a207754b": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-08",
+   "location": "Seattle",
+   "posted_at": "2026-12-07",
+   "role": "mobile",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Applications Engineer - User Interface iOS",
+   "url": "https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios"
   },
   "applied-concepts-inc:bd0b21db8e9c": {
    "checked_at": "2026-12-07",
@@ -171351,6 +171567,17 @@
    "title": "Software Engineer, Sensors, Platforms and Devices",
    "url": "https://www.google.com/about/careers/applications/jobs/results/133135409717617350-software-engineer-sensors-platforms-and-devices"
   },
+  "google:0e2f03064370": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Seattle, WA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer, AI Protection",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/75320714017546950-security-engineer-ai-protection"
+  },
   "google:0e5f8e7cfd4a": {
    "company": "Google",
    "first_seen": "2026-09-29",
@@ -172791,6 +173018,17 @@
    "title": "Software Engineer, Chrome Networking Security",
    "url": "https://www.google.com/about/careers/applications/jobs/results/100397577702122182-software-engineer-chrome-networking-security"
   },
+  "google:3ba1090a983b": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Sunnyvale, CA, USA",
+   "role": "qa-test",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Product Quality Engineer, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/138353834442269382-product-quality-engineer-google-cloud"
+  },
   "google:3ba2d9d6a21d": {
    "company": "Google",
    "first_seen": "2026-10-28",
@@ -173875,6 +174113,17 @@
    "tier": "experienced",
    "title": "Supportability Technical Lead, AI/ML, Google Cloud",
    "url": "https://www.google.com/about/careers/applications/jobs/results/121694948012499654-supportability-technical-lead-aiml-google-cloud"
+  },
+  "google:5db9ac135af0": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Sunnyvale, CA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "GPU System Software Engineer",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/120017373515129542-gpu-system-software-engineer"
   },
   "google:5ea711a9f73e": {
    "company": "Google",
@@ -175053,6 +175302,17 @@
    "tier": "experienced",
    "title": "Data Engineer, YouTube",
    "url": "https://www.google.com/about/careers/applications/jobs/results/83521813409080006-data-engineer-youtube"
+  },
+  "google:84f5b67acd83": {
+   "company": "Google",
+   "first_seen": "2026-12-08",
+   "location": "Mountain View, CA, USA",
+   "role": "devops-sre",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Infrastructure, Retail Ads",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/77951158148047558-software-engineer-infrastructure-retail-ads"
   },
   "google:855b941d5227": {
    "company": "Google",
@@ -235556,6 +235816,20 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055985",
    "workplace": "On-site"
   },
+  "microsoft:2bada877ea8d": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-08",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075120",
+   "workplace": "On-site"
+  },
   "microsoft:2e1b67612ad8": {
    "company": "Microsoft",
    "department": "Software Engineering",
@@ -237363,6 +237637,20 @@
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053366",
    "workplace": "On-site"
   },
+  "microsoft:c5891b411f86": {
+   "company": "Microsoft",
+   "department": "Firmware Engineering",
+   "first_seen": "2026-12-08",
+   "location": "Redmond, WA, US",
+   "posted_at": "2026-12-07",
+   "role": "embedded",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Firmware Engineer II",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114219",
+   "workplace": "On-site"
+  },
   "microsoft:c5f7d40ebaad": {
    "company": "Microsoft",
    "department": "Software Engineering",
@@ -237529,6 +237817,20 @@
    "tier": "experienced",
    "title": "System Product Test Engineer",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393556933528",
+   "workplace": "On-site"
+  },
+  "microsoft:d76b2359c986": {
+   "company": "Microsoft",
+   "department": "Security Operations Engineering",
+   "first_seen": "2026-12-08",
+   "location": "Reston, VA, US; Redmond, WA, US",
+   "posted_at": "2026-12-07",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II - CTJ - Top Secret",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076223",
    "workplace": "On-site"
   },
   "microsoft:d8eba1ea7ee1": {
@@ -237742,6 +238044,20 @@
    "tier": "experienced",
    "title": "Software Engineer II- Copilot, Agents and Platforms",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557055713",
+   "workplace": "On-site"
+  },
+  "microsoft:e62113682f0b": {
+   "company": "Microsoft",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-08",
+   "location": "US; Reston, VA, US; Redmond, WA, US; MD,US",
+   "posted_at": "2026-12-08",
+   "role": "software",
+   "source": "microsoft careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II - CTJ - Poly",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115234",
    "workplace": "On-site"
   },
   "microsoft:e73037932a0c": {
@@ -383920,8 +384236,8 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 192,
-   "last_ok": "2026-12-07"
+   "last": 193,
+   "last_ok": "2026-12-08"
   },
   "Airtable": {
    "best": 16,
@@ -383931,7 +384247,7 @@
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-07"
+   "last_ok": "2026-12-08"
   },
   "American Express": {
    "best": 500,
@@ -383945,8 +384261,8 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 674,
-   "last_ok": "2026-12-07"
+   "last": 680,
+   "last_ok": "2026-12-08"
   },
   "Anysphere": {
    "best": 137,
@@ -383955,8 +384271,8 @@
   },
   "Apple": {
    "best": 186,
-   "last": 138,
-   "last_ok": "2026-12-07"
+   "last": 130,
+   "last_ok": "2026-12-08"
   },
   "Applied Intuition": {
    "best": 336,
@@ -384172,7 +384488,7 @@
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-07"
+   "last_ok": "2026-12-08"
   },
   "Gusto": {
    "best": 104,
@@ -384267,7 +384583,7 @@
   "Microsoft": {
    "best": 150,
    "last": 150,
-   "last_ok": "2026-12-07"
+   "last_ok": "2026-12-08"
   },
   "MongoDB": {
    "best": 433,
@@ -384287,7 +384603,7 @@
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-07"
+   "last_ok": "2026-12-08"
   },
   "Nokia": {
    "best": 500,
@@ -384316,8 +384632,8 @@
   },
   "OpenAI": {
    "best": 886,
-   "last": 884,
-   "last_ok": "2026-12-07"
+   "last": 885,
+   "last_ok": "2026-12-08"
   },
   "OpenEvidence": {
    "best": 11,
@@ -384436,8 +384752,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 747,
-   "last_ok": "2026-12-07"
+   "last": 742,
+   "last_ok": "2026-12-08"
   },
   "Suno": {
    "best": 73,
@@ -384537,6 +384853,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-07T15:57:05Z",
+ "updated": "2026-12-08T00:41:11Z",
  "version": 1
 }
