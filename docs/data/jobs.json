@@ -15286,6 +15286,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10620473/software-development-engineer-aws-compliance-security-assurance",
    "yoe": 1
   },
+  "amazon:13f2832f0d21": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer II - AWS Elastic Block Store (EBS) Performance,  AWS Elastic Block Store (EBS) Performance",
+   "url": "https://www.amazon.jobs/en/jobs/10624153/software-engineer-ii-aws-elastic-block-store-ebs-performance-aws-elastic-block-store-ebs-performance",
+   "yoe": 1
+  },
   "amazon:140f16d949a8": {
    "company": "Amazon",
    "department": "Software Development",
@@ -31895,6 +31910,21 @@
    "tier": "newgrad",
    "title": "Software Development Engineer, Early Career - 2027 (US)",
    "url": "https://www.linkedin.com/jobs/view/4481570393"
+  },
+  "amazon:e75fb442aedb": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-09",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10624278/software-development-engineer",
+   "yoe": 2
   },
   "amazon:e7826e9f9582": {
    "company": "Amazon",
@@ -58080,6 +58110,19 @@
    "tier": "experienced",
    "title": "Software Development Engineer in Test - Camera API",
    "url": "https://jobs.apple.com/en-us/details/200694131/software-development-engineer-in-test-camera-api"
+  },
+  "apple:bf02d79bd572": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-09",
+   "location": "Cupertino",
+   "posted_at": "2026-12-09",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Hardware Systems Engineer, Multi-Physics (iPhone System Technologies)",
+   "url": "https://jobs.apple.com/en-us/details/200698627/hardware-systems-engineer-multi-physics-iphone-system-technologies"
   },
   "apple:bf396336624b": {
    "company": "Apple",
@@ -174919,6 +174962,17 @@
    "title": "Software Developer, iOS, Glasses System UI",
    "url": "https://www.google.com/about/careers/applications/jobs/results/140783433285542598-software-developer-ios-glasses-system-ui"
   },
+  "google:32bde9a64a28": {
+   "company": "Google",
+   "first_seen": "2026-12-09",
+   "location": "Irvine, CA, USA",
+   "role": "fullstack",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, Full Stack",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/89183975095837382-software-engineer-iii-full-stack"
+  },
   "google:336941bdd85b": {
    "company": "Google",
    "first_seen": "2026-09-18",
@@ -176537,6 +176591,17 @@
    "title": "Software Engineer III, Infrastructure, F1 Query",
    "url": "https://www.google.com/about/careers/applications/jobs/results/92823533872128710-software-engineer-iii-infrastructure-f1-query"
   },
+  "google:676a1a3402b3": {
+   "company": "Google",
+   "first_seen": "2026-12-09",
+   "location": "Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML GenAI + Security",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/130543204486259398-software-engineer-iii-aiml-genai-security"
+  },
   "google:6789e586ef10": {
    "company": "Google",
    "first_seen": "2026-11-18",
@@ -176783,6 +176848,17 @@
    "tier": "experienced",
    "title": "Research Software Engineer, Google Research",
    "url": "https://www.google.com/about/careers/applications/jobs/results/78360190700659398-research-software-engineer-google-research"
+  },
+  "google:6f7513bf0add": {
+   "company": "Google",
+   "first_seen": "2026-12-09",
+   "location": "Sunnyvale, CA, USA; Austin, TX, USA",
+   "role": "devops-sre",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Platforms Test Engineer, Platforms Infrastructure Engineering",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/126170721620501190-platforms-test-engineer-platforms-infrastructure-engineering"
   },
   "google:71006dfd596b": {
    "company": "Google",
@@ -389142,7 +389218,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 184,
+   "last": 186,
    "last_ok": "2026-12-09"
   },
   "Airtable": {
@@ -389167,7 +389243,7 @@
   },
   "Anthropic": {
    "best": 684,
-   "last": 681,
+   "last": 682,
    "last_ok": "2026-12-09"
   },
   "Anysphere": {
@@ -389177,7 +389253,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 153,
+   "last": 156,
    "last_ok": "2026-12-09"
   },
   "Applied Intuition": {
@@ -389538,7 +389614,7 @@
   },
   "OpenAI": {
    "best": 886,
-   "last": 881,
+   "last": 882,
    "last_ok": "2026-12-09"
   },
   "OpenEvidence": {
@@ -389658,7 +389734,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 736,
    "last_ok": "2026-12-09"
   },
   "Suno": {
@@ -389759,6 +389835,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-09T05:00:02Z",
+ "updated": "2026-12-09T13:22:48Z",
  "version": 1
 }
