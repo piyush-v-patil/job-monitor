@@ -15503,6 +15503,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10622726/software-development-engineer-ii-identity-security-abuse-prevention-maask",
    "yoe": 1
   },
+  "amazon:15581ca9a1e7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-11",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-11",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Data Center Life Cycle (DCLC)",
+   "url": "https://www.amazon.jobs/en/jobs/10626605/software-development-engineer-data-center-life-cycle-dclc",
+   "yoe": 1
+  },
   "amazon:158a7e3768c2": {
    "checked_at": "2026-12-03",
    "company": "Amazon",
@@ -176988,6 +177003,17 @@
    "title": "Software Engineer III, Full Stack, Google Health",
    "url": "https://www.google.com/about/careers/applications/jobs/results/131336042832634566-software-engineer-iii-full-stack-google-health"
   },
+  "google:3096a4a9117b": {
+   "company": "Google",
+   "first_seen": "2026-12-11",
+   "location": "Kirkland, WA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, BigQuery Dynamic Query Execution",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/76105198384095942-software-engineer-bigquery-dynamic-query-execution"
+  },
   "google:30a83f60493c": {
    "company": "Google",
    "first_seen": "2026-08-26",
@@ -177189,6 +177215,17 @@
    "tier": "experienced",
    "title": "Software Engineer, Infrastructure, Search Intelligence",
    "url": "https://www.google.com/about/careers/applications/jobs/results/100971067236852422-software-engineer-infrastructure-search-intelligence"
+  },
+  "google:362e6e151b2a": {
+   "company": "Google",
+   "first_seen": "2026-12-11",
+   "location": "Addison, TX, USA; Austin, TX, USA; +3 more; +2 more",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Agentic Data Cloud Database Engineer, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/140940100539163334-agentic-data-cloud-database-engineer-google-cloud"
   },
   "google:36fb8c66d7ab": {
    "checked_at": "2026-12-03",
@@ -179517,6 +179554,17 @@
    "tier": "experienced",
    "title": "Software Engineer III, AI/ML, Platforms and Devices",
    "url": "https://www.google.com/about/careers/applications/jobs/results/84647572924179142-software-engineer-iii-aiml-platforms-and-devices"
+  },
+  "google:8045deaf3e3b": {
+   "company": "Google",
+   "first_seen": "2026-12-11",
+   "location": "Sunnyvale, CA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, BigQuery Managed Lakehouse Catalog Migrations",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/108124626252374726-software-engineer-bigquery-managed-lakehouse-catalog-migrations"
   },
   "google:807707b6202f": {
    "company": "Google",
@@ -182226,6 +182274,17 @@
    "tier": "experienced",
    "title": "Software Engineer, PDEIO Laptops and Tablets",
    "url": "https://www.google.com/about/careers/applications/jobs/results/120861011660939974-software-engineer-pdeio-laptops-and-tablets"
+  },
+  "google:d8e6c48b8b91": {
+   "company": "Google",
+   "first_seen": "2026-12-11",
+   "location": "Seattle, WA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, BigQuery Core Lakehouse",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/90053602894062278-software-engineer-bigquery-core-lakehouse"
   },
   "google:d9665cd06a1d": {
    "company": "Google",
@@ -393774,7 +393833,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 179,
+   "last": 176,
    "last_ok": "2026-12-11"
   },
   "Airtable": {
@@ -393799,7 +393858,7 @@
   },
   "Anthropic": {
    "best": 706,
-   "last": 706,
+   "last": 704,
    "last_ok": "2026-12-11"
   },
   "Anysphere": {
@@ -394169,8 +394228,8 @@
    "last_ok": "2026-12-11"
   },
   "OpenAI": {
-   "best": 902,
-   "last": 902,
+   "best": 904,
+   "last": 904,
    "last_ok": "2026-12-11"
   },
   "OpenEvidence": {
@@ -394290,7 +394349,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 726,
+   "last": 727,
    "last_ok": "2026-12-11"
   },
   "Suno": {
@@ -394391,6 +394450,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-11T06:04:00Z",
+ "updated": "2026-12-11T11:02:58Z",
  "version": 1
 }
