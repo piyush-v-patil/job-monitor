@@ -52055,6 +52055,19 @@
    "title": "Supply Chain Intern",
    "url": "https://www.linkedin.com/jobs/view/4464926244"
   },
+  "duke-energy-corporation:4f8b5c6be026": {
+   "company": "Duke Energy Corporation",
+   "first_seen": "2026-12-14",
+   "location": "North Carolina, USA",
+   "posted_at": "2026-12-14",
+   "role": "demand-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "manager",
+   "title": "Load Forecasting Analyst (Senior or Lead Level)",
+   "url": "https://www.linkedin.com/jobs/view/4501917793"
+  },
   "dunham-s-sports:5dcf55dfd52d": {
    "checked_at": "2026-11-23",
    "closed_at": "2026-11-23",
@@ -52133,6 +52146,19 @@
    "tier": "mid",
    "title": "AMS Demand Planner",
    "url": "https://www.linkedin.com/jobs/view/4492650960"
+  },
+  "dupont:b88806b7020c": {
+   "company": "DuPont",
+   "first_seen": "2026-12-14",
+   "location": "Midland, MI, USA",
+   "posted_at": "2026-12-11",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Supply Chain Scheduler",
+   "url": "https://www.linkedin.com/jobs/view/4499179597"
   },
   "dupont:ee1dbdffec39": {
    "checked_at": "2026-12-11",
@@ -154279,6 +154305,19 @@
    "title": "Sr. Logistics Analyst, Capital",
    "url": "https://www.linkedin.com/jobs/view/4474987551"
   },
+  "the-home-depot:5c2ed64546aa": {
+   "company": "The Home Depot",
+   "first_seen": "2026-12-14",
+   "location": "Atlanta, GA, USA",
+   "posted_at": "2026-12-12",
+   "role": "analytics",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Senior Analyst - Supply Chain Economics (Decision Analytics)",
+   "url": "https://www.linkedin.com/jobs/view/4500193060"
+  },
   "the-home-depot:67e9ae57aa84": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -175196,7 +175235,7 @@
   "AMD": {
    "best": 600,
    "last": 600,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Abbott": {
    "best": 535,
@@ -175205,32 +175244,32 @@
   },
   "Airbnb": {
    "best": 217,
-   "last": 179,
-   "last_ok": "2026-12-13"
+   "last": 178,
+   "last_ok": "2026-12-14"
   },
   "Amazon": {
    "best": 81,
    "last": 77,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Anduril": {
    "best": 2644,
-   "last": 2635,
-   "last_ok": "2026-12-13"
+   "last": 2634,
+   "last_ok": "2026-12-14"
   },
   "Applied Materials": {
    "best": 470,
-   "last": 84,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Astranis": {
    "best": 189,
    "last": 164,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Becton Dickinson": {
    "best": 341,
-   "last": 84,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Boeing": {
@@ -175245,63 +175284,63 @@
   },
   "Carvana": {
    "best": 1843,
-   "last": 1547,
-   "last_ok": "2026-12-13"
+   "last": 1548,
+   "last_ok": "2026-12-14"
   },
   "Coinbase": {
    "best": 286,
    "last": 245,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Databricks": {
    "best": 929,
-   "last": 802,
-   "last_ok": "2026-12-13"
+   "last": 801,
+   "last_ok": "2026-12-14"
   },
   "DoorDash": {
    "best": 468,
    "last": 400,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Duolingo": {
    "best": 89,
-   "last": 62,
-   "last_ok": "2026-12-13"
+   "last": 61,
+   "last_ok": "2026-12-14"
   },
   "Faire": {
    "best": 82,
    "last": 71,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Flexport": {
    "best": 227,
    "last": 227,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Formlabs": {
    "best": 286,
-   "last": 280,
-   "last_ok": "2026-12-13"
+   "last": 282,
+   "last_ok": "2026-12-14"
   },
   "General Mills": {
    "best": 251,
-   "last": 0,
-   "last_ok": "2026-12-11"
+   "last": 44,
+   "last_ok": "2026-12-14"
   },
   "Glossier": {
    "best": 29,
    "last": 9,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Google": {
    "best": 205,
    "last": 192,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Gusto": {
    "best": 104,
-   "last": 85,
-   "last_ok": "2026-12-13"
+   "last": 84,
+   "last_ok": "2026-12-14"
   },
   "Illumina": {
    "best": 127,
@@ -175311,7 +175350,7 @@
   "Instacart": {
    "best": 131,
    "last": 109,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Land O'Lakes": {
    "best": 138,
@@ -175320,23 +175359,23 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 105,
-   "last_ok": "2026-12-13"
+   "last": 110,
+   "last_ok": "2026-12-14"
   },
   "Liquid Death": {
    "best": 3,
    "last": 2,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Lucid Motors": {
    "best": 569,
-   "last": 569,
-   "last_ok": "2026-12-13"
+   "last": 562,
+   "last_ok": "2026-12-14"
   },
   "Lyft": {
    "best": 196,
    "last": 147,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Medtronic": {
    "best": 451,
@@ -175345,87 +175384,87 @@
   },
   "Micron": {
    "best": 324,
-   "last": 193,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Misfits Market": {
    "best": 96,
    "last": 42,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Mondelez": {
    "best": 470,
-   "last": 464,
-   "last_ok": "2026-12-13"
+   "last": 462,
+   "last_ok": "2026-12-14"
   },
   "Nike": {
    "best": 182,
-   "last": 10,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Nuro": {
    "best": 111,
    "last": 90,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Nvidia": {
    "best": 310,
-   "last": 57,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Olipop": {
    "best": 27,
    "last": 27,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "OpenAI": {
    "best": 905,
-   "last": 904,
-   "last_ok": "2026-12-13"
+   "last": 903,
+   "last_ok": "2026-12-14"
   },
   "Oura": {
    "best": 111,
-   "last": 105,
-   "last_ok": "2026-12-13"
+   "last": 103,
+   "last_ok": "2026-12-14"
   },
   "Peloton": {
    "best": 61,
    "last": 50,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "PepsiCo": {
    "best": 319,
-   "last": 206,
-   "last_ok": "2026-12-13"
+   "last": 204,
+   "last_ok": "2026-12-14"
   },
   "Pinterest": {
    "best": 188,
    "last": 130,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Samsara": {
    "best": 340,
-   "last": 315,
-   "last_ok": "2026-12-13"
+   "last": 318,
+   "last_ok": "2026-12-14"
   },
   "Saronic": {
    "best": 325,
    "last": 322,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "SpaceX": {
-   "best": 3481,
-   "last": 3481,
-   "last_ok": "2026-12-13"
+   "best": 3484,
+   "last": 3484,
+   "last_ok": "2026-12-14"
   },
   "Stripe": {
    "best": 794,
    "last": 731,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Stryker": {
    "best": 420,
-   "last": 6,
+   "last": 0,
    "last_ok": "2026-12-13"
   },
   "Target": {
@@ -175436,7 +175475,7 @@
   "Thrive Market": {
    "best": 21,
    "last": 20,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Tyson Foods": {
    "best": 144,
@@ -175450,8 +175489,8 @@
   },
   "Verkada": {
    "best": 354,
-   "last": 350,
-   "last_ok": "2026-12-13"
+   "last": 349,
+   "last_ok": "2026-12-14"
   },
   "Walmart Global Tech": {
    "best": 268,
@@ -175461,14 +175500,14 @@
   "Waymo": {
    "best": 381,
    "last": 333,
-   "last_ok": "2026-12-13"
+   "last_ok": "2026-12-14"
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 122,
-   "last_ok": "2026-12-13"
+   "last": 114,
+   "last_ok": "2026-12-14"
   }
  },
- "updated": "2026-12-13T17:58:38Z",
+ "updated": "2026-12-14T06:12:25Z",
  "version": 1
 }
