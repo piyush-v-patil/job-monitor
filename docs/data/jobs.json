@@ -23019,6 +23019,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10624875/software-development-engineer-leo-telemetry-platform",
    "yoe": 1
   },
+  "amazon:70b4a056b4f7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-14",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-14",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, AWS GuardDuty",
+   "url": "https://www.amazon.jobs/en/jobs/10628219/software-development-engineer-ii-aws-guardduty",
+   "yoe": 1
+  },
   "amazon:70d77bdb5703": {
    "company": "Amazon",
    "department": "Software Development",
@@ -178890,6 +178905,17 @@
    "tier": "experienced",
    "title": "Software Engineer III",
    "url": "https://www.google.com/about/careers/applications/jobs/results/132402885865415366-software-engineer-iii"
+  },
+  "google:3a1eef02cd8c": {
+   "company": "Google",
+   "first_seen": "2026-12-14",
+   "location": "Mountain View, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Geo, Computer Vision",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/84857276581454534-software-engineer-geo-computer-vision"
   },
   "google:3a2805663f58": {
    "company": "Google",
@@ -397412,7 +397438,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 177,
+   "last": 184,
    "last_ok": "2026-12-14"
   },
   "Airtable": {
@@ -397437,7 +397463,7 @@
   },
   "Anthropic": {
    "best": 723,
-   "last": 723,
+   "last": 720,
    "last_ok": "2026-12-14"
   },
   "Anysphere": {
@@ -397447,7 +397473,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 136,
+   "last": 137,
    "last_ok": "2026-12-14"
   },
   "Applied Intuition": {
@@ -397758,7 +397784,7 @@
   },
   "Microsoft": {
    "best": 150,
-   "last": 149,
+   "last": 147,
    "last_ok": "2026-12-14"
   },
   "MongoDB": {
@@ -397808,7 +397834,7 @@
   },
   "OpenAI": {
    "best": 906,
-   "last": 905,
+   "last": 904,
    "last_ok": "2026-12-14"
   },
   "OpenEvidence": {
@@ -397928,7 +397954,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 733,
+   "last": 729,
    "last_ok": "2026-12-14"
   },
   "Suno": {
@@ -398029,6 +398055,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-14T14:42:06Z",
+ "updated": "2026-12-14T16:10:58Z",
  "version": 1
 }
