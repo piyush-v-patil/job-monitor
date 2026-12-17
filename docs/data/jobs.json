@@ -31304,6 +31304,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10538972/software-development-engineer-inventory-genealogy",
    "yoe": 2
   },
+  "amazon:cec2faf668f4": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-17",
+   "location": "San Francisco, California, USA",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer III, Amazon Interactive Video Service (IVS)",
+   "url": "https://www.amazon.jobs/en/jobs/10631666/software-dev-engineer-iii-amazon-interactive-video-service-ivs",
+   "yoe": 5
+  },
   "amazon:cee9258741a8": {
    "company": "Amazon",
    "department": "Software Development",
@@ -35160,6 +35175,21 @@
    "tier": "experienced",
    "title": "Security Engineer II, Amazon Stores Security Healthcare",
    "url": "https://www.linkedin.com/jobs/view/4455907878"
+  },
+  "amazon:fd2da95ca1f4": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-17",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, EBS Snapshots",
+   "url": "https://www.amazon.jobs/en/jobs/10630424/software-development-engineer-ii-ebs-snapshots",
+   "yoe": 1
   },
   "amazon:fd90ed57ac56": {
    "company": "Amazon",
@@ -54903,6 +54933,19 @@
    "tier": "experienced",
    "title": "AI Software Engineer, App Intelligence",
    "url": "https://jobs.apple.com/en-us/details/200687573/ai-software-engineer-app-intelligence"
+  },
+  "apple:010e1b3c1ae1": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-17",
+   "location": "Cupertino",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Accessibility",
+   "url": "https://jobs.apple.com/en-us/details/200700596/software-engineer-accessibility"
   },
   "apple:01266ab50321": {
    "company": "Apple",
@@ -182698,6 +182741,17 @@
    "tier": "experienced",
    "title": "Data Engineer, Google.org for Social Impact",
    "url": "https://www.linkedin.com/jobs/view/4472310138"
+  },
+  "google:4ebbf9110cab": {
+   "company": "Google",
+   "first_seen": "2026-12-17",
+   "location": "Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/Machine Learning, Google Distributed Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/115769371686511302-software-engineer-iii-aimachine-learning-google-distributed-cloud"
   },
   "google:4f64e7cace03": {
    "company": "Google",
@@ -404082,7 +404136,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 177,
+   "last": 176,
    "last_ok": "2026-12-17"
   },
   "Airtable": {
@@ -404117,7 +404171,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 173,
+   "last": 172,
    "last_ok": "2026-12-17"
   },
   "Applied Intuition": {
@@ -404478,7 +404532,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 903,
+   "last": 898,
    "last_ok": "2026-12-17"
   },
   "OpenEvidence": {
@@ -404699,6 +404753,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-17T01:32:53Z",
+ "updated": "2026-12-17T07:38:44Z",
  "version": 1
 }
