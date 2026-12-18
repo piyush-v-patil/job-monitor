@@ -15389,6 +15389,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10544010/software-development-engineer-iii-amazon-timestream",
    "yoe": 5
   },
+  "amazon:0f4f108718bd": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Sunnyvale, California, USA",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Amazon Knowledge Grap Weather & Partner Integrations",
+   "url": "https://www.amazon.jobs/en/jobs/10631489/software-development-engineer-amazon-knowledge-grap-weather-partner-integrations",
+   "yoe": 1
+  },
   "amazon:0f560853651c": {
    "company": "Amazon",
    "department": "Software Development",
@@ -78834,6 +78849,18 @@
    "title": "Software Engineer 1/2/3/Sr",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005945"
   },
+  "berkshire-hathaway-energy:ce7bac99de93": {
+   "company": "Berkshire Hathaway Energy",
+   "first_seen": "2026-12-18",
+   "location": "Des Moines, IA, United States; Las Vegas, NV, United States; Portland, OR, United States",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1/2/3",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006243"
+  },
   "berkshire-hathaway-energy:db02cda106ef": {
    "company": "Berkshire Hathaway Energy",
    "first_seen": "2026-11-18",
@@ -113081,6 +113108,18 @@
    "title": "Security Engineer 4 (Palo Alto)",
    "url": "https://www.linkedin.com/jobs/view/4474567522"
   },
+  "capital-one:e3c9907418d8": {
+   "company": "Capital One",
+   "first_seen": "2026-12-18",
+   "location": "Chicago, IL",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Network Engineer 4",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Chicago-IL/Network-Engineer-4_R1007411-1"
+  },
   "capital-one:e3e1eca3627f": {
    "company": "Capital One",
    "first_seen": "2026-08-26",
@@ -131758,6 +131797,42 @@
    "title": "Infrastructure Engineer",
    "url": "https://www.linkedin.com/jobs/view/4470549676"
   },
+  "corsair:1502a9d1aebf": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Scientist Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9063"
+  },
+  "corsair:186424c7744b": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern: Web Platform",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"
+  },
+  "corsair:29d77010028f": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"
+  },
   "corsair:397f2d00b456": {
    "company": "Corsair",
    "first_seen": "2026-12-18",
@@ -131769,6 +131844,54 @@
    "tier": "intern",
    "title": "Data Scientist Intern",
    "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"
+  },
+  "corsair:3c97d45e1c2e": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering: Ecommerce Platform Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065"
+  },
+  "corsair:45ebda50856f": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Scientist Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9062"
+  },
+  "corsair:500645d22932": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Scientist Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9079"
+  },
+  "corsair:755fe9419923": {
+   "company": "Corsair",
+   "first_seen": "2026-12-18",
+   "location": "Milpitas, CA",
+   "posted_at": "2026-12-18",
+   "role": "frontend",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Junior Front-End Developer Intern",
+   "url": "https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"
   },
   "corsource:2b2328f46511": {
    "checked_at": "2026-12-16",
@@ -140112,6 +140235,19 @@
    "title": "Software Engineering Intern",
    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/297773"
   },
+  "dell-technologies:a7e162dbea14": {
+   "company": "Dell Technologies",
+   "first_seen": "2026-12-18",
+   "location": "Los Angeles, CA, United States; San Diego, CA, United States; San Francisco, CA, United States",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Advisory Forward Deployed Engineer – AI Strategist",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/301337",
+   "workplace": "Remote"
+  },
   "dell-technologies:af6a6ccc2889": {
    "company": "Dell Technologies",
    "first_seen": "2026-10-28",
@@ -140284,6 +140420,18 @@
    "tier": "experienced",
    "title": "Applied Data Scientist, User Insights",
    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093"
+  },
+  "dell-technologies:f38013fdb333": {
+   "company": "Dell Technologies",
+   "first_seen": "2026-12-18",
+   "location": "Round Rock, TX, United States",
+   "posted_at": "2026-12-18",
+   "role": "solutions",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Agent Ops, Technical Product Management (Forward Deployed Engineer)",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/304402"
   },
   "dell-technologies:fbed12144755": {
    "company": "Dell Technologies",
@@ -179105,6 +179253,18 @@
    "title": "Intermediate Backend Engineer",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8952867002"
   },
+  "gitlab:67a6a49599ec": {
+   "company": "GitLab",
+   "first_seen": "2026-12-18",
+   "location": "Remote, Canada; Remote, United States",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002"
+  },
   "gitlab:87f5d79900ec": {
    "company": "GitLab",
    "first_seen": "2026-08-22",
@@ -180564,6 +180724,19 @@
    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261453",
    "workplace": "Hybrid"
   },
+  "gm-financial:239a4ec46d67": {
+   "company": "GM Financial",
+   "first_seen": "2026-12-18",
+   "location": "Fort Worth, TX, United States",
+   "posted_at": "2026-12-18",
+   "role": "data",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "intern",
+   "title": "Intern - Data Engineer",
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488",
+   "workplace": "Hybrid"
+  },
   "gm-financial:24ac691021a5": {
    "checked_at": "2026-12-13",
    "company": "GM Financial",
@@ -181004,6 +181177,19 @@
    "tier": "experienced",
    "title": "AVP SRE and Cloud Solutions",
    "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/260871",
+   "workplace": "Hybrid"
+  },
+  "gm-financial:c8dd842062c2": {
+   "company": "GM Financial",
+   "first_seen": "2026-12-18",
+   "location": "Irving, TX, United States",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "intern",
+   "title": "Intern - Software Development Engineer",
+   "url": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496",
    "workplace": "Hybrid"
   },
   "gm-financial:ca2914c0f4cd": {
@@ -201426,6 +201612,19 @@
    "title": "Software Applications Engineer",
    "url": "https://www.linkedin.com/jobs/view/4481279908"
   },
+  "hp:774e4f0db4fb": {
+   "company": "HP",
+   "first_seen": "2026-12-18",
+   "location": "Spring, TX, USA",
+   "posted_at": "2026-12-17",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503903241"
+  },
   "hp:7ac6289f6514": {
    "checked_at": "2026-12-16",
    "company": "HP",
@@ -208145,6 +208344,42 @@
    "title": "Quantum Software Intern - Quantum Software",
    "url": "https://apply.workable.com/coldquanta/j/EB77DE8198/apply"
   },
+  "infleqtion:22a2a1f59173": {
+   "company": "Infleqtion",
+   "first_seen": "2026-12-18",
+   "location": "Madison, WI",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://apply.workable.com/infleqtion/j/762CA7A812/apply"
+  },
+  "infleqtion:39babe1f9796": {
+   "company": "Infleqtion",
+   "first_seen": "2026-12-18",
+   "location": "Madison, WI; Chicago, IL; Louisville, CO",
+   "posted_at": "2026-12-18",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Embedded Systems Intern - Distributed Online Decoders 🎓",
+   "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply"
+  },
+  "infleqtion:3f3b3ecdb15b": {
+   "company": "Infleqtion",
+   "first_seen": "2026-12-18",
+   "location": "Boulder, CO",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern",
+   "url": "https://apply.workable.com/infleqtion/j/C9C9A6A200/apply"
+  },
   "infleqtion:4049622dc457": {
    "company": "Infleqtion",
    "first_seen": "2026-12-15",
@@ -208207,6 +208442,30 @@
    "tier": "intern",
    "title": "Embedded Systems Intern - Distributed Online Decoders 🎓",
    "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/apply"
+  },
+  "infleqtion:ba8bfa807dd2": {
+   "company": "Infleqtion",
+   "first_seen": "2026-12-18",
+   "location": "Madison, WI; Chicago, IL; Louisville, CO",
+   "posted_at": "2026-12-18",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Embedded Systems Intern - Hardware Acceleration for QEC 🎓",
+   "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply"
+  },
+  "infleqtion:c078f0fcc30b": {
+   "company": "Infleqtion",
+   "first_seen": "2026-12-18",
+   "location": "Madison, WI; Chicago, IL; Louisville, CO",
+   "posted_at": "2026-12-18",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Embedded Systems Intern - Time-Sensitive Networks",
+   "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply"
   },
   "infleqtion:ff4801db4839": {
    "company": "Infleqtion",
@@ -266431,6 +266690,18 @@
    "title": "Calling all Cleared Software Engineers!",
    "url": "https://www.linkedin.com/jobs/view/4472172201"
   },
+  "northrop-grumman:845e6b935244": {
+   "company": "Northrop Grumman",
+   "first_seen": "2026-12-18",
+   "location": "Buffalo, NY",
+   "posted_at": "2026-12-18",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Embedded Software Engineer Intern",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765"
+  },
   "northrop-grumman:85179140db13": {
    "company": "Northrop Grumman",
    "first_seen": "2026-10-17",
@@ -267197,6 +267468,18 @@
    "tier": "experienced",
    "title": "Java Software Engineer Level 2 or 3 (AHT)",
    "url": "https://www.linkedin.com/jobs/view/4476382792"
+  },
+  "northrop-grumman:f005fc2a9e10": {
+   "company": "Northrop Grumman",
+   "first_seen": "2026-12-18",
+   "location": "Buffalo, NY",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Digital Engineering Intern",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Digital-Intern---Buffalo-NY_R10264805"
   },
   "northrop-grumman:f0dd50453c2a": {
    "checked_at": "2026-12-16",
@@ -268487,6 +268770,18 @@
    "title": "ICS Network/Security Engineer",
    "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/45413",
    "workplace": "Hybrid"
+  },
+  "nov:448ba6086c92": {
+   "company": "NOV",
+   "first_seen": "2026-12-18",
+   "location": "Houston, TX, United States",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "NDE Research Engineer II – Ultrasonic & Electromagnetic Inspection",
+   "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/46608"
   },
   "nov:59648b284a9d": {
    "checked_at": "2026-12-09",
@@ -295045,6 +295340,23 @@
    "tier": "experienced",
    "title": "Software Engineer - Security Engineering",
    "url": "https://www.linkedin.com/jobs/view/4422685117"
+  },
+  "plaid:8ef205c503e2": {
+   "comp": "$176.4K – $210K • Offers Equity",
+   "company": "Plaid",
+   "department": "All Departments",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "San Francisco HQ",
+   "posted_at": "2026-10-30",
+   "role": "data",
+   "source": "ashby",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer",
+   "url": "https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7",
+   "workplace": "Hybrid",
+   "yoe": 2
   },
   "plaid:8fc777b01ba3": {
    "comp": "$176.4K – $226.8K • Offers Equity",
@@ -406991,7 +407303,7 @@
   },
   "Affirm": {
    "best": 246,
-   "last": 215,
+   "last": 214,
    "last_ok": "2026-12-18"
   },
   "Airbnb": {
@@ -407011,17 +407323,17 @@
   },
   "American Express": {
    "best": 500,
-   "last": 385,
+   "last": 394,
    "last_ok": "2026-12-18"
   },
   "Anduril": {
    "best": 2642,
-   "last": 2639,
+   "last": 2633,
    "last_ok": "2026-12-18"
   },
   "Anthropic": {
    "best": 723,
-   "last": 718,
+   "last": 720,
    "last_ok": "2026-12-18"
   },
   "Anysphere": {
@@ -407031,7 +407343,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 156,
+   "last": 157,
    "last_ok": "2026-12-18"
   },
   "Applied Intuition": {
@@ -407061,7 +407373,7 @@
   },
   "Berkshire Hathaway Energy": {
    "best": 184,
-   "last": 162,
+   "last": 172,
    "last_ok": "2026-12-18"
   },
   "Betterment": {
@@ -407091,7 +407403,7 @@
   },
   "Capital One": {
    "best": 171,
-   "last": 138,
+   "last": 134,
    "last_ok": "2026-12-18"
   },
   "Carta": {
@@ -407106,12 +407418,12 @@
   },
   "Checkr": {
    "best": 51,
-   "last": 33,
+   "last": 32,
    "last_ok": "2026-12-18"
   },
   "Chime": {
    "best": 84,
-   "last": 77,
+   "last": 76,
    "last_ok": "2026-12-18"
   },
   "Cisco": {
@@ -407126,8 +407438,8 @@
    "reported_dead": "2026-08-24"
   },
   "Cloudflare": {
-   "best": 558,
-   "last": 558,
+   "best": 560,
+   "last": 560,
    "last_ok": "2026-12-18"
   },
   "Cognition": {
@@ -407142,17 +407454,17 @@
   },
   "DTCC": {
    "best": 459,
-   "last": 404,
+   "last": 398,
    "last_ok": "2026-12-18"
   },
   "Databricks": {
    "best": 928,
-   "last": 752,
+   "last": 751,
    "last_ok": "2026-12-18"
   },
   "Datadog": {
    "best": 456,
-   "last": 403,
+   "last": 394,
    "last_ok": "2026-12-18"
   },
   "Decagon": {
@@ -407167,32 +407479,32 @@
   },
   "Discord": {
    "best": 52,
-   "last": 24,
+   "last": 23,
    "last_ok": "2026-12-18"
   },
   "DoorDash": {
    "best": 475,
-   "last": 405,
+   "last": 403,
    "last_ok": "2026-12-18"
   },
   "Dropbox": {
    "best": 93,
-   "last": 85,
+   "last": 84,
    "last_ok": "2026-12-18"
   },
   "Duolingo": {
    "best": 92,
-   "last": 61,
+   "last": 60,
    "last_ok": "2026-12-18"
   },
   "Elastic": {
    "best": 430,
-   "last": 309,
+   "last": 315,
    "last_ok": "2026-12-18"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 90,
+   "last": 92,
    "last_ok": "2026-12-18"
   },
   "Emerson Electric": {
@@ -407212,22 +407524,22 @@
   },
   "Fidelity National Information Services": {
    "best": 183,
-   "last": 174,
+   "last": 0,
    "last_ok": "2026-12-18"
   },
   "Figma": {
    "best": 165,
-   "last": 155,
+   "last": 156,
    "last_ok": "2026-12-18"
   },
   "Flexport": {
    "best": 230,
-   "last": 230,
+   "last": 228,
    "last_ok": "2026-12-18"
   },
   "GM Financial": {
    "best": 132,
-   "last": 114,
+   "last": 116,
    "last_ok": "2026-12-18"
   },
   "General Motors": {
@@ -407237,12 +407549,12 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 233,
+   "last": 228,
    "last_ok": "2026-12-18"
   },
   "Glean": {
    "best": 137,
-   "last": 113,
+   "last": 114,
    "last_ok": "2026-12-18"
   },
   "Google": {
@@ -407257,7 +407569,7 @@
   },
   "Harvey": {
    "best": 396,
-   "last": 319,
+   "last": 315,
    "last_ok": "2026-12-18"
   },
   "Hewlett Packard Enterprise": {
@@ -407297,7 +407609,7 @@
   },
   "Lazard": {
    "best": 137,
-   "last": 76,
+   "last": 73,
    "last_ok": "2026-12-18"
   },
   "Linear": {
@@ -407312,7 +407624,7 @@
   },
   "Lyft": {
    "best": 195,
-   "last": 148,
+   "last": 147,
    "last_ok": "2026-12-18"
   },
   "Marqeta": {
@@ -407327,7 +407639,7 @@
   },
   "Match Group": {
    "best": 81,
-   "last": 72,
+   "last": 70,
    "last_ok": "2026-12-18"
   },
   "McKesson": {
@@ -407347,7 +407659,7 @@
   },
   "MongoDB": {
    "best": 453,
-   "last": 450,
+   "last": 453,
    "last_ok": "2026-12-18"
   },
   "NOV": {
@@ -407357,7 +407669,7 @@
   },
   "Navy Federal": {
    "best": 189,
-   "last": 130,
+   "last": 134,
    "last_ok": "2026-12-18"
   },
   "Netflix": {
@@ -407387,12 +407699,12 @@
   },
   "Okta": {
    "best": 400,
-   "last": 338,
+   "last": 334,
    "last_ok": "2026-12-18"
   },
   "OpenAI": {
    "best": 909,
-   "last": 896,
+   "last": 900,
    "last_ok": "2026-12-18"
   },
   "OpenEvidence": {
@@ -407417,17 +407729,17 @@
   },
   "Peloton": {
    "best": 61,
-   "last": 50,
+   "last": 48,
    "last_ok": "2026-12-18"
   },
   "Perplexity": {
-   "best": 151,
-   "last": 151,
+   "best": 152,
+   "last": 152,
    "last_ok": "2026-12-18"
   },
   "Pinterest": {
    "best": 225,
-   "last": 130,
+   "last": 131,
    "last_ok": "2026-12-18"
   },
   "Plaid": {
@@ -407442,7 +407754,7 @@
   },
   "Ramp": {
    "best": 188,
-   "last": 183,
+   "last": 184,
    "last_ok": "2026-12-18"
   },
   "Reddit": {
@@ -407456,8 +407768,8 @@
    "last_ok": "2026-12-18"
   },
   "Robinhood": {
-   "best": 214,
-   "last": 214,
+   "best": 215,
+   "last": 215,
    "last_ok": "2026-12-18"
   },
   "Roblox": {
@@ -407467,12 +407779,12 @@
   },
   "Salesforce": {
    "best": 178,
-   "last": 157,
+   "last": 158,
    "last_ok": "2026-12-18"
   },
   "Samsara": {
    "best": 340,
-   "last": 310,
+   "last": 308,
    "last_ok": "2026-12-18"
   },
   "Scale AI": {
@@ -407482,12 +407794,12 @@
   },
   "Sierra": {
    "best": 220,
-   "last": 196,
+   "last": 195,
    "last_ok": "2026-12-18"
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1770,
+   "last": 1763,
    "last_ok": "2026-12-18"
   },
   "Snowflake": {
@@ -407512,12 +407824,12 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 741,
+   "last": 740,
    "last_ok": "2026-12-18"
   },
   "Suno": {
    "best": 73,
-   "last": 42,
+   "last": 43,
    "last_ok": "2026-12-18"
   },
   "Target": {
@@ -407569,7 +407881,7 @@
   },
   "Vanta": {
    "best": 112,
-   "last": 40,
+   "last": 39,
    "last_ok": "2026-12-18"
   },
   "Verizon": {
@@ -407604,7 +407916,7 @@
   },
   "Whoop": {
    "best": 173,
-   "last": 90,
+   "last": 89,
    "last_ok": "2026-12-18"
   },
   "xAI": {
@@ -407613,6 +407925,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-18T14:15:19Z",
+ "updated": "2026-12-18T16:29:15Z",
  "version": 1
 }
