@@ -15126,6 +15126,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10603912/software-development-engineer-data-analytics-integration-ai-and-platform-excellence",
    "yoe": 1
   },
+  "amazon:0c5b57077e50": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10631606/software-development-engineer",
+   "yoe": 1
+  },
   "amazon:0c654a0693d1": {
    "company": "Amazon",
    "department": "Software Development",
@@ -20630,6 +20645,21 @@
    "title": "Software Development Engineer Intern - Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4489189089"
   },
+  "amazon:50ad2992ca61": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "New York, New York, USA",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10631604/software-development-engineer",
+   "yoe": 1
+  },
   "amazon:50c26e2592ff": {
    "company": "Amazon",
    "department": "Software Development",
@@ -23746,6 +23776,21 @@
    "title": "Software Development Engineer, AWS Central SDE Team",
    "url": "https://www.amazon.jobs/en/jobs/10573324/software-development-engineer-aws-central-sde-team",
    "yoe": 2
+  },
+  "amazon:753cedbee05c": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-17",
+   "role": "ml-ai",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer",
+   "url": "https://www.amazon.jobs/en/jobs/10631605/machine-learning-engineer",
+   "yoe": 1
   },
   "amazon:75471ff04696": {
    "company": "Amazon",
@@ -52723,6 +52768,18 @@
    "title": "Research Scientist, Takeoff Intel",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5370669008"
   },
+  "anthropic:6af67f5a14b7": {
+   "company": "Anthropic",
+   "first_seen": "2026-12-18",
+   "location": "Remote-Friendly (Travel Required), United States",
+   "posted_at": "2026-12-17",
+   "role": "security",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "OT Security Engineer, Physical Security and Building Systems",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008"
+  },
   "anthropic:6c80a62cb358": {
    "company": "Anthropic",
    "first_seen": "2026-11-05",
@@ -58829,6 +58886,19 @@
    "title": "Simulation Synthetic Data Engineer - Special Projects",
    "url": "https://jobs.apple.com/en-us/details/200637194/simulation-synthetic-data-engineer-special-projects"
   },
+  "apple:6b9a7eb6e64d": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-18",
+   "location": "Santa Clara",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Wireless RF Compliance Systems Engineer (SAR/MPE)",
+   "url": "https://jobs.apple.com/en-us/details/200699902/wireless-rf-compliance-systems-engineer-sar-mpe"
+  },
   "apple:6c27437529f6": {
    "company": "Apple",
    "department": "Machine Learning and AI",
@@ -60897,6 +60967,19 @@
    "title": "Software Engineer, Apple Services Engineering",
    "url": "https://jobs.apple.com/en-us/details/200697977/software-engineer-apple-services-engineering"
   },
+  "apple:a79e56529b0a": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-18",
+   "location": "Sunnyvale",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer Test - Customer Systems ",
+   "url": "https://jobs.apple.com/en-us/details/200700043/software-development-engineer-test-customer-systems"
+  },
   "apple:a859043014e3": {
    "company": "Apple",
    "department": "Hardware",
@@ -61142,6 +61225,19 @@
    "tier": "experienced",
    "title": "Software Application Support Engineer, Retail & Marcom Engineering (R&ME)",
    "url": "https://jobs.apple.com/en-us/details/200686808/software-application-support-engineer-retail-marcom-engineering-r-me"
+  },
+  "apple:af9eee7c96fd": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-18",
+   "location": "Cupertino",
+   "posted_at": "2026-12-17",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Camera Embedded Software Engineer",
+   "url": "https://jobs.apple.com/en-us/details/200701285/camera-embedded-software-engineer"
   },
   "apple:b0b6163487c4": {
    "company": "Apple",
@@ -63209,6 +63305,19 @@
    "tier": "experienced",
    "title": "Machine Learning Engineer",
    "url": "https://jobs.apple.com/en-us/details/200693705/machine-learning-engineer"
+  },
+  "apple:f28a5c7c8d08": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-18",
+   "location": "Santa Clara",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Wireless RF Compliance Systems Engineer (SAR/MPE)",
+   "url": "https://jobs.apple.com/en-us/details/200699933/wireless-rf-compliance-systems-engineer-sar-mpe"
   },
   "apple:f3122c492343": {
    "company": "Apple",
@@ -259657,6 +259766,20 @@
    "title": "Software Engineer 4 - TV Product UI",
    "url": "https://www.linkedin.com/jobs/view/4480673872"
   },
+  "netflix:2aafee69db6e": {
+   "company": "Netflix",
+   "department": "Engineering",
+   "first_seen": "2026-12-18",
+   "location": "Los Gatos,California,United States of America",
+   "posted_at": "2026-12-18",
+   "role": "devops-sre",
+   "source": "eightfold",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer L4, Media Infra Systems & Observability",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320175578",
+   "workplace": "On-site"
+  },
   "netflix:2c507f4b4789": {
    "company": "Netflix",
    "department": "Engineering",
@@ -405980,7 +406103,7 @@
   "Airbnb": {
    "best": 218,
    "last": 179,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "Airtable": {
    "best": 16,
@@ -405990,7 +406113,7 @@
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "American Express": {
    "best": 500,
@@ -406005,7 +406128,7 @@
   "Anthropic": {
    "best": 723,
    "last": 721,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "Anysphere": {
    "best": 137,
@@ -406014,8 +406137,8 @@
   },
   "Apple": {
    "best": 186,
-   "last": 166,
-   "last_ok": "2026-12-17"
+   "last": 160,
+   "last_ok": "2026-12-18"
   },
   "Applied Intuition": {
    "best": 336,
@@ -406231,7 +406354,7 @@
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "Gusto": {
    "best": 104,
@@ -406326,7 +406449,7 @@
   "Microsoft": {
    "best": 150,
    "last": 150,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "MongoDB": {
    "best": 453,
@@ -406346,7 +406469,7 @@
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-17"
+   "last_ok": "2026-12-18"
   },
   "Nokia": {
    "best": 500,
@@ -406375,8 +406498,8 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 884,
-   "last_ok": "2026-12-17"
+   "last": 886,
+   "last_ok": "2026-12-18"
   },
   "OpenEvidence": {
    "best": 11,
@@ -406495,8 +406618,8 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 743,
-   "last_ok": "2026-12-17"
+   "last": 742,
+   "last_ok": "2026-12-18"
   },
   "Suno": {
    "best": 73,
@@ -406596,6 +406719,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-17T22:24:38Z",
+ "updated": "2026-12-18T00:56:01Z",
  "version": 1
 }
