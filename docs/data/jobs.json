@@ -21543,6 +21543,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10538018/software-development-engineer-aws-intent-driven-networking-aidn",
    "yoe": 1
   },
+  "amazon:587ab1042b8d": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer- AI/ML, Amazon Neuron Training",
+   "url": "https://www.amazon.jobs/en/jobs/10633341/software-engineer-ai-ml-amazon-neuron-training",
+   "yoe": 1
+  },
   "amazon:58944e8bb6e9": {
    "company": "Amazon",
    "department": "Software Development",
@@ -26958,6 +26973,21 @@
    "tier": "experienced",
    "title": "Software Development Engineer , Leo Secure Communications Team",
    "url": "https://www.amazon.jobs/en/jobs/10585856/software-development-engineer-leo-secure-communications-team",
+   "yoe": 1
+  },
+  "amazon:98a6f007ccfc": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-18",
+   "location": "Nashville, Tennessee, USA",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, SWA-TNT",
+   "url": "https://www.amazon.jobs/en/jobs/10633428/software-development-engineer-ii-swa-tnt",
    "yoe": 1
   },
   "amazon:9903d6dfdd4c": {
@@ -270918,6 +270948,18 @@
    "title": "Applied AI Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Applied-AI-Engineer_JR2018181-1"
   },
+  "nvidia:39bd6041a742": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "6 Locations",
+   "posted_at": "2026-12-17",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Developer Technology Engineer, AI - New College Grad 2026",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
+  },
   "nvidia:3b8c8132d5ea": {
    "company": "Nvidia",
    "first_seen": "2026-11-14",
@@ -270993,6 +271035,18 @@
    "tier": "newgrad",
    "title": "Software Engineer, Hardware Tools and Methodology - New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Hardware-Tools-and-Methodology---New-College-Grad-2026_JR2018659"
+  },
+  "nvidia:3de2a061d680": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "US, MA, Westford",
+   "posted_at": "2026-12-17",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Verification Engineer - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657"
   },
   "nvidia:4337bd01bc79": {
    "company": "Nvidia",
@@ -272917,6 +272971,18 @@
    "title": "AI Compiler and Kernel Intern",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1"
   },
+  "nvidia:e49faf4ed05a": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "US, CA, Santa Clara",
+   "posted_at": "2026-12-16",
+   "role": "devops-sre",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Platform Engineering",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Platform-Engineering_JR2031609"
+  },
   "nvidia:e5f374cbdf8a": {
    "company": "Nvidia",
    "first_seen": "2026-10-21",
@@ -273004,6 +273070,18 @@
    "title": "Software R&D Engineer, VLSI Physical Design - New College Grad 2026",
    "url": "https://www.linkedin.com/jobs/view/4443423630"
   },
+  "nvidia:ea61783443a1": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "US, CA, Santa Clara",
+   "posted_at": "2026-12-16",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Systems Software Engineer - Autonomous Vehicles",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Systems-Software-Engineer---Autonomous-Vehicles_JR2031924"
+  },
   "nvidia:ea8c9d888bd1": {
    "company": "Nvidia",
    "first_seen": "2026-08-20",
@@ -273015,6 +273093,18 @@
    "tier": "experienced",
    "title": "System Software Engineer - Tegra",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Tegra_JR2007081"
+  },
+  "nvidia:eb3aa494b318": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "2 Locations",
+   "posted_at": "2026-12-16",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Research Scientist, LLM and Foundation Model - PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505"
   },
   "nvidia:eb9b19c28aaf": {
    "checked_at": "2026-11-24",
@@ -273134,6 +273224,18 @@
    "tier": "newgrad",
    "title": "Research Scientist New Grad - Robotics Research 🎓",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473"
+  },
+  "nvidia:f48c77e9a5e7": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "2 Locations",
+   "posted_at": "2026-12-15",
+   "role": "embedded",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "System Software Engineer, UEFI Firmware",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--UEFI-Firmware_JR2031580"
   },
   "nvidia:f6de8dac8231": {
    "company": "Nvidia",
@@ -273259,6 +273361,18 @@
    "title": "Software Engineer New Grad - DL Kernel Libraries",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337"
   },
+  "nvidia:fe17de69bdc4": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "US, CA, Santa Clara",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Research Scientist, Optics and Photonics - PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1"
+  },
   "nvidia:feae1cff1f9e": {
    "checked_at": "2026-11-28",
    "closed_at": "2026-11-28",
@@ -273274,6 +273388,18 @@
    "tier": "experienced",
    "title": "Machine Learning Engineer, AI Safety",
    "url": "https://www.linkedin.com/jobs/view/4475123999"
+  },
+  "nvidia:feb993050cec": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-18",
+   "location": "US, WA, Seattle",
+   "posted_at": "2026-12-16",
+   "role": "ml-ai",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792"
   },
   "nvidia:ff82dbf8e855": {
    "company": "Nvidia",
@@ -407308,7 +407434,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 182,
+   "last": 184,
    "last_ok": "2026-12-18"
   },
   "Airtable": {
@@ -407333,7 +407459,7 @@
   },
   "Anthropic": {
    "best": 723,
-   "last": 720,
+   "last": 722,
    "last_ok": "2026-12-18"
   },
   "Anysphere": {
@@ -407694,8 +407820,8 @@
   },
   "Nvidia": {
    "best": 197,
-   "last": 0,
-   "last_ok": "2026-12-14"
+   "last": 192,
+   "last_ok": "2026-12-18"
   },
   "Okta": {
    "best": 400,
@@ -407704,7 +407830,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 900,
+   "last": 903,
    "last_ok": "2026-12-18"
   },
   "OpenEvidence": {
@@ -407824,7 +407950,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 740,
+   "last": 744,
    "last_ok": "2026-12-18"
   },
   "Suno": {
@@ -407925,6 +408051,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-18T16:29:15Z",
+ "updated": "2026-12-18T19:58:06Z",
  "version": 1
 }
