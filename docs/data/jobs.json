@@ -141800,6 +141800,7 @@
   },
   "dell-technologies:eee701f46f72": {
    "company": "Dell Technologies",
+   "employer_url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302093",
    "first_seen": "2026-11-16",
    "location": "Austin, TX, United States",
    "posted_at": "2026-11-16",
@@ -176771,6 +176772,19 @@
    "tier": "experienced",
    "title": "Software Developer Associate - TS/SCI with Polygraph",
    "url": "https://www.linkedin.com/jobs/view/4475596979"
+  },
+  "general-dynamics-information-technology:5b2851c36722": {
+   "company": "General Dynamics Information Technology",
+   "first_seen": "2026-12-19",
+   "location": "Falls Church, VA, USA",
+   "posted_at": "2026-12-19",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI Engineer Associate",
+   "url": "https://www.linkedin.com/jobs/view/4504332954"
   },
   "general-dynamics-information-technology:5f11d3bfa837": {
    "checked_at": "2026-11-27",
@@ -313128,8 +313142,7 @@
    "company": "Rippling",
    "first_seen": "2026-09-27",
    "location": "San Francisco, CA",
-   "posted_approx": true,
-   "posted_at": "2026-09-27",
+   "posted_at": "2026-12-19",
    "role": "backend",
    "soft_dedupe": true,
    "source": "jobspy-linkedin",
@@ -357395,6 +357408,19 @@
    "url": "https://www.linkedin.com/jobs/view/4497514429",
    "workplace": "Remote"
   },
+  "superworq:55aab70467d7": {
+   "company": "Superworq",
+   "first_seen": "2026-12-19",
+   "location": "USA",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Machine Learning Engineer I",
+   "url": "https://www.linkedin.com/jobs/view/4502929077"
+  },
   "superworq:5e00593d77d8": {
    "checked_at": "2026-12-09",
    "closed_at": "2026-12-09",
@@ -367132,6 +367158,18 @@
    "tier": "intern",
    "title": "Content Integration Engineer Intern - Vehicle Firmware",
    "url": "https://www.tesla.com/careers/search/job/292993"
+  },
+  "tesla:e2e69c63c11f": {
+   "company": "Tesla",
+   "first_seen": "2026-12-19",
+   "location": "Palo Alto, CA",
+   "posted_at": "2026-12-19",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Engineer Intern - Fleet Data, Self-Driving",
+   "url": "https://www.tesla.com/careers/search/job/293527"
   },
   "tesla:eb089f109fc5": {
    "company": "Tesla",
@@ -379856,6 +379894,20 @@
    "tier": "experienced",
    "title": "React.js & Node.js Developer",
    "url": "https://www.linkedin.com/jobs/view/4472456549"
+  },
+  "torentify:79726accd181": {
+   "company": "Torentify",
+   "first_seen": "2026-12-19",
+   "location": "USA",
+   "posted_at": "2026-12-19",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Java/Full-Stack Developer - Junior (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4504362108",
+   "workplace": "Remote"
   },
   "torentify:7a55b9c1bdd1": {
    "checked_at": "2026-12-08",
@@ -399855,6 +399907,19 @@
    "title": "Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4473234474"
   },
+  "warner-bros-discovery:321978043aa5": {
+   "company": "Warner Bros. Discovery",
+   "first_seen": "2026-12-19",
+   "location": "Atlanta, GA, USA",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer II - AI Products",
+   "url": "https://www.linkedin.com/jobs/view/4504180816"
+  },
   "warner-bros-discovery:5e4672496812": {
    "checked_at": "2026-12-14",
    "company": "Warner Bros. Discovery",
@@ -410983,7 +411048,7 @@
   },
   "American Express": {
    "best": 500,
-   "last": 378,
+   "last": 379,
    "last_ok": "2026-12-19"
   },
   "Anduril": {
@@ -411063,7 +411128,7 @@
   },
   "Capital One": {
    "best": 171,
-   "last": 141,
+   "last": 139,
    "last_ok": "2026-12-19"
   },
   "Carta": {
@@ -411114,7 +411179,7 @@
   },
   "DTCC": {
    "best": 459,
-   "last": 399,
+   "last": 397,
    "last_ok": "2026-12-19"
   },
   "Databricks": {
@@ -411209,7 +411274,7 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 227,
+   "last": 228,
    "last_ok": "2026-12-19"
   },
   "Glean": {
@@ -411279,7 +411344,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 576,
+   "last": 326,
    "last_ok": "2026-12-19"
   },
   "Lyft": {
@@ -411329,7 +411394,7 @@
   },
   "Navy Federal": {
    "best": 189,
-   "last": 133,
+   "last": 132,
    "last_ok": "2026-12-19"
   },
   "Netflix": {
@@ -411364,7 +411429,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 908,
+   "last": 907,
    "last_ok": "2026-12-19"
   },
   "OpenEvidence": {
@@ -411439,7 +411504,7 @@
   },
   "Salesforce": {
    "best": 178,
-   "last": 152,
+   "last": 153,
    "last_ok": "2026-12-19"
   },
   "Samsara": {
@@ -411459,7 +411524,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1797,
+   "last": 1798,
    "last_ok": "2026-12-19"
   },
   "Snowflake": {
@@ -411566,7 +411631,7 @@
   },
   "Waymo": {
    "best": 382,
-   "last": 314,
+   "last": 313,
    "last_ok": "2026-12-19"
   },
   "Webflow": {
@@ -411585,6 +411650,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-19T13:29:32Z",
+ "updated": "2026-12-19T14:31:44Z",
  "version": 1
 }
