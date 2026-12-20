@@ -156130,6 +156130,20 @@
    "title": "Project Planner Target Printing Services",
    "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/8400-89th-Ave-NSte-410---TCPS-410-Brooklyn-ParkMN-55445-1872/Project-Planner-Target-Printing-Services_R0000475819"
   },
+  "target:df5096b0fc0c": {
+   "company": "Target",
+   "employer_url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Sr-Inventory-Analyst---Health---Wellness--Minneapolis-_R0000484115",
+   "first_seen": "2026-12-20",
+   "location": "Minneapolis, MN, USA",
+   "posted_at": "2026-12-20",
+   "role": "inventory",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Sr Inventory Analyst - Health & Wellness (Minneapolis)",
+   "url": "https://www.linkedin.com/jobs/view/4504383871"
+  },
   "target:dfb196f90d3e": {
    "company": "Target",
    "first_seen": "2026-10-15",
@@ -163984,6 +163998,19 @@
    "tier": "mid",
    "title": "Senior Planner",
    "url": "https://www.linkedin.com/jobs/view/4480556745"
+  },
+  "ttm-technologies:3b983addf9b8": {
+   "company": "TTM Technologies",
+   "first_seen": "2026-12-20",
+   "location": "Farmingdale, NY, USA",
+   "posted_at": "2026-12-19",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Production Planner",
+   "url": "https://www.linkedin.com/jobs/view/4504378249"
   },
   "ttm-technologies:89ab604913e5": {
    "checked_at": "2026-12-15",
@@ -181131,7 +181158,7 @@
   },
   "Illumina": {
    "best": 127,
-   "last": 122,
+   "last": 0,
    "last_ok": "2026-12-20"
   },
   "Instacart": {
@@ -181146,7 +181173,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 121,
+   "last": 179,
    "last_ok": "2026-12-20"
   },
   "Liquid Death": {
@@ -181171,7 +181198,7 @@
   },
   "Micron": {
    "best": 324,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-20"
   },
   "Misfits Market": {
@@ -181186,7 +181213,7 @@
   },
   "Nike": {
    "best": 182,
-   "last": 6,
+   "last": 26,
    "last_ok": "2026-12-20"
   },
   "Nuro": {
@@ -181291,10 +181318,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 23,
+   "last": 0,
    "last_ok": "2026-12-20"
   }
  },
- "updated": "2026-12-20T00:37:25Z",
+ "updated": "2026-12-20T07:47:31Z",
  "version": 1
 }
