@@ -1494,6 +1494,18 @@
    "title": "2027 Winter Graduate Co-op - Clinical Affairs AI/ML",
    "url": "https://www.linkedin.com/jobs/view/4473966477"
   },
+  "abbvie:07bcccab7855": {
+   "company": "AbbVie",
+   "first_seen": "2026-12-20",
+   "location": "North Chicago, IL",
+   "posted_at": "2026-12-20",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Business Technology Solutions Intern - Data & Software Engineering, Undergraduate",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036"
+  },
   "abbvie:0f96f9572f5f": {
    "checked_at": "2026-12-09",
    "closed_at": "2026-12-09",
@@ -3757,6 +3769,18 @@
    "tier": "newgrad",
    "title": "Junior Data Scientist",
    "url": "https://actfore.bamboohr.com/careers/58/"
+  },
+  "actively-ai:d17babe4a2de": {
+   "company": "Actively AI",
+   "first_seen": "2026-12-20",
+   "location": "NYC",
+   "posted_at": "2026-12-20",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Applied Research Engineer New Grad",
+   "url": "http://www.actively.ai/careers?gh_jid=5516477008"
   },
   "activision-blizzard:34ac978055fa": {
    "checked_at": "2026-12-17",
@@ -231430,6 +231454,19 @@
    "title": "Site Reliability Engineer III",
    "url": "https://www.linkedin.com/jobs/view/4461701758"
   },
+  "jpmorganchase:c12c4e4e349a": {
+   "company": "JPMorganChase",
+   "first_seen": "2026-12-20",
+   "location": "Jersey City, NJ, USA",
+   "posted_at": "2026-12-20",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AEM Front End Lead Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4428617007"
+  },
   "jpmorganchase:c188825fcfe3": {
    "checked_at": "2026-12-19",
    "company": "JPMorganChase",
@@ -266903,6 +266940,19 @@
    "title": "DevOps Specialist",
    "url": "https://www.linkedin.com/jobs/view/4492693667"
   },
+  "ngpartners:11bea3a23dc2": {
+   "company": "NGPartners",
+   "first_seen": "2026-12-20",
+   "location": "San Antonio, Texas Metropolitan Area",
+   "posted_at": "2026-12-20",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502825862"
+  },
   "ngpartners:cacde8550fe9": {
    "checked_at": "2026-12-10",
    "company": "NGPartners",
@@ -274251,6 +274301,20 @@
    "tier": "newgrad",
    "title": "Software Engineer, Agent Performance Modeling - New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Agent-Performance-Modeling---New-College-Grad-2026_JR2028350"
+  },
+  "nvidia:226622297c61": {
+   "company": "NVIDIA",
+   "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
+   "first_seen": "2026-12-20",
+   "location": "Boulder, CO, USA",
+   "posted_at": "2026-12-20",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Developer Technology Engineer, AI - New College Grad 2026",
+   "url": "https://www.linkedin.com/jobs/view/4503388986"
   },
   "nvidia:226ac6741135": {
    "company": "Nvidia",
@@ -287680,6 +287744,18 @@
    "tier": "intern",
    "title": "OCI Software Engineer Intern - OVIP",
    "url": "https://www.linkedin.com/jobs/view/4413663222"
+  },
+  "oracle:7871acc3ed58": {
+   "company": "Oracle",
+   "first_seen": "2026-12-20",
+   "location": "Nashville, TN, United States",
+   "posted_at": "2026-12-20",
+   "role": "devops-sre",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Core Infrastructure Engineer 2",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352950"
   },
   "oracle:795a408b31f0": {
    "company": "Oracle",
@@ -412707,17 +412783,17 @@
   },
   "American Express": {
    "best": 500,
-   "last": 370,
+   "last": 364,
    "last_ok": "2026-12-20"
   },
   "Anduril": {
    "best": 2644,
-   "last": 2644,
+   "last": 2643,
    "last_ok": "2026-12-20"
   },
   "Anthropic": {
    "best": 728,
-   "last": 725,
+   "last": 724,
    "last_ok": "2026-12-20"
   },
   "Anysphere": {
@@ -412828,7 +412904,7 @@
   },
   "Cognition": {
    "best": 182,
-   "last": 181,
+   "last": 182,
    "last_ok": "2026-12-20"
   },
   "Coinbase": {
@@ -412983,7 +413059,7 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 418,
+   "last": 416,
    "last_ok": "2026-12-20"
   },
   "Komodo Health": {
@@ -413003,7 +413079,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 695,
+   "last": 293,
    "last_ok": "2026-12-20"
   },
   "Lyft": {
@@ -413123,7 +413199,7 @@
   },
   "Pinterest": {
    "best": 225,
-   "last": 129,
+   "last": 128,
    "last_ok": "2026-12-20"
   },
   "Plaid": {
@@ -413163,7 +413239,7 @@
   },
   "Salesforce": {
    "best": 178,
-   "last": 152,
+   "last": 153,
    "last_ok": "2026-12-20"
   },
   "Samsara": {
@@ -413183,7 +413259,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1775,
+   "last": 1772,
    "last_ok": "2026-12-20"
   },
   "Snowflake": {
@@ -413309,6 +413385,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-20T20:39:44Z",
+ "updated": "2026-12-20T23:49:58Z",
  "version": 1
 }
