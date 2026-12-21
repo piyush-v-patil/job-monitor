@@ -58064,6 +58064,19 @@
    "title": "Machine Translation Quality Engineer",
    "url": "https://jobs.apple.com/en-us/details/200694940/machine-translation-quality-engineer"
   },
+  "apple:2aa350ccef5a": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-21",
+   "location": "San Diego",
+   "posted_at": "2026-12-21",
+   "role": "embedded",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Firmware Engineer - Human Interface Devices",
+   "url": "https://jobs.apple.com/en-us/details/200701926/firmware-engineer-human-interface-devices"
+  },
   "apple:2b030bb4da66": {
    "company": "Apple",
    "department": "Software and Services",
@@ -191196,6 +191209,17 @@
    "title": "Software Engineer, Core Query Optimization",
    "url": "https://www.google.com/about/careers/applications/jobs/results/112884369139344070-software-engineer-core-query-optimization"
   },
+  "google:cba7410e6fed": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Mountain View, CA, USA; Seattle, WA, USA; +2 more; +1 more",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Generative Media AI, Apparel ML",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/103983466030211782-software-engineer-generative-media-ai-apparel-ml"
+  },
   "google:cc0ecdb69356": {
    "company": "Google",
    "first_seen": "2026-09-23",
@@ -276508,6 +276532,18 @@
    "tier": "experienced",
    "title": "System Software Engineer, Video Chips",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer--Video-Chips_JR2029548"
+  },
+  "nvidia:afb2c6fa8f6b": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-21",
+   "location": "4 Locations",
+   "posted_at": "2026-12-18",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "System Software Integration and CI Engineer",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Integration-and-CI-Engineer_JR2031406"
   },
   "nvidia:b02c7afac0a1": {
    "company": "Nvidia",
@@ -413394,7 +413430,7 @@
   },
   "Airbnb": {
    "best": 218,
-   "last": 192,
+   "last": 193,
    "last_ok": "2026-12-21"
   },
   "Airtable": {
@@ -413740,7 +413776,7 @@
   },
   "Microsoft": {
    "best": 150,
-   "last": 149,
+   "last": 150,
    "last_ok": "2026-12-21"
   },
   "MongoDB": {
@@ -413780,8 +413816,8 @@
   },
   "Nvidia": {
    "best": 197,
-   "last": 0,
-   "last_ok": "2026-12-18"
+   "last": 190,
+   "last_ok": "2026-12-21"
   },
   "Okta": {
    "best": 400,
@@ -413790,7 +413826,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 902,
+   "last": 897,
    "last_ok": "2026-12-21"
   },
   "OpenEvidence": {
@@ -413910,7 +413946,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 736,
+   "last": 732,
    "last_ok": "2026-12-21"
   },
   "Suno": {
@@ -414011,6 +414047,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-21T15:58:59Z",
+ "updated": "2026-12-21T19:20:26Z",
  "version": 1
 }
