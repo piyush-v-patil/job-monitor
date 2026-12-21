@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-14T21:42:07Z",
+ "built_at": "2026-12-21T12:23:08Z",
  "companies": {
   "#twiceasnice Recruiting": null,
   "1-800 Contacts": {
@@ -421,6 +421,15 @@
    "matched": "ADT LLC",
    "staffing": false
   },
+  "ADUSA Distribution": {
+   "cert": 13,
+   "confidence": "exact",
+   "filed": 14,
+   "green_card": true,
+   "last": 2026,
+   "matched": "ADUSA Distribution, LLC",
+   "staffing": false
+  },
   "ADUSA Transportation": {
    "cert": 13,
    "confidence": "loose",
@@ -692,6 +701,15 @@
    "last": 2026,
    "matched": "Amiseq Inc",
    "staffing": true
+  },
+  "AMOREPACIFIC": {
+   "cert": 18,
+   "confidence": "loose",
+   "filed": 18,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Amorepacific US, Inc.",
+   "staffing": false
   },
   "AMSOIL INC.": {
    "cert": 1,
@@ -1063,6 +1081,15 @@
   },
   "AVIRE": null,
   "AVStar Fuel Systems, Inc.": null,
+  "AVT Simulation": {
+   "cert": 9,
+   "confidence": "loose",
+   "filed": 15,
+   "green_card": true,
+   "last": 2022,
+   "matched": "AVT Technology Solutions LLC",
+   "staffing": false
+  },
   "AW Technical Center USA": {
    "cert": 0,
    "confidence": "exact",
@@ -1341,7 +1368,18 @@
    "matched": "ACTALENT, INC",
    "staffing": true
   },
+  "Actfore": {
+   "cert": 4,
+   "confidence": "exact",
+   "filed": 5,
+   "green_card": false,
+   "last": 2026,
+   "matched": "ACTFORE INC",
+   "staffing": false
+  },
   "Activ8 Recruitment & Solutions": null,
+  "Actively": null,
+  "Actively AI": null,
   "Activision": {
    "cert": 381,
    "confidence": "loose",
@@ -1444,6 +1482,7 @@
    "staffing": false
   },
   "Adaptive Security": null,
+  "Adapture": null,
   "Addepar": {
    "cert": 180,
    "confidence": "exact",
@@ -1888,6 +1927,7 @@
    "matched": "Air Liquide Global E&C Solutions US Inc.",
    "staffing": false
   },
+  "Air Space Intelligence": null,
   "AirLife": null,
   "AirPro Fan & Blower Company": null,
   "Airbnb": {
@@ -1945,7 +1985,17 @@
    "staffing": false
   },
   "Airlock": null,
+  "Airlock Digital": null,
   "Airtable": null,
+  "Airtech Advanced Materials Group": {
+   "cert": 4,
+   "confidence": "loose",
+   "filed": 4,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Airtech Group, Inc.",
+   "staffing": false
+  },
   "Airtech Vacuum": {
    "cert": 4,
    "confidence": "loose",
@@ -2101,6 +2151,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Albany International Corp.",
+   "staffing": false
+  },
+  "Albemarle Corporation": {
+   "cert": 48,
+   "confidence": "exact",
+   "filed": 54,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Albemarle Corporation",
    "staffing": false
   },
   "Albert Bow": null,
@@ -2545,6 +2604,15 @@
    "matched": "Altria Client Services LLC",
    "staffing": false
   },
+  "Alumanate": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Alumanate LLC",
+   "staffing": false
+  },
   "Alvarez & Marsal": {
    "cert": 11,
    "confidence": "exact",
@@ -2591,6 +2659,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Amazon Web Services, Inc.",
+   "staffing": false
+  },
+  "Ambiq": {
+   "cert": 43,
+   "confidence": "loose",
+   "filed": 48,
+   "green_card": true,
+   "last": 2026,
+   "matched": "AMBIQ MICRO, INC.",
    "staffing": false
   },
   "Amca": null,
@@ -3279,6 +3356,15 @@
    "matched": "Annapurna Labs Inc.",
    "staffing": false
   },
+  "Anritsu": {
+   "cert": 82,
+   "confidence": "exact",
+   "filed": 84,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Anritsu Company",
+   "staffing": false
+  },
   "Anrok": {
    "cert": 16,
    "confidence": "exact",
@@ -3362,6 +3448,15 @@
    "matched": "Anthropic, PBC",
    "staffing": false
   },
+  "Antunes": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Antunes-Merrick Medical LLC",
+   "staffing": false
+  },
   "Anvik Technologies": null,
   "Anyscale": {
    "cert": 80,
@@ -3425,6 +3520,15 @@
    "green_card": true,
    "last": 2023,
    "matched": "APEX",
+   "staffing": false
+  },
+  "Apex Clean Energy": {
+   "cert": 63,
+   "confidence": "exact",
+   "filed": 74,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Apex Clean Energy, Inc.",
    "staffing": false
   },
   "Apex Fintech Solutions": {
@@ -3736,6 +3840,7 @@
    "staffing": false
   },
   "Arcafeed (Acq. by Whop)": null,
+  "Arcdel": null,
   "Arcesium": {
    "cert": 47,
    "confidence": "exact",
@@ -3957,6 +4062,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Arkestro Inc.",
+   "staffing": false
+  },
+  "Arkhya Tech Inc.": {
+   "cert": 4,
+   "confidence": "exact",
+   "filed": 4,
+   "green_card": true,
+   "last": 2023,
+   "matched": "Arkhya Tech, Inc.",
    "staffing": false
   },
   "Arm": {
@@ -4354,6 +4468,15 @@
    "matched": "Assured Robot Intelligence, Inc.",
    "staffing": false
   },
+  "Astemo": {
+   "cert": 177,
+   "confidence": "loose",
+   "filed": 183,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Astemo Americas, Inc",
+   "staffing": false
+  },
   "Astemo Ltd.": {
    "cert": 177,
    "confidence": "loose",
@@ -4539,6 +4662,7 @@
   },
   "Atlantic Group": null,
   "Atlantic Health": null,
+  "Atlantic Partners Corporation": null,
   "Atlantis Casino Resort Spa": {
    "cert": 93,
    "confidence": "loose",
@@ -5885,6 +6009,15 @@
    "matched": "Barracuda Networks, Inc.",
    "staffing": false
   },
+  "Barracuda Networks": {
+   "cert": 60,
+   "confidence": "exact",
+   "filed": 63,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Barracuda Networks, Inc.",
+   "staffing": false
+  },
   "Barrick Mining Corporation": {
    "cert": 15,
    "confidence": "loose",
@@ -6200,6 +6333,7 @@
    "matched": "Beehive Industries, LLC",
    "staffing": false
   },
+  "Beemac Logistics": null,
   "BehaviorAI": null,
   "Beiersdorf": {
    "cert": 4,
@@ -6258,6 +6392,15 @@
    "staffing": false
   },
   "Bell Flight": null,
+  "Belvac": {
+   "cert": 8,
+   "confidence": "loose",
+   "filed": 10,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Belvac Production Machinery, Inc.",
+   "staffing": false
+  },
   "Belvedere Trading": null,
   "Belvedere Trading, LLC": null,
   "Benchling": {
@@ -6396,6 +6539,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Best Logistics Technology Co. Ltd",
+   "staffing": false
+  },
+  "BetaNXT": {
+   "cert": 27,
+   "confidence": "exact",
+   "filed": 28,
+   "green_card": true,
+   "last": 2026,
+   "matched": "BetaNXT, Inc.",
    "staffing": false
   },
   "Beth Israel Lahey Health": {
@@ -6557,6 +6709,15 @@
    "green_card": true,
    "last": 2025,
    "matched": "BioIntelliSense, Inc.",
+   "staffing": false
+  },
+  "BioMarin": {
+   "cert": 155,
+   "confidence": "loose",
+   "filed": 181,
+   "green_card": true,
+   "last": 2026,
+   "matched": "BioMarin Pharmaceutical Inc.",
    "staffing": false
   },
   "BioSpace": {
@@ -6722,6 +6883,15 @@
   "Blain's Farm & Fleet (Blain Supply, Inc.)": null,
   "Blatchford": null,
   "Blattner": null,
+  "Blinds To Go": {
+   "cert": 5,
+   "confidence": "prefix",
+   "filed": 5,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Blinds to Go (U.S.) Inc.",
+   "staffing": false
+  },
   "Blinkly, Inc.": null,
   "Blissway": {
    "cert": 13,
@@ -7250,6 +7420,15 @@
    "matched": "Boston Data Pro LLC",
    "staffing": true
   },
+  "Boston Dynamics": {
+   "cert": 66,
+   "confidence": "exact",
+   "filed": 95,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Boston Dynamics, Inc.",
+   "staffing": false
+  },
   "Boston Engineering": {
    "cert": 2,
    "confidence": "exact",
@@ -7467,6 +7646,15 @@
    "matched": "Breakthru Beverage Group, LLC",
    "staffing": false
   },
+  "Bree": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Bree's Creative Learning Childcare Center",
+   "staffing": false
+  },
   "Breeze Airways™": {
    "cert": 8,
    "confidence": "loose",
@@ -7521,6 +7709,7 @@
    "matched": "Brex Inc.",
    "staffing": false
   },
+  "BriScent Global LLC": null,
   "BridgeFlair LLC": {
    "cert": 42,
    "confidence": "squashed",
@@ -7644,6 +7833,7 @@
    "matched": "Bristol-Myers Squibb Company",
    "staffing": false
   },
+  "Britebound": null,
   "Brivo": {
    "cert": 48,
    "confidence": "loose",
@@ -8382,6 +8572,15 @@
    "staffing": false
   },
   "CHEManager International": null,
+  "CHEP": {
+   "cert": 67,
+   "confidence": "loose",
+   "filed": 73,
+   "green_card": true,
+   "last": 2026,
+   "matched": "CHEP USA",
+   "staffing": false
+  },
   "CHG Healthcare": {
    "cert": 34,
    "confidence": "prefix",
@@ -8605,6 +8804,7 @@
    "staffing": false
   },
   "COUNTRY Financial": null,
+  "COUNTRY Financial®": null,
   "COVET IT INC": {
    "cert": 0,
    "confidence": "exact",
@@ -8687,6 +8887,7 @@
    "matched": "CRISPR Therapeutics, Inc.",
    "staffing": false
   },
+  "CROSwiss": null,
   "CRRC MA": {
    "cert": 78,
    "confidence": "exact",
@@ -9125,6 +9326,7 @@
    "staffing": false
   },
   "Canals": null,
+  "Canastota Dairy Products, LLC": null,
   "Candid Health": {
    "cert": 25,
    "confidence": "loose",
@@ -9348,6 +9550,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "CarMax Enterprise Services, LLC",
+   "staffing": false
+  },
+  "CarParts.com": {
+   "cert": 30,
+   "confidence": "exact",
+   "filed": 31,
+   "green_card": true,
+   "last": 2026,
+   "matched": "CarParts.com, Inc.",
    "staffing": false
   },
   "Carboline": {
@@ -9746,6 +9957,15 @@
    "matched": "Catalent Pharma Solutions, LLC",
    "staffing": false
   },
+  "Catalyst Acoustics Group": {
+   "cert": 2,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Catalyst Acoustics Holdings, Inc.",
+   "staffing": false
+  },
   "Catalyst Brands LLC": {
    "cert": 38,
    "confidence": "exact",
@@ -9937,6 +10157,15 @@
    "matched": "CenterPoint Energy Service Company, LLC",
    "staffing": false
   },
+  "CenterWell Pharmacy": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": false,
+   "last": 2021,
+   "matched": "CenterWell Senior Primary Care (LA), P.C.",
+   "staffing": false
+  },
   "Centerfield": {
    "cert": 46,
    "confidence": "loose",
@@ -9944,6 +10173,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Centerfield Media Holding Company",
+   "staffing": false
+  },
+  "Centers for Disease Control and Prevention": {
+   "cert": 158,
+   "confidence": "prefix",
+   "filed": 179,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Centers For Disease Control and Prevention (CDC)",
    "staffing": false
   },
   "Central Asia Dispute Resolution Association": null,
@@ -10508,6 +10746,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Choice Hotels International Services Corp",
+   "staffing": false
+  },
+  "Chooch AI": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": false,
+   "last": 2025,
+   "matched": "CHOOCH INTELLIGENCE TECHNOLOGIES CO.",
    "staffing": false
   },
   "Christian Louboutin": {
@@ -11112,6 +11359,15 @@
    "matched": "Cleveland-Cliffs Inc.",
    "staffing": false
   },
+  "Click Bond": {
+   "cert": 16,
+   "confidence": "loose",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Click Therapeutics Inc.",
+   "staffing": false
+  },
   "ClickHouse": {
    "cert": 25,
    "confidence": "exact",
@@ -11240,6 +11496,7 @@
    "staffing": false
   },
   "CoLab TA": null,
+  "CoServ": null,
   "CoStar": {
    "cert": 309,
    "confidence": "loose",
@@ -11278,6 +11535,15 @@
    "matched": "Coastal Waste & Recycling, Inc.",
    "staffing": false
   },
+  "Coats": {
+   "cert": 3,
+   "confidence": "loose",
+   "filed": 5,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Coats American, Inc.",
+   "staffing": false
+  },
   "Coca-Cola Bottling Company UNITED, Inc.": {
    "cert": 11,
    "confidence": "prefix",
@@ -11314,6 +11580,7 @@
    "matched": "CODE CONNECT INC",
    "staffing": false
   },
+  "Code360 Inc.": null,
   "CodeCargo": null,
   "CodeHunter": null,
   "CodeRabbit": {
@@ -11483,6 +11750,15 @@
    "matched": "Collabera LLC",
    "staffing": true
   },
+  "Collaborative Robotics": {
+   "cert": 29,
+   "confidence": "exact",
+   "filed": 30,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Collaborative Robotics, Inc.",
+   "staffing": false
+  },
   "Collectiv": null,
   "Collier Aerospace": {
    "cert": 2,
@@ -11530,6 +11806,15 @@
    "staffing": true
   },
   "Colonist": null,
+  "Colonna's Shipyard": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2020,
+   "matched": "Colonna's Shipyard, Inc.",
+   "staffing": false
+  },
   "Colony Brands, Inc.": {
    "cert": 12,
    "confidence": "loose",
@@ -11557,6 +11842,7 @@
    "matched": "Columbia Bank",
    "staffing": false
   },
+  "Columbia Helicopters": null,
   "Columbia Sportswear Company": {
    "cert": 68,
    "confidence": "exact",
@@ -11620,6 +11906,7 @@
    "matched": "Comcast Corporation",
    "staffing": false
   },
+  "Comer Industries-Powertrain Rockford": null,
   "Comfort Systems USA": null,
   "CommScope": {
    "cert": 105,
@@ -11658,6 +11945,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Commonwealth Fusion HR LLC",
+   "staffing": false
+  },
+  "Commonwealth of Massachusetts": {
+   "cert": 21,
+   "confidence": "exact",
+   "filed": 23,
+   "green_card": true,
+   "last": 2026,
+   "matched": "COMMONWEALTH OF MASSACHUSETTS",
    "staffing": false
   },
   "Communications & Power Industries (CPI)": {
@@ -11861,6 +12157,15 @@
    "matched": "Concentra Solutions, Inc.",
    "staffing": false
   },
+  "Concentrix": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 0,
+   "green_card": true,
+   "last": 2021,
+   "matched": "CONCENTRIX",
+   "staffing": false
+  },
   "Concept Reply US": {
    "cert": 22,
    "confidence": "prefix",
@@ -12023,6 +12328,7 @@
    "matched": "Consolidated Metco, Inc.",
    "staffing": false
   },
+  "Conspicuous": null,
   "Constant Contact": {
    "cert": 129,
    "confidence": "exact",
@@ -12237,6 +12543,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "CooperVision, Inc.",
+   "staffing": false
+  },
+  "CoorsTek": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": true,
+   "last": 2026,
+   "matched": "CoorsTek, Inc.",
    "staffing": false
   },
   "CoorsTek, Inc.": {
@@ -12484,6 +12799,7 @@
    "staffing": false
   },
   "Corvid Technologies": null,
+  "Cos Bar": null,
   "Cosette Pharmaceuticals, Inc.": {
    "cert": 18,
    "confidence": "exact",
@@ -13581,6 +13897,7 @@
    "matched": "DRW Holdings, LLC",
    "staffing": false
   },
+  "DRiV": null,
   "DSA": {
    "cert": 2,
    "confidence": "loose",
@@ -13806,6 +14123,7 @@
    "matched": "Danfoss, LLC",
    "staffing": false
   },
+  "Daniel Measurment Solution Private Limited.": null,
   "Danone": {
    "cert": 31,
    "confidence": "loose",
@@ -14339,6 +14657,7 @@
    "matched": "Deluxe Corporation",
    "staffing": false
   },
+  "Demant": null,
   "Dematic": {
    "cert": 415,
    "confidence": "exact",
@@ -14348,6 +14667,15 @@
    "matched": "Dematic Corp.",
    "staffing": false
   },
+  "Denali Ingredients": {
+   "cert": 46,
+   "confidence": "loose",
+   "filed": 62,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Denali Therapeutics Inc.",
+   "staffing": false
+  },
   "Dentsply Sirona": {
    "cert": 95,
    "confidence": "exact",
@@ -14355,6 +14683,24 @@
    "green_card": true,
    "last": 2026,
    "matched": "Dentsply Sirona Inc.",
+   "staffing": false
+  },
+  "Dermalogica": {
+   "cert": 15,
+   "confidence": "exact",
+   "filed": 19,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Dermalogica, LLC",
+   "staffing": false
+  },
+  "Design Ready Controls": {
+   "cert": 11,
+   "confidence": "exact",
+   "filed": 14,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Design Ready Controls, Inc.",
    "staffing": false
   },
   "Designer Brands": {
@@ -15110,6 +15456,15 @@
    "matched": "DUCOMMUN LABARGE TECHNOLOGIES, INC.",
    "staffing": false
   },
+  "Duetto": {
+   "cert": 13,
+   "confidence": "loose",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Duetto Research, Inc.",
+   "staffing": false
+  },
   "Duke Energy Corporation": {
    "cert": 21,
    "confidence": "prefix",
@@ -15196,6 +15551,7 @@
   },
   "DwyerOmega": null,
   "DynaEnergetics": null,
+  "Dynacraft, A PACCAR Company": null,
   "Dynamic Manufacturing, Inc.": {
    "cert": 17,
    "confidence": "exact",
@@ -15412,6 +15768,15 @@
    "staffing": true
   },
   "ELALFY FMCG Distribution Company": null,
+  "ELANTAS": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2021,
+   "matched": "ELANTAS PDG, INC.",
+   "staffing": false
+  },
   "ELEMIS": {
    "cert": 4,
    "confidence": "loose",
@@ -15494,6 +15859,15 @@
    "matched": "EMPWR USA Inc.",
    "staffing": false
   },
+  "EMR Group USA": {
+   "cert": 4,
+   "confidence": "exact",
+   "filed": 4,
+   "green_card": true,
+   "last": 2020,
+   "matched": "EMR (USA Holdings) Inc.",
+   "staffing": false
+  },
   "ENFOS": {
    "cert": 11,
    "confidence": "exact",
@@ -15530,6 +15904,15 @@
    "matched": "EP Wealth Advisors Admin, LLC",
    "staffing": false
   },
+  "EPAM Systems": {
+   "cert": 1843,
+   "confidence": "exact",
+   "filed": 1914,
+   "green_card": true,
+   "last": 2026,
+   "matched": "EPAM Systems, Inc.",
+   "staffing": false
+  },
   "EPC Power Corp.": {
    "cert": 20,
    "confidence": "exact",
@@ -15548,6 +15931,7 @@
    "matched": "Epitec, Inc.",
    "staffing": true
   },
+  "EPRI": null,
   "EPS Corporation": {
    "cert": 2,
    "confidence": "exact",
@@ -16483,6 +16867,15 @@
    "matched": "Energizer Brands, LLC",
    "staffing": false
   },
+  "Energy Transfer": {
+   "cert": 70,
+   "confidence": "prefix",
+   "filed": 73,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Energy Transfer Partners, L.L.C.",
+   "staffing": false
+  },
   "Enerpac Tool Group": {
    "cert": 10,
    "confidence": "exact",
@@ -17135,6 +17528,7 @@
    "staffing": false
   },
   "Everwatch": null,
+  "Evio": null,
   "Evlo AI": null,
   "Evolent": {
    "cert": 115,
@@ -17155,7 +17549,17 @@
    "matched": "Evolv Technology Solutions, Inc.",
    "staffing": false
   },
+  "Evolve Esolutions LLC": null,
   "Evolve HR Solutions": null,
+  "Evolve Technology": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 0,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Evolve Technology Group, LLC",
+   "staffing": false
+  },
   "Evonik": {
    "cert": 123,
    "confidence": "exact",
@@ -17322,6 +17726,7 @@
    "matched": "Expo Inc",
    "staffing": false
   },
+  "Extant Aerospace": null,
   "Extra Space Storage": {
    "cert": 15,
    "confidence": "prefix",
@@ -17499,6 +17904,15 @@
   },
   "FR Conversions": null,
   "FRALOCK": null,
+  "FTAI": {
+   "cert": 7,
+   "confidence": "loose",
+   "filed": 8,
+   "green_card": true,
+   "last": 2026,
+   "matched": "FTAI Aviation USA LLC",
+   "staffing": false
+  },
   "FTAI Aviation": {
    "cert": 6,
    "confidence": "exact",
@@ -17675,6 +18089,7 @@
    "matched": "FanDuel, Inc.",
    "staffing": false
   },
+  "FanThreeSixty": null,
   "Fanatics": {
    "cert": 19,
    "confidence": "exact",
@@ -18010,6 +18425,15 @@
    "matched": "Field AI, Inc.",
    "staffing": false
   },
+  "Field Fastener": {
+   "cert": 54,
+   "confidence": "loose",
+   "filed": 55,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Field AI, Inc.",
+   "staffing": false
+  },
   "FieldAI": {
    "cert": 54,
    "confidence": "squashed",
@@ -18063,6 +18487,15 @@
    "green_card": false,
    "last": 2020,
    "matched": "Fike Corporation",
+   "staffing": false
+  },
+  "Financial Recovery Group (FRG)": {
+   "cert": 22,
+   "confidence": "prefix",
+   "filed": 22,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Financial Recovery Group, Inc.",
    "staffing": false
   },
   "Finastra": {
@@ -18728,6 +19161,15 @@
    "matched": "Formal Business Solutions LLC",
    "staffing": true
   },
+  "Forman Technology": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2022,
+   "matched": "FORMAN WATKINS & KRUTZ LLP",
+   "staffing": false
+  },
   "FormativGroup": {
    "cert": 9,
    "confidence": "exact",
@@ -18892,6 +19334,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Foundation Finance Company LLC",
+   "staffing": false
+  },
+  "Foundation Health": {
+   "cert": 8,
+   "confidence": "exact",
+   "filed": 8,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Foundation Health LLC",
    "staffing": false
   },
   "Foundation Medicine": {
@@ -19064,6 +19515,7 @@
    "staffing": false
   },
   "Freedom Behavioral": null,
+  "Freedom First Credit Union": null,
   "Freedom Technology Solutions Group": null,
   "Freedom Technology Solutions Group, LLC": null,
   "Freeform": null,
@@ -19253,6 +19705,7 @@
    "staffing": false
   },
   "FuelCloud": null,
+  "FuelMor": null,
   "Fuge Technologies Inc": {
    "cert": 84,
    "confidence": "exact",
@@ -19272,6 +19725,7 @@
    "matched": "Fujitsu North America Inc.",
    "staffing": false
   },
+  "Fuku": null,
   "Fulcronix": null,
   "Fulcrum Digital Inc": {
    "cert": 86,
@@ -19433,6 +19887,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Gallo Legal Services, LLC",
+   "staffing": false
+  },
+  "GALT Aerospace": {
+   "cert": 6,
+   "confidence": "loose",
+   "filed": 8,
+   "green_card": true,
+   "last": 2026,
+   "matched": "GALT PHARMACEUTICALS LLC",
    "staffing": false
   },
   "GAMA-1 Technologies": {
@@ -19905,6 +20368,15 @@
    "matched": "Gaumard Scientific Company, Inc.",
    "staffing": false
   },
+  "Gauntlet": {
+   "cert": 17,
+   "confidence": "loose",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Gauntlet Networks, Inc.",
+   "staffing": false
+  },
   "Gauntlet Networks": {
    "cert": 17,
    "confidence": "exact",
@@ -20132,6 +20604,15 @@
    "matched": "Genius Minds LLC",
    "staffing": true
   },
+  "Genius Match": {
+   "cert": 177,
+   "confidence": "loose",
+   "filed": 179,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Genius Minds LLC",
+   "staffing": true
+  },
   "Genpact": {
    "cert": 1998,
    "confidence": "exact",
@@ -20203,6 +20684,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "GEORG FISCHER, LLC",
+   "staffing": false
+  },
+  "Georg Utz, Inc. USA": {
+   "cert": 5,
+   "confidence": "prefix",
+   "filed": 7,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Georg Utz, Inc.",
    "staffing": false
   },
   "Georgia IT, Inc.": {
@@ -20691,6 +21181,15 @@
    "staffing": false
   },
   "Gordon Technologies, LLC": null,
+  "Gorilla Commerce": {
+   "cert": 3,
+   "confidence": "loose",
+   "filed": 4,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Gorilla Paper Inc",
+   "staffing": false
+  },
   "Gormat": null,
   "Gorton's": null,
   "Gotham Technology Group": {
@@ -20831,6 +21330,7 @@
    "matched": "Graphic Packaging International, LLC",
    "staffing": false
   },
+  "Graspium": null,
   "Gravitas Technologies Inc.": {
    "cert": 94,
    "confidence": "loose",
@@ -20915,6 +21415,7 @@
    "staffing": true
   },
   "Green Thumb Industries (GTI)": null,
+  "GreenLancer": null,
   "GreenState Credit Union": null,
   "GreenStone Farm Credit Services": {
    "cert": 2,
@@ -21560,6 +22061,15 @@
    "matched": "HKA Global LLC",
    "staffing": false
   },
+  "HL Mando America Corporation": {
+   "cert": 211,
+   "confidence": "exact",
+   "filed": 268,
+   "green_card": true,
+   "last": 2026,
+   "matched": "HL Mando America Corporation",
+   "staffing": false
+  },
   "HLBMA LLC": null,
   "HMG AMERICA LLC": {
    "cert": 0,
@@ -21702,8 +22212,10 @@
   },
   "HTD Resources": null,
   "HTD Resources, LLC": null,
+  "HUD": null,
   "HX5, LLC": null,
   "HYTORC": null,
+  "HZ Coffee Group": null,
   "Haas Automation, Inc.": {
    "cert": 37,
    "confidence": "exact",
@@ -21987,6 +22499,7 @@
    "matched": "Haskell & White LLP",
    "staffing": false
   },
+  "Hasuka Automation": null,
   "Hatch": {
    "cert": 3,
    "confidence": "exact",
@@ -22242,6 +22755,24 @@
    "matched": "Hedge Fund Research, Inc.",
    "staffing": false
   },
+  "Hedge Specialty": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2023,
+   "matched": "Hedge Funds Care, Inc",
+   "staffing": false
+  },
+  "Hedge Specialty | Better, faster, & cheaper insurance": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2023,
+   "matched": "Hedge Funds Care, Inc",
+   "staffing": false
+  },
   "Heitmeyer Consulting": {
    "cert": 4,
    "confidence": "exact",
@@ -22380,6 +22911,15 @@
    "green_card": false,
    "last": 2025,
    "matched": "HexArmor, Limited Partnership",
+   "staffing": false
+  },
+  "Hexagon Agility": {
+   "cert": 84,
+   "confidence": "loose",
+   "filed": 120,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Hexagon Manufacturing Intelligence, Inc.",
    "staffing": false
   },
   "Hexagon Autonomous Solutions": {
@@ -22816,6 +23356,15 @@
    "matched": "HONDA DEVELOPMENT & MANUFACTURING OF AMERICA, LLC",
    "staffing": false
   },
+  "Honeycomb Insurance": {
+   "cert": 9,
+   "confidence": "loose",
+   "filed": 9,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Honeycomb Technologies Ltd",
+   "staffing": false
+  },
   "Honeywell": {
    "cert": 1252,
    "confidence": "loose",
@@ -22860,6 +23409,15 @@
    "green_card": false,
    "last": 2021,
    "matched": "Hopper, Inc",
+   "staffing": false
+  },
+  "Horace Mann": {
+   "cert": 10,
+   "confidence": "prefix",
+   "filed": 12,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Horace Mann Service Corporation",
    "staffing": false
   },
   "Horizon Hobby": null,
@@ -23015,6 +23573,15 @@
    "matched": "Humacyte Global, Inc.",
    "staffing": false
   },
+  "Human Resources Research Organization (HumRRO)": {
+   "cert": 19,
+   "confidence": "prefix",
+   "filed": 21,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Human Resources Research Organization",
+   "staffing": false
+  },
   "Humana": {
    "cert": 1722,
    "confidence": "exact",
@@ -23134,6 +23701,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "HUSCO Automotive Holdings, LLC",
+   "staffing": false
+  },
+  "Husky Technologies": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": true,
+   "last": 2024,
+   "matched": "husky remodeling llc",
    "staffing": false
   },
   "Husqvarna Group": {
@@ -23738,6 +24314,7 @@
    "matched": "INNIO JENBACHER NORTH AMERICA LLC",
    "staffing": false
   },
+  "INNOVA Health an INNOVA People Co.": null,
   "INNOVIM": {
    "cert": 18,
    "confidence": "loose",
@@ -23794,6 +24371,15 @@
    "staffing": false
   },
   "IP Corporation": null,
+  "IPA™": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2024,
+   "matched": "IPA Solutions LLC",
+   "staffing": false
+  },
   "IPConfigure Inc.": null,
   "IPDN-Professional Diversity Network": null,
   "IPEX by Aliaxis": {
@@ -23909,6 +24495,7 @@
   },
   "ISPA Technology": null,
   "IT Job Board - Tech Jobs Portal in USA": null,
+  "IT Resource Hunter": null,
   "IT Resources": {
    "cert": 492,
    "confidence": "exact",
@@ -23945,6 +24532,7 @@
    "matched": "ITC Holdings Corp",
    "staffing": false
   },
+  "ITMC Systems, Inc": null,
   "ITRAC": null,
   "ITRADE Innovations | STEM": null,
   "ITS, LLC": {
@@ -24069,6 +24657,7 @@
    "matched": "IGNITE INTELLIGENT PROCESS AUTOMATION",
    "staffing": false
   },
+  "Illinois Housing Development Authority": null,
   "Illinois Tool Works": {
    "cert": 190,
    "confidence": "exact",
@@ -24113,6 +24702,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Imbue, Inc.",
+   "staffing": false
+  },
+  "Immersion": {
+   "cert": 7,
+   "confidence": "loose",
+   "filed": 7,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Immersion 5 LLC",
    "staffing": false
   },
   "ImmunityBio, Inc.": {
@@ -24313,6 +24911,7 @@
    "staffing": false
   },
   "Industrial Electric Mfg. (IEM)": null,
+  "InfiJobs LLC": null,
   "Infineon Technologies": {
    "cert": 60,
    "confidence": "exact",
@@ -24537,6 +25136,7 @@
   },
   "Innovative Defense Technologies": null,
   "Innovative Defense Technologies (IDT)": null,
+  "Innovative Refrigeration Systems, Inc.": null,
   "Innovative Solutions & Support": {
    "cert": 1,
    "confidence": "prefix",
@@ -25183,6 +25783,15 @@
    "matched": "Invesco Group Services, Inc.",
    "staffing": false
   },
+  "Investure": {
+   "cert": 5,
+   "confidence": "exact",
+   "filed": 6,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Investure, LLC",
+   "staffing": false
+  },
   "Invia CEE x Travelplanet.pl x Wakacje.pl": {
    "cert": 9,
    "confidence": "loose",
@@ -25508,6 +26117,7 @@
    "matched": "JLUXLABEL, INC",
    "staffing": false
   },
+  "JM Eagle": null,
   "JM Family": {
    "cert": 1,
    "confidence": "prefix",
@@ -26194,6 +26804,15 @@
   },
   "K2 Space": null,
   "K2 Space Corporation": null,
+  "KANINI": {
+   "cert": 34,
+   "confidence": "loose",
+   "filed": 37,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Kanini Software Solutions Inc.",
+   "staffing": false
+  },
   "KARL STORZ North America": {
    "cert": 52,
    "confidence": "prefix",
@@ -26547,6 +27166,7 @@
    "matched": "Kansas City Southern Railroad",
    "staffing": false
   },
+  "Kanz": null,
   "Kapitus": null,
   "Kapta Space": null,
   "Kareer Basycs": null,
@@ -26801,6 +27421,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Keurig Green Mountain Inc.",
+   "staffing": false
+  },
+  "KeyBank": {
+   "cert": 233,
+   "confidence": "loose",
+   "filed": 237,
+   "green_card": true,
+   "last": 2026,
+   "matched": "KeyBank National Association",
    "staffing": false
   },
   "Keyfactor": {
@@ -28119,6 +28748,15 @@
    "matched": "Learning Technologies Group Inc.",
    "staffing": false
   },
+  "Learning Resources": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 0,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Learning Resources, Inc.",
+   "staffing": false
+  },
   "Leatherman Tool Group": null,
   "Ledgent Technology": null,
   "Leeds Professional Resources": {
@@ -28428,6 +29066,15 @@
    "matched": "Life Time, Inc.",
    "staffing": false
   },
+  "LifeLens Technologies, Inc.": {
+   "cert": 6,
+   "confidence": "exact",
+   "filed": 10,
+   "green_card": true,
+   "last": 2026,
+   "matched": "LifeLens Technologies, Inc.",
+   "staffing": false
+  },
   "LifeWork Search": null,
   "Lifetime Benefit Solutions, Inc.": {
    "cert": 21,
@@ -28506,6 +29153,15 @@
    "matched": "Lightning AI, Inc.",
    "staffing": false
   },
+  "Lightspeed DMS": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2023,
+   "matched": "Lightspeed DMS LLC",
+   "staffing": false
+  },
   "Lil' Drug Store Products": {
    "cert": 3,
    "confidence": "loose",
@@ -28522,6 +29178,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Lila Sciences, Inc.",
+   "staffing": false
+  },
+  "Lilly USA": {
+   "cert": 43,
+   "confidence": "exact",
+   "filed": 43,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Lilly USA, LLC",
    "staffing": false
   },
   "Lily of the Desert": {
@@ -29266,6 +29931,7 @@
    "staffing": true
   },
   "MAPAL Dr. Kress SE & Co. KG": null,
+  "MARC": null,
   "MAT Holdings, Inc.": {
    "cert": 3,
    "confidence": "exact",
@@ -29276,6 +29942,15 @@
    "staffing": false
   },
   "MAU Workforce Solutions": null,
+  "MAYEKAWA USA INC": {
+   "cert": 4,
+   "confidence": "exact",
+   "filed": 4,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Mayekawa USA., Inc.",
+   "staffing": false
+  },
   "MB Research": null,
   "MBTA": null,
   "MCM Engineering II": {
@@ -29307,6 +29982,15 @@
    "staffing": false
   },
   "MDP Global": null,
+  "MEC (Mayville Engineering Company, Inc.)": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": false,
+   "last": 2021,
+   "matched": "MEC GROUP IT INC",
+   "staffing": true
+  },
   "MEMX": {
    "cert": 23,
    "confidence": "exact",
@@ -31007,6 +31691,7 @@
    "matched": "Meyer, Borgman & Johnson, Inc.",
    "staffing": false
   },
+  "Mi-Tech Tungsten Metals, LLC": null,
   "MiTek": {
    "cert": 4,
    "confidence": "exact",
@@ -31241,6 +31926,15 @@
    "matched": "Millenniumsoft Inc.",
    "staffing": true
   },
+  "Miller Electric Mfg. LLC": {
+   "cert": 25,
+   "confidence": "exact",
+   "filed": 26,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Miller Electric Mfg. LLC",
+   "staffing": false
+  },
   "Miller Industries": {
    "cert": 2,
    "confidence": "exact",
@@ -31257,6 +31951,15 @@
    "green_card": false,
    "last": 2025,
    "matched": "Miller Industries LLC",
+   "staffing": false
+  },
+  "MillerKnoll": {
+   "cert": 17,
+   "confidence": "exact",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "MillerKnoll, Inc.",
    "staffing": false
   },
   "Milliken & Company": {
@@ -31344,6 +32047,7 @@
    "matched": "Mini Kix Inc.",
    "staffing": false
   },
+  "MiniMed": null,
   "Miniat": {
    "cert": 0,
    "confidence": "exact",
@@ -31458,6 +32162,15 @@
    "matched": "Mitratech Holdings, Inc.",
    "staffing": false
   },
+  "Mitsubishi Chemical America": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": true,
+   "last": 2023,
+   "matched": "Mitsubishi Chemical America, Inc.",
+   "staffing": false
+  },
   "Mitsubishi Power Americas": {
    "cert": 28,
    "confidence": "exact",
@@ -31516,6 +32229,15 @@
   },
   "Modea": null,
   "Modern Technology Solutions, Inc. (MTSI)": null,
+  "Modern Treasury": {
+   "cert": 31,
+   "confidence": "exact",
+   "filed": 39,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Modern Treasury Corporation",
+   "staffing": false
+  },
   "Modern Woodmen of America": null,
   "Moderna": {
    "cert": 108,
@@ -31609,6 +32331,15 @@
    "green_card": false,
    "last": 2021,
    "matched": "Moleaer, Inc.",
+   "staffing": false
+  },
+  "Moleskine": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 3,
+   "green_card": false,
+   "last": 2023,
+   "matched": "Moleskine America Inc.",
    "staffing": false
   },
   "Molex": {
@@ -31714,6 +32445,15 @@
    "staffing": false
   },
   "Mondelēz International": null,
+  "Mondi Group": {
+   "cert": 4,
+   "confidence": "loose",
+   "filed": 5,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Mondi Bags USA, LLC",
+   "staffing": false
+  },
   "Mondrian Alpha": {
    "cert": 2,
    "confidence": "prefix",
@@ -32113,6 +32853,15 @@
   },
   "Murdoch's Ranch & Home Supply": null,
   "Murialdo S.A.": null,
+  "Murphy Oil Corporation": {
+   "cert": 2,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2022,
+   "matched": "Murphy Oil Corporation",
+   "staffing": false
+  },
   "Murphy USA": null,
   "Murphy-Hoffman Company (MHC Kenworth)": null,
   "Murray Resources - Best Staffing Agency": {
@@ -32331,6 +33080,7 @@
    "staffing": false
   },
   "NGPartners": null,
+  "NIBBANA": null,
   "NIBCO INC.": {
    "cert": 0,
    "confidence": "exact",
@@ -32471,6 +33221,7 @@
    "staffing": false
   },
   "NYCOR": null,
+  "NYS Office for People With Developmental Disabilities": null,
   "NYU Langone Health": {
    "cert": 74,
    "confidence": "prefix",
@@ -32901,6 +33652,15 @@
    "staffing": false
   },
   "Nestlé Health Science": {
+   "cert": 167,
+   "confidence": "loose",
+   "filed": 169,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Nestlé Regional Globe Office North America, Inc.",
+   "staffing": false
+  },
+  "Nestlé Nespresso SA": {
    "cert": 167,
    "confidence": "loose",
    "filed": 169,
@@ -33441,6 +34201,7 @@
    "matched": "Niles Industrial Coatings, LLC",
    "staffing": false
   },
+  "NinjaHoldings": null,
   "NinjaOne": {
    "cert": 7,
    "confidence": "exact",
@@ -33540,6 +34301,15 @@
    "matched": "Nixon Technologies LLC",
    "staffing": false
   },
+  "Nixtla": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Nixtla INC",
+   "staffing": false
+  },
   "Nobel Biocare": {
    "cert": 10,
    "confidence": "prefix",
@@ -33586,6 +34356,15 @@
    "last": 2026,
    "matched": "Node Tek Solutions Inc.",
    "staffing": true
+  },
+  "Noga Foods, Inc.": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Noga Foods Inc.",
+   "staffing": false
   },
   "Nokia": {
    "cert": 1976,
@@ -33661,6 +34440,15 @@
    "staffing": false
   },
   "Nordis Technologies": null,
+  "Nordson": {
+   "cert": 22,
+   "confidence": "exact",
+   "filed": 24,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Nordson Corporation",
+   "staffing": false
+  },
   "Nordson Corporation": {
    "cert": 22,
    "confidence": "exact",
@@ -34496,6 +35284,7 @@
    "matched": "Octus Intelligence, Inc.",
    "staffing": false
   },
+  "Oddball": null,
   "Oden Technologies": {
    "cert": 5,
    "confidence": "exact",
@@ -34768,6 +35557,15 @@
    "matched": "OnPoint Digital Solutions, LLC",
    "staffing": false
   },
+  "OnTrac AI": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": false,
+   "last": 2026,
+   "matched": "OnTrac Automation Solutions, LLC",
+   "staffing": false
+  },
   "Onapsis": {
    "cert": 3,
    "confidence": "exact",
@@ -34903,6 +35701,15 @@
    "staffing": false
   },
   "Opella": null,
+  "Open Dealer Exchange": {
+   "cert": 12,
+   "confidence": "exact",
+   "filed": 13,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Open Dealer Exchange, LLC",
+   "staffing": false
+  },
   "Open Systems Inc.": {
    "cert": 124,
    "confidence": "exact",
@@ -35467,6 +36274,15 @@
    "staffing": false
   },
   "PANTHERx Rare Pharmacy": null,
+  "PAR Technology": {
+   "cert": 2,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2024,
+   "matched": "PAR Technology Corporation",
+   "staffing": false
+  },
   "PASLIN": {
    "cert": 0,
    "confidence": "exact",
@@ -35679,6 +36495,15 @@
    "matched": "PSI Services LLC",
    "staffing": false
   },
+  "PSI Pax, Inc.": {
+   "cert": 22,
+   "confidence": "loose",
+   "filed": 26,
+   "green_card": true,
+   "last": 2026,
+   "matched": "PSI Services LLC",
+   "staffing": false
+  },
   "PSS Cross Country Infrastructure Solutions": {
    "cert": 2,
    "confidence": "loose",
@@ -35708,6 +36533,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "PTx Trimble LLC",
+   "staffing": false
+  },
+  "PUMA Group": {
+   "cert": 13,
+   "confidence": "loose",
+   "filed": 14,
+   "green_card": true,
+   "last": 2026,
+   "matched": "PUMA North America, Inc.",
    "staffing": false
   },
   "PVH - PVHardware": {
@@ -35941,6 +36775,15 @@
    "matched": "Panduit Corp.",
    "staffing": false
   },
+  "Panelmatic": {
+   "cert": 14,
+   "confidence": "loose",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Panelmatic Electrical Solutions, LLC",
+   "staffing": false
+  },
   "Panera Bread": {
    "cert": 0,
    "confidence": "exact",
@@ -36082,6 +36925,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Parker Hannifin Corporation",
+   "staffing": false
+  },
+  "Parkland Corporation": {
+   "cert": 38,
+   "confidence": "loose",
+   "filed": 39,
+   "green_card": true,
+   "last": 2026,
+   "matched": "PARKLAND HEALTH CENTER",
    "staffing": false
   },
   "Parkland Health": {
@@ -36344,6 +37196,7 @@
    "matched": "Peak Energy Technologies, Inc.",
    "staffing": false
   },
+  "Peak Nano": null,
   "Peak to Creek Precision Staffing": {
    "cert": 1,
    "confidence": "prefix",
@@ -36613,6 +37466,15 @@
    "matched": "Performance Software Corporation",
    "staffing": false
   },
+  "Perlick": {
+   "cert": 6,
+   "confidence": "exact",
+   "filed": 7,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Perlick Corporation",
+   "staffing": false
+  },
   "PermitFlow": {
    "cert": 8,
    "confidence": "exact",
@@ -36834,6 +37696,7 @@
    "staffing": false
   },
   "Philadelphia Corporation for Aging": null,
+  "Philadelphia Housing Authority": null,
   "Philip Morris International U.S.": null,
   "Philips": {
    "cert": 348,
@@ -36889,6 +37752,15 @@
    "matched": "Phillips-Medisize, LLC",
    "staffing": false
   },
+  "Philo Labs": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2026,
+   "matched": "PHILO LABS, INC.",
+   "staffing": false
+  },
   "Phoenix Contact USA": {
    "cert": 19,
    "confidence": "exact",
@@ -36937,6 +37809,15 @@
    "staffing": false
   },
   "Physics World": null,
+  "PhysicsX": {
+   "cert": 9,
+   "confidence": "exact",
+   "filed": 11,
+   "green_card": true,
+   "last": 2026,
+   "matched": "PhysicsX, Inc.",
+   "staffing": false
+  },
   "Pi Security": null,
   "Pic The Gift": {
    "cert": 11,
@@ -36963,6 +37844,15 @@
    "green_card": false,
    "last": 2022,
    "matched": "PIEPER-OLSON VETERINARY HOSPITAL, PC",
+   "staffing": false
+  },
+  "Pierce Manufacturing": {
+   "cert": 6,
+   "confidence": "loose",
+   "filed": 6,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Pierce Lighting Inc.",
    "staffing": false
   },
   "Pilgrim's": {
@@ -37244,6 +38134,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Plastipak Packaging, Inc.",
+   "staffing": false
+  },
+  "Plastpro,Inc": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Plastpro 2000",
    "staffing": false
   },
   "Platinum Technologies": null,
@@ -37875,6 +38774,7 @@
    "staffing": false
   },
   "ProPulse®—a Schieffer Company": null,
+  "ProSearch": null,
   "Probity Inc.": {
    "cert": 0,
    "confidence": "exact",
@@ -38032,6 +38932,15 @@
    "green_card": false,
    "last": 2021,
    "matched": "Propel, Inc.",
+   "staffing": false
+  },
+  "Prophet": {
+   "cert": 13,
+   "confidence": "loose",
+   "filed": 17,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Prophet Brand Strategy",
    "staffing": false
   },
   "Propio Language Services": {
@@ -38387,6 +39296,15 @@
    "matched": "QuEra Computing Inc.",
    "staffing": false
   },
+  "Quad": {
+   "cert": 33,
+   "confidence": "loose",
+   "filed": 40,
+   "green_card": true,
+   "last": 2026,
+   "matched": "QUAD IT INC",
+   "staffing": true
+  },
   "Quadrant Technologies": {
    "cert": 1339,
    "confidence": "exact",
@@ -38568,6 +39486,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "QuaverEd, Inc.",
+   "staffing": false
+  },
+  "Quebec Solution Inc": {
+   "cert": 101,
+   "confidence": "loose",
+   "filed": 101,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Quebec Solutions Inc",
    "staffing": false
   },
   "Quest Analytics": {
@@ -38892,6 +39819,15 @@
    "staffing": false
   },
   "RF-SMART": null,
+  "RFA Engineering": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": false,
+   "last": 2021,
+   "matched": "RFA Brands, LLC",
+   "staffing": false
+  },
   "RG&T Solutions": null,
   "RGE Group": null,
   "RH": null,
@@ -38931,6 +39867,15 @@
    "last": 2026,
    "matched": "RK Infotech LLC",
    "staffing": true
+  },
+  "RLI": {
+   "cert": 48,
+   "confidence": "loose",
+   "filed": 49,
+   "green_card": true,
+   "last": 2026,
+   "matched": "RLI Insurance Company",
+   "staffing": false
   },
   "ROAR Logistics": {
    "cert": 2,
@@ -39607,6 +40552,15 @@
    "matched": "ReFocus Eye Health of Central Connecticut PC",
    "staffing": false
   },
+  "Reframe Systems": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2022,
+   "matched": "Reframe Systems, Inc.",
+   "staffing": false
+  },
   "Refresco": {
    "cert": 74,
    "confidence": "loose",
@@ -39789,6 +40743,15 @@
   "RemoteHunter": null,
   "RemoteJobsOne": null,
   "RemoteStar": null,
+  "Renaissance Life & Health Insurance Company of America": {
+   "cert": 2,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Renaissance Life & Health Insurance Company of America",
+   "staffing": false
+  },
   "Rendezvous Robotics": {
    "cert": 1,
    "confidence": "loose",
@@ -39955,6 +40918,7 @@
    "matched": "Resultant, LLC",
    "staffing": false
   },
+  "Resurgence Legal Group, PC": null,
   "Resurgent Capital Services": {
    "cert": 0,
    "confidence": "exact",
@@ -40511,7 +41475,17 @@
    "matched": "Rochester General Hospital",
    "staffing": false
   },
+  "Rockefeller Capital Management": {
+   "cert": 26,
+   "confidence": "prefix",
+   "filed": 28,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Rockefeller Capital Management L.P.",
+   "staffing": false
+  },
   "Rocket": null,
+  "Rocket Companies": null,
   "Rocket Lab": {
    "cert": 19,
    "confidence": "prefix",
@@ -40724,6 +41698,15 @@
    "matched": "Rose International, Inc",
    "staffing": false
   },
+  "Roseland Resources": {
+   "cert": 4,
+   "confidence": "loose",
+   "filed": 4,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Roseland Broadcasting, Inc.",
+   "staffing": false
+  },
   "Rosendin": {
    "cert": 26,
    "confidence": "loose",
@@ -40829,6 +41812,15 @@
    "matched": "Rubrik, Inc.",
    "staffing": false
   },
+  "Ruggable": {
+   "cert": 7,
+   "confidence": "exact",
+   "filed": 9,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Ruggable LLC",
+   "staffing": false
+  },
   "Rugged Robotics": {
    "cert": 8,
    "confidence": "exact",
@@ -40838,6 +41830,7 @@
    "matched": "Rugged Robotics Inc.",
    "staffing": false
   },
+  "Ruminants Academy (RA)": null,
   "RunSybil": null,
   "Rune": null,
   "Rune Technologies": null,
@@ -41111,6 +42104,15 @@
    "matched": "Scope Infotech, Inc.",
    "staffing": false
   },
+  "SDI Presence": {
+   "cert": 3,
+   "confidence": "loose",
+   "filed": 4,
+   "green_card": false,
+   "last": 2026,
+   "matched": "SDI (North America) Inc.",
+   "staffing": false
+  },
   "SE Independent Delivery Services, Inc.": null,
   "SEACORP": null,
   "SECO - Southeast Consolidators": {
@@ -41325,6 +42327,24 @@
    "matched": "SMR Automotive Systems USA, Inc.",
    "staffing": false
   },
+  "SMS group": {
+   "cert": 33,
+   "confidence": "exact",
+   "filed": 35,
+   "green_card": true,
+   "last": 2026,
+   "matched": "SMS group Inc.",
+   "staffing": false
+  },
+  "SMS group USA": {
+   "cert": 59,
+   "confidence": "loose",
+   "filed": 59,
+   "green_card": true,
+   "last": 2026,
+   "matched": "SMS InfoComm Corporation",
+   "staffing": false
+  },
   "SNF Holding Company": {
    "cert": 12,
    "confidence": "exact",
@@ -41360,6 +42380,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Socotec, Inc.",
+   "staffing": false
+  },
+  "SONIFI Solutions, Inc.": {
+   "cert": 4,
+   "confidence": "exact",
+   "filed": 5,
+   "green_card": false,
+   "last": 2024,
+   "matched": "SONIFI Solutions, Inc.",
    "staffing": false
   },
   "SOSi": null,
@@ -41710,6 +42739,7 @@
   },
   "Safran": null,
   "Safran Defense & Space, Inc.": null,
+  "Safran Federal Systems": null,
   "Saft": {
    "cert": 3,
    "confidence": "loose",
@@ -41759,6 +42789,15 @@
    "staffing": false
   },
   "Saint-Gobain Ceramics - SGP": {
+   "cert": 72,
+   "confidence": "prefix",
+   "filed": 73,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Saint-Gobain Performance Plastics Corporation",
+   "staffing": false
+  },
+  "Saint-Gobain Performance Polymer Solutions": {
    "cert": 72,
    "confidence": "prefix",
    "filed": 73,
@@ -42030,6 +43069,7 @@
    "matched": "San Diego State University",
    "staffing": false
   },
+  "San Jacinto College": null,
   "SanMar": {
    "cert": 1,
    "confidence": "squashed",
@@ -42201,6 +43241,15 @@
    "matched": "Sauder Woodworking Co.",
    "staffing": false
   },
+  "Savannah River National Laboratory": {
+   "cert": 1321,
+   "confidence": "loose",
+   "filed": 1327,
+   "green_card": true,
+   "last": 2026,
+   "matched": "SAVANNAH CHATHAM COUNTY PUBLIC SCHOOL SYSTEM",
+   "staffing": false
+  },
   "Savannah River Nuclear Solutions": {
    "cert": 1321,
    "confidence": "loose",
@@ -42280,6 +43329,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Scandinavian Market LLC",
+   "staffing": false
+  },
+  "Scanlan International, Inc.": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2025,
+   "matched": "Scanlan International, Inc.",
    "staffing": false
   },
   "Schaefer Plastics North America, LLC.": {
@@ -42404,6 +43462,15 @@
    "staffing": false
   },
   "Scooter's Coffee": null,
+  "Scorpion Syndicate": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 4,
+   "green_card": false,
+   "last": 2021,
+   "matched": "Scorpion Design, LLC",
+   "staffing": false
+  },
   "Scot Forge": null,
   "Scotlynn": null,
   "Scott Safety": null,
@@ -42596,6 +43663,15 @@
    "staffing": false
   },
   "Sedaro": null,
+  "See's Candies": {
+   "cert": 10,
+   "confidence": "exact",
+   "filed": 12,
+   "green_card": true,
+   "last": 2026,
+   "matched": "See’s Candies, Inc.",
+   "staffing": false
+  },
   "SeeByte": null,
   "Seek": {
    "cert": 8,
@@ -43035,6 +44111,15 @@
    "staffing": false
   },
   "Shimmy Signature Event Rentals LLC": null,
+  "Shipium": {
+   "cert": 9,
+   "confidence": "exact",
+   "filed": 12,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Shipium Corp.",
+   "staffing": false
+  },
   "Shipt": {
    "cert": 392,
    "confidence": "exact",
@@ -43092,6 +44177,15 @@
    "matched": "Short Story, Inc.",
    "staffing": false
   },
+  "Short's Travel Management": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Short Commercial Title and Escrow, LLC",
+   "staffing": false
+  },
   "ShrinQ Consulting Group Inc": {
    "cert": 1,
    "confidence": "exact",
@@ -43127,6 +44221,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "SID Global Solutions",
+   "staffing": false
+  },
+  "Sidley Austin LLP": {
+   "cert": 245,
+   "confidence": "prefix",
+   "filed": 264,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Sidley Austin (US) LLP",
    "staffing": false
   },
   "Siegfried": {
@@ -43347,6 +44450,8 @@
    "staffing": false
   },
   "Silicontek Inc": null,
+  "Silna": null,
+  "Silna Health": null,
   "Silo Markets": {
    "cert": 1,
    "confidence": "loose",
@@ -43814,6 +44919,7 @@
    "staffing": false
   },
   "Smartwool": null,
+  "Smith Pump Company, Inc.": null,
   "Smith's Food & Drug Centers": {
    "cert": 0,
    "confidence": "exact",
@@ -43857,6 +44963,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Smurfit Kappa North America LLC",
+   "staffing": false
+  },
+  "Snap": {
+   "cert": 2075,
+   "confidence": "exact",
+   "filed": 2588,
+   "green_card": true,
+   "last": 2026,
+   "matched": "SNAP INC.",
    "staffing": false
   },
   "Snap Finance": {
@@ -43925,6 +45040,15 @@
    "staffing": false
   },
   "Soft Surroundings": null,
+  "Softthink Solutions": {
+   "cert": 67,
+   "confidence": "exact",
+   "filed": 70,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Softthink Solutions, Inc.",
+   "staffing": true
+  },
   "Software Engineer — Evergreen": null,
   "Software Engineering Institute | Carnegie Mellon University": null,
   "Software Guidance & Assistance, Inc. (SGA, Inc.)": {
@@ -44029,6 +45153,7 @@
   },
   "Soliel, LLC": null,
   "Solina": null,
+  "Sollex Technologies": null,
   "Solo Clash": {
    "cert": 11,
    "confidence": "loose",
@@ -44597,6 +45722,7 @@
    "matched": "Spin Master Inc.",
    "staffing": false
   },
+  "Spindrift Beverage Co, Inc.": null,
   "Spire": {
    "cert": 47,
    "confidence": "exact",
@@ -44662,6 +45788,15 @@
    "staffing": false
   },
   "Sporty & Rich": null,
+  "Spot Freight": {
+   "cert": 3,
+   "confidence": "exact",
+   "filed": 3,
+   "green_card": true,
+   "last": 2024,
+   "matched": "Spot Freight, Inc.",
+   "staffing": false
+  },
   "Spotify": {
    "cert": 1169,
    "confidence": "loose",
@@ -44798,6 +45933,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "SQUARESPACE, INC.",
+   "staffing": false
+  },
+  "St. Jude Children's Research Hospital - ALSAC": {
+   "cert": 1954,
+   "confidence": "prefix",
+   "filed": 2025,
+   "green_card": true,
+   "last": 2026,
+   "matched": "ST. JUDE CHILDREN'S RESEARCH HOSPITAL",
    "staffing": false
   },
   "St. Luke's Health System": {
@@ -45512,6 +46656,7 @@
    "matched": "Strava, Inc.",
    "staffing": false
   },
+  "Stravon Systems": null,
   "Streck": {
    "cert": 1,
    "confidence": "exact",
@@ -45830,6 +46975,7 @@
    "matched": "Sunny Sky Products, LLC",
    "staffing": false
   },
+  "SunnyData": null,
   "Suno": {
    "cert": 15,
    "confidence": "exact",
@@ -45837,6 +46983,15 @@
    "green_card": false,
    "last": 2026,
    "matched": "Suno, Inc.",
+   "staffing": false
+  },
+  "Sunoco LP": {
+   "cert": 10,
+   "confidence": "loose",
+   "filed": 10,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Sunoco GP LLC",
    "staffing": false
   },
   "Sunrise Foods International": {
@@ -46269,6 +47424,15 @@
    "staffing": false
   },
   "Synkriya Tech (previously Sincera Consulting)": null,
+  "Synopsys": {
+   "cert": 1364,
+   "confidence": "exact",
+   "filed": 1404,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Synopsys, Inc.",
+   "staffing": false
+  },
   "Synopsys Inc": {
    "cert": 1364,
    "confidence": "exact",
@@ -46296,6 +47460,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Sysco Corporation",
+   "staffing": false
+  },
+  "Syska Hennessy Group": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": true,
+   "last": 2022,
+   "matched": "SYSKA HENNESSY GROUP, INC.",
    "staffing": false
   },
   "SystImmune": {
@@ -46652,6 +47825,15 @@
    "matched": "TRAK ENGINEERING, INC.",
    "staffing": false
   },
+  "TRAX International Corporation": {
+   "cert": 7,
+   "confidence": "loose",
+   "filed": 7,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Trax Retail, Inc.",
+   "staffing": false
+  },
   "TRC Companies, Inc.": {
    "cert": 1,
    "confidence": "exact",
@@ -46827,6 +48009,15 @@
    "matched": "Tactile Design Group LLC",
    "staffing": false
   },
+  "Tahoe Therapeutics": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Tahoe Therapeutics, Inc.",
+   "staffing": false
+  },
   "Tailored Brands, Inc.": {
    "cert": 167,
    "confidence": "loose",
@@ -46939,6 +48130,7 @@
    "matched": "Talus Renewables, Inc",
    "staffing": false
   },
+  "Tampa General Hospital": null,
   "Tandem Diabetes Care": {
    "cert": 51,
    "confidence": "exact",
@@ -46947,6 +48139,15 @@
    "last": 2026,
    "matched": "Tandem Diabetes Care, Inc.",
    "staffing": false
+  },
+  "Tandym Group": {
+   "cert": 15,
+   "confidence": "exact",
+   "filed": 15,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Tandym Group LLC",
+   "staffing": true
   },
   "Tangent": {
    "cert": 83,
@@ -47164,6 +48365,7 @@
    "matched": "TECH MAHINDRA (AMERICAS), INC",
    "staffing": true
   },
+  "Tech World Networking": null,
   "TechClub Inc": {
    "cert": 94,
    "confidence": "exact",
@@ -47467,6 +48669,7 @@
    "staffing": false
   },
   "Tenth Revolution Group": null,
+  "Tepa Companies": null,
   "Teradata": {
    "cert": 1,
    "confidence": "exact",
@@ -48156,6 +49359,7 @@
   },
   "The Kendall Group": null,
   "The Kinetic Group": null,
+  "The Kobeissi Letter": null,
   "The Lab Consulting": null,
   "The Larry H. Miller Company": null,
   "The Lockwood Group": {
@@ -48283,6 +49487,24 @@
    "green_card": false,
    "last": 2026,
    "matched": "The Pharmacy Hub LLC",
+   "staffing": false
+  },
+  "The Phoenix Group": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 0,
+   "green_card": true,
+   "last": 2025,
+   "matched": "The Phoenix Company, Inc",
+   "staffing": false
+  },
+  "The Port Authority of New York & New Jersey": {
+   "cert": 1,
+   "confidence": "prefix",
+   "filed": 1,
+   "green_card": false,
+   "last": 2021,
+   "matched": "The Port of Houston Authority",
    "staffing": false
   },
   "The Restaurant Store": {
@@ -48717,6 +49939,15 @@
    "matched": "Tinder LLC",
    "staffing": false
   },
+  "Tire Discounters, Inc.": {
+   "cert": 8,
+   "confidence": "loose",
+   "filed": 10,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Tire Profiles LLC",
+   "staffing": false
+  },
   "TireHub": {
    "cert": 10,
    "confidence": "exact",
@@ -48904,6 +50135,15 @@
    "staffing": false
   },
   "Torentify": null,
+  "Toshiba America Electronic Components": {
+   "cert": 9,
+   "confidence": "exact",
+   "filed": 9,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Toshiba America Electronic Components, Inc.",
+   "staffing": false
+  },
   "Toshiba Global Commerce Solutions": {
    "cert": 197,
    "confidence": "exact",
@@ -49129,6 +50369,15 @@
    "matched": "Trajectory Ventures LLC",
    "staffing": false
   },
+  "Tramontina": {
+   "cert": 5,
+   "confidence": "loose",
+   "filed": 5,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Tramontina USA, Inc.",
+   "staffing": false
+  },
   "Trane Technologies": {
    "cert": 236,
    "confidence": "exact",
@@ -49212,6 +50461,15 @@
    "matched": "Traversal, Inc.",
    "staffing": false
   },
+  "TravisMathew": {
+   "cert": 9,
+   "confidence": "exact",
+   "filed": 10,
+   "green_card": true,
+   "last": 2026,
+   "matched": "travisMathew, LLC",
+   "staffing": false
+  },
   "TreeHouse Foods": {
    "cert": 2,
    "confidence": "loose",
@@ -49255,6 +50513,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Trelleborg Sealing Solutions US, Inc.",
+   "staffing": false
+  },
+  "Trench Group": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 3,
+   "green_card": false,
+   "last": 2022,
+   "matched": "Trench Plate Rental Co.",
    "staffing": false
   },
   "Trends International LLC": {
@@ -49630,6 +50897,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Trusted Media Brands, Inc.",
+   "staffing": false
+  },
+  "Truvant": {
+   "cert": 1,
+   "confidence": "loose",
+   "filed": 1,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Truvant North America LLC",
    "staffing": false
   },
   "Truveta": {
@@ -50138,6 +51414,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "USG Corporation",
+   "staffing": false
+  },
+  "USIC": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 1,
+   "green_card": true,
+   "last": 2021,
+   "matched": "USIC, LLC",
    "staffing": false
   },
   "UST": {
@@ -50747,6 +52032,15 @@
    "matched": "University of Washington",
    "staffing": false
   },
+  "University of Wisconsin-Madison": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 10,
+   "green_card": true,
+   "last": 2019,
+   "matched": "UNIVERSITY OF WISCONSIN-MADISON",
+   "staffing": false
+  },
   "Unlearn.AI": {
    "cert": 10,
    "confidence": "exact",
@@ -51207,6 +52501,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Vanderbilt University",
+   "staffing": false
+  },
+  "Vanderbilt University Medical Center": {
+   "cert": 574,
+   "confidence": "exact",
+   "filed": 632,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Vanderbilt University Medical Center",
    "staffing": false
   },
   "Vanderlande": {
@@ -52061,6 +53364,15 @@
    "matched": "Vistra Corporate Services Company",
    "staffing": false
   },
+  "Vital Farms": {
+   "cert": 1,
+   "confidence": "exact",
+   "filed": 2,
+   "green_card": false,
+   "last": 2022,
+   "matched": "Vital Farms, Inc.",
+   "staffing": false
+  },
   "Vital Lyfe": null,
   "VitalEdge Technologies": null,
   "Vitamix": {
@@ -52791,6 +54103,15 @@
    "matched": "webAI, Inc.",
    "staffing": false
   },
+  "WebBank": {
+   "cert": 56,
+   "confidence": "exact",
+   "filed": 62,
+   "green_card": true,
+   "last": 2026,
+   "matched": "WebBank",
+   "staffing": false
+  },
   "Weber Blackstone": {
    "cert": 61,
    "confidence": "loose",
@@ -53087,6 +54408,15 @@
    "matched": "Western Alliance Bank",
    "staffing": false
   },
+  "Western Digital": {
+   "cert": 2869,
+   "confidence": "prefix",
+   "filed": 2893,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Western Digital Technologies, Inc.",
+   "staffing": false
+  },
   "Western Diversified Plastics": null,
   "Western Extrusions Corporation": {
    "cert": 5,
@@ -53244,6 +54574,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "Whirlpool Corporation",
+   "staffing": false
+  },
+  "Whisker": {
+   "cert": 2,
+   "confidence": "loose",
+   "filed": 2,
+   "green_card": true,
+   "last": 2025,
+   "matched": "Whisker Labs, Inc.",
    "staffing": false
   },
   "White Cap": {
@@ -53786,6 +55125,15 @@
    "matched": "Workshop/APD Architecture DPC",
    "staffing": false
   },
+  "World Class Industries": {
+   "cert": 9,
+   "confidence": "prefix",
+   "filed": 9,
+   "green_card": false,
+   "last": 2023,
+   "matched": "World Class Workforce LLC",
+   "staffing": true
+  },
   "World Market": {
    "cert": 4,
    "confidence": "exact",
@@ -53841,6 +55189,15 @@
    "matched": "Worldpay, LLC",
    "staffing": false
   },
+  "Worldwide Golf": {
+   "cert": 1,
+   "confidence": "prefix",
+   "filed": 1,
+   "green_card": false,
+   "last": 2026,
+   "matched": "Worldwide Golf Shops LLC",
+   "staffing": false
+  },
   "Worley": {
    "cert": 180,
    "confidence": "exact",
@@ -53886,6 +55243,15 @@
    "green_card": true,
    "last": 2026,
    "matched": "WuXi AppTec, Inc.",
+   "staffing": false
+  },
+  "WuXi Biologics": {
+   "cert": 163,
+   "confidence": "prefix",
+   "filed": 172,
+   "green_card": true,
+   "last": 2026,
+   "matched": "WuXi Biologics USA, LLC",
    "staffing": false
   },
   "Wurth International Trading America": {
@@ -54800,6 +56166,7 @@
    "matched": "eVisit LLC",
    "staffing": false
   },
+  "eWeb A1Professionals Pvt Ltd - Committed to Quality": null,
   "eWorld Enterprise Solutions, Inc.": {
    "cert": 2,
    "confidence": "loose",
@@ -54922,6 +56289,15 @@
    "matched": "iAdeptive Technologies LLC",
    "staffing": false
   },
+  "iAutomation": {
+   "cert": 0,
+   "confidence": "exact",
+   "filed": 0,
+   "green_card": true,
+   "last": 2021,
+   "matched": "iAutomation, Inc.",
+   "staffing": false
+  },
   "iCapital": {
    "cert": 26,
    "confidence": "loose",
@@ -54969,6 +56345,7 @@
    "matched": "iManage LLC",
    "staffing": false
   },
+  "iPartner Consulting": null,
   "iPipeline": {
    "cert": 23,
    "confidence": "exact",
@@ -55091,6 +56468,15 @@
    "matched": "Kate Ryan Inc",
    "staffing": false
   },
+  "kdc/one, Northern Labs": {
+   "cert": 4,
+   "confidence": "prefix",
+   "filed": 4,
+   "green_card": true,
+   "last": 2026,
+   "matched": "kdc/one SoCal Laboratories, LLC",
+   "staffing": false
+  },
   "kreate": {
    "cert": 1,
    "confidence": "loose",
@@ -55147,7 +56533,9 @@
    "matched": "nVent Management Company",
    "staffing": false
   },
+  "nbkc bank": null,
   "nexacode": null,
+  "nineDots.io": null,
   "nou Systems, Inc.": null,
   "ofi North America (Olam Food Ingredients)": {
    "cert": 1,
@@ -55181,6 +56569,15 @@
    "staffing": false
   },
   "pmtbox": null,
+  "prAna": {
+   "cert": 27,
+   "confidence": "loose",
+   "filed": 27,
+   "green_card": true,
+   "last": 2026,
+   "matched": "Prana Life Sciences LLC",
+   "staffing": false
+  },
   "rag & bone": {
    "cert": 13,
    "confidence": "exact",
