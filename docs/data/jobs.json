@@ -1496,6 +1496,7 @@
   },
   "abbvie:07bcccab7855": {
    "company": "AbbVie",
+   "employer_url": "https://jobs.smartrecruiters.com/AbbVie/3743990017553036",
    "first_seen": "2026-12-20",
    "location": "North Chicago, IL",
    "posted_at": "2026-12-20",
@@ -33990,6 +33991,21 @@
    "tier": "experienced",
    "title": "Software Development Engineer, Ads AI Core Infra",
    "url": "https://www.amazon.jobs/en/jobs/10557990/software-development-engineer-ads-ai-core-infra",
+   "yoe": 1
+  },
+  "amazon:e1d016cfcc30": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-21",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-21",
+   "role": "ml-ai",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Ads AI Core Infra",
+   "url": "https://www.amazon.jobs/en/jobs/10634297/software-development-engineer-ads-ai-core-infra",
    "yoe": 1
   },
   "amazon:e1e817bc8769": {
@@ -184801,6 +184817,17 @@
    "title": "Software Engineer, Developer Acceleration AI, Geo",
    "url": "https://www.google.com/about/careers/applications/jobs/results/112852655100830406-software-engineer-developer-acceleration-ai-geo"
   },
+  "google:0a361451ad70": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Sunnyvale, CA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Control Plane",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/120093372961432262-software-engineer-control-plane"
+  },
   "google:0a374a28a044": {
    "company": "Google",
    "first_seen": "2026-10-20",
@@ -184844,6 +184871,17 @@
    "tier": "experienced",
    "title": "Software Engineer III, Infrastructure, Google Play",
    "url": "https://www.google.com/about/careers/applications/jobs/results/142467825775059654-software-engineer-iii-infrastructure-google-play"
+  },
+  "google:0b05a4e44eda": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Mountain View, CA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer, Semantic Understanding, Search Ads Personalization",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/119701946821944006-software-engineer-semantic-understanding-search-ads-personalization"
   },
   "google:0b15a2b889d7": {
    "company": "Google",
@@ -186064,6 +186102,17 @@
    "title": "Software Engineer, BigQuery Dynamic Query Execution",
    "url": "https://www.google.com/about/careers/applications/jobs/results/76105198384095942-software-engineer-bigquery-dynamic-query-execution"
   },
+  "google:30a6a7e623c1": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Kirkland, WA, USA",
+   "role": "security",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer, Enterprise Security",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/94461557894718150-security-engineer-enterprise-security"
+  },
   "google:30a83f60493c": {
    "company": "Google",
    "first_seen": "2026-08-26",
@@ -187136,6 +187185,17 @@
    "tier": "experienced",
    "title": "Research Engineer, Polaris, DeepMind",
    "url": "https://www.google.com/about/careers/applications/jobs/results/93417524359504582-research-engineer-polaris-deepmind"
+  },
+  "google:4e98f74d085e": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Sunnyvale, CA, USA",
+   "role": "software",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Center Systems Engineer, Power and Capacity Optimization",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/137997820308136646-data-center-systems-engineer-power-and-capacity-optimization"
   },
   "google:4ebb1d023119": {
    "checked_at": "2026-11-27",
@@ -189293,6 +189353,17 @@
    "title": "Photonic Engineer, Machine Learning",
    "url": "https://www.google.com/about/careers/applications/jobs/results/110583662801494726-photonic-engineer-machine-learning"
   },
+  "google:91a7f5b77722": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Kirkland, WA, USA; Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML, Google Cloud Compute Infrastructure",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/93546764220408518-software-engineer-iii-aiml-google-cloud-compute-infrastructure"
+  },
   "google:91ee98c38115": {
    "company": "Google",
    "first_seen": "2026-10-12",
@@ -191380,6 +191451,17 @@
    "tier": "experienced",
    "title": "ASIC Design Verification Engineer, Machine Learning",
    "url": "https://www.google.com/about/careers/applications/jobs/results/138578756510851782-asic-design-verification-engineer-machine-learning"
+  },
+  "google:d3243d72da1c": {
+   "company": "Google",
+   "first_seen": "2026-12-21",
+   "location": "Austin, TX, USA; Atlanta, GA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI Data Engineer, Professional Services, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/116486974822326982-ai-data-engineer-professional-services-google-cloud"
   },
   "google:d336bcc8be34": {
    "company": "Google",
@@ -212139,6 +212221,19 @@
    "title": "Lead SRE Engineer",
    "url": "https://www.linkedin.com/jobs/view/4483578213"
   },
+  "inspyr-solutions:9ab1c437a248": {
+   "company": "INSPYR Solutions",
+   "first_seen": "2026-12-21",
+   "location": "Miami, FL, USA",
+   "posted_at": "2026-12-18",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI/ML Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504145986"
+  },
   "inspyr-solutions:e5445957481a": {
    "checked_at": "2026-12-14",
    "closed_at": "2026-12-14",
@@ -232806,6 +232901,19 @@
    "title": "Junior Java Developer",
    "url": "https://www.linkedin.com/jobs/view/4477083438"
   },
+  "kareer-basycs:cdeb860d3135": {
+   "company": "Kareer Basycs",
+   "first_seen": "2026-12-21",
+   "location": "Pennsylvania, USA",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4502897136"
+  },
   "kareer-basycs:e19e712d453c": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -244146,6 +244254,19 @@
    "tier": "experienced",
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480541078"
+  },
+  "lowongan-bank-lembaga-keuangan:87b5e4b9ac7b": {
+   "company": "Lowongan Bank & Lembaga Keuangan",
+   "first_seen": "2026-12-21",
+   "location": "USA",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503662895"
   },
   "lpl-financial-holdings:30788d1f766f": {
    "company": "LPL Financial Holdings",
@@ -353552,6 +353673,18 @@
    "title": "884148-Internal-ServiceNow/Sitefinity Developer-Pending Reclass to ASPI - 40034150",
    "url": "https://www.linkedin.com/jobs/view/4473598263"
   },
+  "state-of-georgia:51488dd9cfc0": {
+   "company": "State of Georgia",
+   "first_seen": "2026-12-21",
+   "location": "Atlanta, GA",
+   "posted_at": "2026-12-21",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Data Engineer 1",
+   "url": "https://georgia.wd5.myworkdayjobs.com/TGC/job/Atlanta/Data-Engineer-I_JR0000009528"
+  },
   "state-of-michigan:37f4e4dbeead": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -365711,6 +365844,19 @@
    "tier": "experienced",
    "title": "AI/ML Engineer",
    "url": "https://www.linkedin.com/jobs/view/4453270200"
+  },
+  "tata-consultancy-services:1fbae778f7ef": {
+   "company": "Tata Consultancy Services",
+   "first_seen": "2026-12-21",
+   "location": "Tampa, FL, USA",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Java Developer",
+   "url": "https://www.linkedin.com/jobs/view/4504032078"
   },
   "tata-consultancy-services:2057e100288a": {
    "checked_at": "2026-12-21",
@@ -382825,6 +382971,20 @@
    "tier": "experienced",
    "title": "Software Engineer (Python, JavaScript)",
    "url": "https://www.linkedin.com/jobs/view/4486172446"
+  },
+  "torentify:f4773921d168": {
+   "company": "Torentify",
+   "first_seen": "2026-12-21",
+   "location": "USA",
+   "posted_at": "2026-12-21",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Web Developer (JavaScript Specialist) - Remote",
+   "url": "https://www.linkedin.com/jobs/view/4504815051",
+   "workplace": "Remote"
   },
   "torentify:f7ac09048256": {
    "checked_at": "2026-11-23",
@@ -413229,12 +413389,12 @@
   },
   "Affirm": {
    "best": 246,
-   "last": 218,
+   "last": 217,
    "last_ok": "2026-12-21"
   },
   "Airbnb": {
    "best": 218,
-   "last": 189,
+   "last": 192,
    "last_ok": "2026-12-21"
   },
   "Airtable": {
@@ -413249,17 +413409,17 @@
   },
   "American Express": {
    "best": 500,
-   "last": 371,
+   "last": 389,
    "last_ok": "2026-12-21"
   },
   "Anduril": {
    "best": 2644,
-   "last": 2642,
+   "last": 2644,
    "last_ok": "2026-12-21"
   },
   "Anthropic": {
    "best": 728,
-   "last": 723,
+   "last": 722,
    "last_ok": "2026-12-21"
   },
   "Anysphere": {
@@ -413274,7 +413434,7 @@
   },
   "Applied Intuition": {
    "best": 336,
-   "last": 243,
+   "last": 241,
    "last_ok": "2026-12-21"
   },
   "Applied Materials": {
@@ -413284,7 +413444,7 @@
   },
   "Asana": {
    "best": 126,
-   "last": 116,
+   "last": 115,
    "last_ok": "2026-12-21"
   },
   "Attentive": {
@@ -413299,7 +413459,7 @@
   },
   "Berkshire Hathaway Energy": {
    "best": 184,
-   "last": 166,
+   "last": 168,
    "last_ok": "2026-12-21"
   },
   "Betterment": {
@@ -413309,7 +413469,7 @@
   },
   "Block": {
    "best": 231,
-   "last": 178,
+   "last": 177,
    "last_ok": "2026-12-21"
   },
   "Boeing": {
@@ -413329,22 +413489,22 @@
   },
   "Capital One": {
    "best": 171,
-   "last": 138,
+   "last": 140,
    "last_ok": "2026-12-21"
   },
   "Carta": {
    "best": 82,
-   "last": 62,
+   "last": 61,
    "last_ok": "2026-12-21"
   },
   "Cerebras": {
    "best": 137,
-   "last": 109,
+   "last": 110,
    "last_ok": "2026-12-21"
   },
   "Checkr": {
    "best": 51,
-   "last": 33,
+   "last": 32,
    "last_ok": "2026-12-21"
   },
   "Chime": {
@@ -413365,7 +413525,7 @@
   },
   "Cloudflare": {
    "best": 563,
-   "last": 560,
+   "last": 559,
    "last_ok": "2026-12-21"
   },
   "Cognition": {
@@ -413375,27 +413535,27 @@
   },
   "Coinbase": {
    "best": 286,
-   "last": 221,
+   "last": 222,
    "last_ok": "2026-12-21"
   },
   "DTCC": {
    "best": 459,
-   "last": 387,
+   "last": 376,
    "last_ok": "2026-12-21"
   },
   "Databricks": {
    "best": 928,
-   "last": 745,
+   "last": 741,
    "last_ok": "2026-12-21"
   },
   "Datadog": {
    "best": 456,
-   "last": 392,
+   "last": 395,
    "last_ok": "2026-12-21"
   },
   "Decagon": {
    "best": 148,
-   "last": 87,
+   "last": 86,
    "last_ok": "2026-12-21"
   },
   "Dell Technologies": {
@@ -413410,7 +413570,7 @@
   },
   "DoorDash": {
    "best": 475,
-   "last": 388,
+   "last": 386,
    "last_ok": "2026-12-21"
   },
   "Dropbox": {
@@ -413425,12 +413585,12 @@
   },
   "Elastic": {
    "best": 430,
-   "last": 323,
+   "last": 321,
    "last_ok": "2026-12-21"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 86,
+   "last": 81,
    "last_ok": "2026-12-21"
   },
   "Emerson Electric": {
@@ -413440,7 +413600,7 @@
   },
   "Expedia Group": {
    "best": 134,
-   "last": 110,
+   "last": 104,
    "last_ok": "2026-12-21"
   },
   "Faire": {
@@ -413460,12 +413620,12 @@
   },
   "Flexport": {
    "best": 230,
-   "last": 223,
+   "last": 226,
    "last_ok": "2026-12-21"
   },
   "GM Financial": {
    "best": 132,
-   "last": 118,
+   "last": 121,
    "last_ok": "2026-12-21"
   },
   "General Motors": {
@@ -413475,7 +413635,7 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 228,
+   "last": 231,
    "last_ok": "2026-12-21"
   },
   "Glean": {
@@ -413490,12 +413650,12 @@
   },
   "Gusto": {
    "best": 104,
-   "last": 82,
+   "last": 83,
    "last_ok": "2026-12-21"
   },
   "Harvey": {
    "best": 396,
-   "last": 320,
+   "last": 318,
    "last_ok": "2026-12-21"
   },
   "Hewlett Packard Enterprise": {
@@ -413510,12 +413670,12 @@
   },
   "IMC Trading": {
    "best": 176,
-   "last": 135,
+   "last": 140,
    "last_ok": "2026-12-21"
   },
   "Instacart": {
    "best": 131,
-   "last": 82,
+   "last": 80,
    "last_ok": "2026-12-21"
   },
   "Intel": {
@@ -413525,17 +413685,17 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 418,
+   "last": 421,
    "last_ok": "2026-12-21"
   },
   "Komodo Health": {
    "best": 37,
-   "last": 18,
+   "last": 22,
    "last_ok": "2026-12-21"
   },
   "Lazard": {
    "best": 137,
-   "last": 74,
+   "last": 72,
    "last_ok": "2026-12-21"
   },
   "Linear": {
@@ -413545,7 +413705,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 340,
+   "last": 197,
    "last_ok": "2026-12-21"
   },
   "Lyft": {
@@ -413565,7 +413725,7 @@
   },
   "Match Group": {
    "best": 81,
-   "last": 69,
+   "last": 67,
    "last_ok": "2026-12-21"
   },
   "McKesson": {
@@ -413575,17 +413735,17 @@
   },
   "Mercury": {
    "best": 80,
-   "last": 60,
+   "last": 61,
    "last_ok": "2026-12-21"
   },
   "Microsoft": {
    "best": 150,
-   "last": 150,
+   "last": 149,
    "last_ok": "2026-12-21"
   },
   "MongoDB": {
    "best": 456,
-   "last": 453,
+   "last": 452,
    "last_ok": "2026-12-21"
   },
   "NOV": {
@@ -413595,7 +413755,7 @@
   },
   "Navy Federal": {
    "best": 189,
-   "last": 127,
+   "last": 128,
    "last_ok": "2026-12-21"
   },
   "Netflix": {
@@ -413625,12 +413785,12 @@
   },
   "Okta": {
    "best": 400,
-   "last": 331,
+   "last": 335,
    "last_ok": "2026-12-21"
   },
   "OpenAI": {
    "best": 909,
-   "last": 907,
+   "last": 902,
    "last_ok": "2026-12-21"
   },
   "OpenEvidence": {
@@ -413660,12 +413820,12 @@
   },
   "Perplexity": {
    "best": 153,
-   "last": 152,
+   "last": 151,
    "last_ok": "2026-12-21"
   },
   "Pinterest": {
    "best": 225,
-   "last": 128,
+   "last": 126,
    "last_ok": "2026-12-21"
   },
   "Plaid": {
@@ -413685,7 +413845,7 @@
   },
   "Reddit": {
    "best": 183,
-   "last": 175,
+   "last": 176,
    "last_ok": "2026-12-21"
   },
   "Replit": {
@@ -413705,12 +413865,12 @@
   },
   "Salesforce": {
    "best": 178,
-   "last": 154,
+   "last": 156,
    "last_ok": "2026-12-21"
   },
   "Samsara": {
    "best": 340,
-   "last": 308,
+   "last": 311,
    "last_ok": "2026-12-21"
   },
   "Scale AI": {
@@ -413725,22 +413885,22 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1763,
+   "last": 1742,
    "last_ok": "2026-12-21"
   },
   "Snowflake": {
    "best": 418,
-   "last": 405,
+   "last": 399,
    "last_ok": "2026-12-21"
   },
   "SoFi": {
-   "best": 67,
-   "last": 67,
+   "best": 68,
+   "last": 68,
    "last_ok": "2026-12-21"
   },
   "SpaceX": {
    "best": 3584,
-   "last": 3583,
+   "last": 3582,
    "last_ok": "2026-12-21"
   },
   "Spotify": {
@@ -413750,7 +413910,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 738,
+   "last": 736,
    "last_ok": "2026-12-21"
   },
   "Suno": {
@@ -413786,7 +413946,7 @@
   },
   "Twilio": {
    "best": 154,
-   "last": 103,
+   "last": 102,
    "last_ok": "2026-12-21"
   },
   "Two Sigma": {
@@ -413807,12 +413967,12 @@
   },
   "Vanta": {
    "best": 112,
-   "last": 37,
+   "last": 39,
    "last_ok": "2026-12-21"
   },
   "Verizon": {
    "best": 142,
-   "last": 123,
+   "last": 122,
    "last_ok": "2026-12-21"
   },
   "Verkada": {
@@ -413832,7 +413992,7 @@
   },
   "Waymo": {
    "best": 382,
-   "last": 311,
+   "last": 310,
    "last_ok": "2026-12-21"
   },
   "Webflow": {
@@ -413842,7 +414002,7 @@
   },
   "Whoop": {
    "best": 173,
-   "last": 77,
+   "last": 75,
    "last_ok": "2026-12-21"
   },
   "xAI": {
@@ -413851,6 +414011,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-21T10:57:46Z",
+ "updated": "2026-12-21T15:58:59Z",
  "version": 1
 }
