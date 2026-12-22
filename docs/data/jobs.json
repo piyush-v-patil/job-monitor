@@ -15744,6 +15744,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10528709/software-development-engineer-aws-ai-agentic-automated-reasoning-ar",
    "yoe": 1
   },
+  "amazon:0ea7063bd62d": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-22",
+   "location": "Austin, Texas, USA",
+   "posted_at": "2026-12-22",
+   "role": "backend",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
+   "url": "https://www.amazon.jobs/en/jobs/10634063/software-development-engineer-server-platform-software-trainium-systems",
+   "yoe": 1
+  },
   "amazon:0ef5bede1881": {
    "company": "Amazon",
    "department": "Software Development",
@@ -20384,6 +20399,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10617618/software-development-engineer-bespoke-solutions-adc-hardware-software-team",
    "yoe": 1
   },
+  "amazon:47e2a116103c": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-22",
+   "location": "Austin, Texas, USA",
+   "posted_at": "2026-12-22",
+   "role": "backend",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer, Server Platform Software, Trainium Systems",
+   "url": "https://www.amazon.jobs/en/jobs/10634061/software-development-engineer-server-platform-software-trainium-systems",
+   "yoe": 1
+  },
   "amazon:47e444655c11": {
    "company": "Amazon",
    "department": "Software Development",
@@ -22440,6 +22470,21 @@
    "title": "Software Development Engineer, Amazon Leo Network Services",
    "url": "https://www.amazon.jobs/en/jobs/10619400/software-development-engineer-amazon-leo-network-services",
    "yoe": 1
+  },
+  "amazon:5c439042a8e0": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-22",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us",
+   "yoe": 18
   },
   "amazon:5c46cdf7bff1": {
    "company": "Amazon",
@@ -58186,6 +58231,19 @@
    "tier": "experienced",
    "title": "Software Development Engineer - Location Technologies, Sensing & Connectivity",
    "url": "https://jobs.apple.com/en-us/details/200695484/software-development-engineer-location-technologies-sensing-connectivity"
+  },
+  "apple:22efcb381c92": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-22",
+   "location": "Cupertino",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer in Test",
+   "url": "https://jobs.apple.com/en-us/details/200702578/software-development-engineer-in-test"
   },
   "apple:23251d22f790": {
    "company": "Apple",
@@ -187556,6 +187614,17 @@
    "title": "Data Engineer, Cloud Learning Services",
    "url": "https://www.linkedin.com/jobs/view/4494003057"
   },
+  "google:321d9c58c1e7": {
+   "company": "Google",
+   "first_seen": "2026-12-22",
+   "location": "Sunnyvale, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/88638338155586246-software-engineer-iii-aiml-google-cloud"
+  },
   "google:325268175d2c": {
    "company": "Google",
    "first_seen": "2026-09-11",
@@ -194021,6 +194090,17 @@
    "tier": "experienced",
    "title": "Hardware/Software Co-Design Engineer, Inference",
    "url": "https://www.google.com/about/careers/applications/jobs/results/78591866605314758-hardwaresoftware-codesign-engineer-inference"
+  },
+  "google:f627f9f84f31": {
+   "company": "Google",
+   "first_seen": "2026-12-22",
+   "location": "Mountain View, CA, USA",
+   "role": "ml-ai",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III, AI/ML, YouTube",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109531258106585798-software-engineer-iii-aiml-youtube"
   },
   "google:f641cd717d3d": {
    "company": "Google",
@@ -416587,7 +416667,7 @@
   },
   "Anthropic": {
    "best": 733,
-   "last": 733,
+   "last": 732,
    "last_ok": "2026-12-22"
   },
   "Anysphere": {
@@ -416597,7 +416677,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 143,
+   "last": 149,
    "last_ok": "2026-12-22"
   },
   "Applied Intuition": {
@@ -417078,7 +417158,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 728,
+   "last": 727,
    "last_ok": "2026-12-22"
   },
   "Suno": {
@@ -417179,6 +417259,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-22T21:41:27Z",
+ "updated": "2026-12-22T23:55:56Z",
  "version": 1
 }
