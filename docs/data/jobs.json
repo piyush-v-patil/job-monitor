@@ -20399,6 +20399,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10530257/software-development-engineer-early-careers",
    "yoe": 18
   },
+  "amazon:45e590696bf6": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-23",
+   "location": "Herndon, Virginia, USA",
+   "posted_at": "2026-12-23",
+   "role": "data",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer II, Amazon Security Data Engineering, BOAT",
+   "url": "https://www.amazon.jobs/en/jobs/10636599/software-development-engineer-ii-amazon-security-data-engineering-boat",
+   "yoe": 1
+  },
   "amazon:46bc702e9d50": {
    "company": "Amazon",
    "department": "Software Development",
@@ -190400,6 +190415,17 @@
    "title": "Platforms Test Engineer, Platforms Infrastructure Engineering",
    "url": "https://www.google.com/about/careers/applications/jobs/results/126170721620501190-platforms-test-engineer-platforms-infrastructure-engineering"
   },
+  "google:700b123d59c1": {
+   "company": "Google",
+   "first_seen": "2026-12-23",
+   "location": "Atlanta, GA, USA; Austin, TX, USA; +5 more; +4 more",
+   "role": "devops-sre",
+   "source": "google careers",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud Platforms and Infrastructure Engineer, PSO NorthAm",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/114576367210635974-cloud-platforms-and-infrastructure-engineer-pso-northam"
+  },
   "google:71006dfd596b": {
    "company": "Google",
    "first_seen": "2026-08-24",
@@ -277681,6 +277707,18 @@
    "title": "Deep Learning Compiler Verification Engineer",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Compiler-Verification-Engineer_JR2028930"
   },
+  "nvidia:013350b1b539": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-23",
+   "location": "US, CA, Santa Clara",
+   "posted_at": "2026-12-22",
+   "role": "fullstack",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer, Full Stack - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572"
+  },
   "nvidia:018fe2d557aa": {
    "checked_at": "2026-12-23",
    "company": "NVIDIA",
@@ -279058,6 +279096,18 @@
    "tier": "experienced",
    "title": "System Software Engineer - CUDA Chips",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---CUDA-Chips_JR2020020"
+  },
+  "nvidia:6615aa22e73a": {
+   "company": "Nvidia",
+   "first_seen": "2026-12-23",
+   "location": "US, CA, Santa Clara",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "System Software Engineer - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573"
   },
   "nvidia:6b92b7ddac79": {
    "company": "Nvidia",
@@ -418662,7 +418712,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 152,
+   "last": 156,
    "last_ok": "2026-12-23"
   },
   "Applied Intuition": {
@@ -418973,7 +419023,7 @@
   },
   "Microsoft": {
    "best": 150,
-   "last": 150,
+   "last": 149,
    "last_ok": "2026-12-23"
   },
   "MongoDB": {
@@ -419013,8 +419063,8 @@
   },
   "Nvidia": {
    "best": 197,
-   "last": 0,
-   "last_ok": "2026-12-21"
+   "last": 195,
+   "last_ok": "2026-12-23"
   },
   "Okta": {
    "best": 400,
@@ -419023,7 +419073,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 891,
+   "last": 888,
    "last_ok": "2026-12-23"
   },
   "OpenEvidence": {
@@ -419143,7 +419193,7 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 727,
+   "last": 724,
    "last_ok": "2026-12-23"
   },
   "Suno": {
@@ -419244,6 +419294,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-23T11:49:35Z",
+ "updated": "2026-12-23T16:49:56Z",
  "version": 1
 }
