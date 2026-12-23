@@ -22247,6 +22247,20 @@
    "url": "https://www.amazon.jobs/en/jobs/10612231/software-dev-engineer-amazon-leo",
    "yoe": 1
   },
+  "amazon:584b21f356de": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-23",
+   "location": "Denver, Colorado, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer II - AMZ10564033",
+   "url": "https://www.amazon.jobs/en/jobs/10637002/software-dev-engineer-ii-amz10564033"
+  },
   "amazon:585ee64cbc30": {
    "checked_at": "2026-12-20",
    "company": "Amazon",
@@ -26704,6 +26718,20 @@
    "url": "https://www.amazon.jobs/en/jobs/10617773/software-development-engineer-amazon-leo-for-government",
    "yoe": 1
   },
+  "amazon:8c0f0508897c": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-23",
+   "location": "Tempe, Arizona, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer II - AMZ10563863",
+   "url": "https://www.amazon.jobs/en/jobs/10637004/software-dev-engineer-ii-amz10563863"
+  },
   "amazon:8c204136034e": {
    "company": "Amazon",
    "department": "Software Development",
@@ -28736,6 +28764,20 @@
    "title": "Software Development Engineer Apprentice - Military Veterans",
    "url": "https://www.amazon.jobs/en/jobs/10625023/software-development-engineer-apprentice-military-veterans",
    "yoe": 4
+  },
+  "amazon:a1863c8a27d1": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-23",
+   "location": "Tempe, Arizona, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer II - AMZ9956913",
+   "url": "https://www.amazon.jobs/en/jobs/10637003/software-dev-engineer-ii-amz9956913"
   },
   "amazon:a1a5fef098c3": {
    "checked_at": "2026-12-21",
@@ -57706,6 +57748,19 @@
    "tier": "experienced",
    "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
    "url": "https://jobs.apple.com/en-us/details/200667514/embedded-5g-4g-cellular-physical-layer-data-path-signal-processing-firmware-engineer"
+  },
+  "apple:1052d244cb52": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-23",
+   "location": "Cupertino",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Development Engineer - Wireless Technologies & Ecosystems",
+   "url": "https://jobs.apple.com/en-us/details/200702834/software-development-engineer-wireless-technologies-ecosystems"
   },
   "apple:110fd749d23a": {
    "company": "Apple",
@@ -419661,7 +419716,7 @@
   },
   "Anthropic": {
    "best": 737,
-   "last": 735,
+   "last": 737,
    "last_ok": "2026-12-23"
   },
   "Anysphere": {
@@ -419671,7 +419726,7 @@
   },
   "Apple": {
    "best": 186,
-   "last": 160,
+   "last": 167,
    "last_ok": "2026-12-23"
   },
   "Applied Intuition": {
@@ -420253,6 +420308,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-23T19:18:32Z",
+ "updated": "2026-12-23T22:04:09Z",
  "version": 1
 }
