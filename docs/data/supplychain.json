@@ -140592,6 +140592,22 @@
    "workplace": "On-site",
    "yoe": 7
   },
+  "saronic:5c98c4ba1743": {
+   "company": "Saronic",
+   "department": "Enterprise Technology",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-23",
+   "location": "Austin, TX",
+   "posted_at": "2026-12-23",
+   "role": "logistics",
+   "source": "ashby",
+   "status": "new",
+   "tier": "mid",
+   "title": "IT Logistics Specialist ",
+   "url": "https://jobs.ashbyhq.com/saronic/2dbd1c94-02f6-480c-a8d9-7d97caa685c5",
+   "workplace": "On-site",
+   "yoe": 2
+  },
   "saronic:606c0ec58818": {
    "company": "Saronic",
    "department": "Manufacturing",
@@ -149509,6 +149525,18 @@
    "tier": "manager",
    "title": "Manager, Supplier Development Engineering ",
    "url": "https://boards.greenhouse.io/spacex/jobs/8933992002?gh_jid=8933992002"
+  },
+  "spacex:719b7f707e94": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-23",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-23",
+   "role": "supply-chain",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "manager",
+   "title": "Supply Chain Planning Manager (Starshield)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8999001002?gh_jid=8999001002"
   },
   "spacex:725c1d99a9c6": {
    "company": "SpaceX",
@@ -170153,6 +170181,7 @@
   },
   "unilever:331be4c0663f": {
    "company": "Unilever",
+   "employer_url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Hoboken-US-HQ/Collaborative-Planning--Forecasting--and-Replenishment--CPFR--Analyst--UFS_R-1190926",
    "first_seen": "2026-12-23",
    "location": "Hoboken, NJ, USA",
    "posted_at": "2026-12-23",
@@ -170283,6 +170312,18 @@
    "tier": "manager",
    "title": "Packaging Procurement Assistant Manager North America – Rigids Support",
    "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Hoboken-US-HQ/Packaging-Procurement-Assistant-Manager-North-America---Rigids-Support_R-1189111-1"
+  },
+  "unilever:d2afb4dd3eeb": {
+   "company": "Unilever",
+   "first_seen": "2026-12-23",
+   "location": "Hoboken US HQ",
+   "posted_at": "2026-12-22",
+   "role": "demand-planning",
+   "source": "workday",
+   "status": "new",
+   "tier": "mid",
+   "title": "Collaborative Planning, Forecasting, and Replenishment (CPFR) Analyst, UFS",
+   "url": "https://unilever.wd3.myworkdayjobs.com/en-US/Unilever_Experienced_Professionals/job/Hoboken-US-HQ/Collaborative-Planning--Forecasting--and-Replenishment--CPFR--Analyst--UFS_R-1190926"
   },
   "unilever:eb71b7a6a8bc": {
    "company": "Unilever",
@@ -185702,12 +185743,12 @@
   },
   "Anduril": {
    "best": 2651,
-   "last": 2649,
+   "last": 2650,
    "last_ok": "2026-12-23"
   },
   "Applied Materials": {
    "best": 470,
-   "last": 108,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Astranis": {
@@ -185717,7 +185758,7 @@
   },
   "Becton Dickinson": {
    "best": 341,
-   "last": 54,
+   "last": 53,
    "last_ok": "2026-12-23"
   },
   "Boeing": {
@@ -185727,22 +185768,22 @@
   },
   "CVS Health": {
    "best": 356,
-   "last": 100,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Carvana": {
    "best": 1843,
-   "last": 1482,
+   "last": 1477,
    "last_ok": "2026-12-23"
   },
   "Coinbase": {
    "best": 286,
-   "last": 218,
+   "last": 215,
    "last_ok": "2026-12-23"
   },
   "Databricks": {
    "best": 929,
-   "last": 727,
+   "last": 724,
    "last_ok": "2026-12-23"
   },
   "DoorDash": {
@@ -185757,12 +185798,12 @@
   },
   "Faire": {
    "best": 82,
-   "last": 67,
+   "last": 68,
    "last_ok": "2026-12-23"
   },
   "Flexport": {
    "best": 230,
-   "last": 229,
+   "last": 230,
    "last_ok": "2026-12-23"
   },
   "Formlabs": {
@@ -185772,7 +185813,7 @@
   },
   "General Mills": {
    "best": 251,
-   "last": 5,
+   "last": 21,
    "last_ok": "2026-12-23"
   },
   "Glossier": {
@@ -185782,32 +185823,32 @@
   },
   "Google": {
    "best": 205,
-   "last": 192,
+   "last": 193,
    "last_ok": "2026-12-23"
   },
   "Gusto": {
    "best": 104,
-   "last": 83,
+   "last": 85,
    "last_ok": "2026-12-23"
   },
   "Illumina": {
    "best": 127,
-   "last": 40,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Instacart": {
    "best": 131,
-   "last": 65,
+   "last": 67,
    "last_ok": "2026-12-23"
   },
   "Land O'Lakes": {
    "best": 138,
-   "last": 20,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 361,
+   "last": 49,
    "last_ok": "2026-12-23"
   },
   "Liquid Death": {
@@ -185817,7 +185858,7 @@
   },
   "Lucid Motors": {
    "best": 621,
-   "last": 615,
+   "last": 614,
    "last_ok": "2026-12-23"
   },
   "Lyft": {
@@ -185827,13 +185868,13 @@
   },
   "Medtronic": {
    "best": 451,
-   "last": 57,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Micron": {
    "best": 324,
-   "last": 0,
-   "last_ok": "2026-12-22"
+   "last": 13,
+   "last_ok": "2026-12-23"
   },
   "Misfits Market": {
    "best": 96,
@@ -185842,7 +185883,7 @@
   },
   "Mondelez": {
    "best": 470,
-   "last": 451,
+   "last": 453,
    "last_ok": "2026-12-23"
   },
   "Nike": {
@@ -185852,7 +185893,7 @@
   },
   "Nuro": {
    "best": 111,
-   "last": 98,
+   "last": 99,
    "last_ok": "2026-12-23"
   },
   "Nvidia": {
@@ -185867,17 +185908,17 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 888,
+   "last": 885,
    "last_ok": "2026-12-23"
   },
   "Oura": {
    "best": 111,
-   "last": 97,
+   "last": 96,
    "last_ok": "2026-12-23"
   },
   "Peloton": {
    "best": 61,
-   "last": 55,
+   "last": 56,
    "last_ok": "2026-12-23"
   },
   "PepsiCo": {
@@ -185887,7 +185928,7 @@
   },
   "Pinterest": {
    "best": 188,
-   "last": 129,
+   "last": 130,
    "last_ok": "2026-12-23"
   },
   "Samsara": {
@@ -185896,18 +185937,18 @@
    "last_ok": "2026-12-23"
   },
   "Saronic": {
-   "best": 341,
-   "last": 340,
+   "best": 345,
+   "last": 345,
    "last_ok": "2026-12-23"
   },
   "SpaceX": {
-   "best": 3628,
-   "last": 3626,
+   "best": 3633,
+   "last": 3633,
    "last_ok": "2026-12-23"
   },
   "Stripe": {
    "best": 794,
-   "last": 724,
+   "last": 726,
    "last_ok": "2026-12-23"
   },
   "Stryker": {
@@ -185922,18 +185963,18 @@
   },
   "Thrive Market": {
    "best": 22,
-   "last": 19,
+   "last": 20,
    "last_ok": "2026-12-23"
   },
   "Tyson Foods": {
    "best": 144,
-   "last": 108,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Unilever": {
    "best": 204,
-   "last": 0,
-   "last_ok": "2026-12-19"
+   "last": 43,
+   "last_ok": "2026-12-23"
   },
   "Verkada": {
    "best": 364,
@@ -185947,15 +185988,15 @@
   },
   "Waymo": {
    "best": 381,
-   "last": 310,
+   "last": 306,
    "last_ok": "2026-12-23"
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 17,
+   "last": 0,
    "last_ok": "2026-12-23"
   }
  },
- "updated": "2026-12-23T17:13:13Z",
+ "updated": "2026-12-23T22:43:56Z",
  "version": 1
 }
