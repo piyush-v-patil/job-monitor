@@ -45,6 +45,19 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4478061765"
   },
+  "1872-consulting:4601c964c669": {
+   "company": "1872 Consulting",
+   "first_seen": "2026-12-24",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Azure DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504860049"
+  },
   "1872-consulting:68f459044ac1": {
    "checked_at": "2026-12-10",
    "closed_at": "2026-12-10",
@@ -2016,6 +2029,22 @@
    "url": "https://jobs.ashbyhq.com/Abridge/c3c523fd-28d4-4e3d-9d02-04eeddb3f4f4",
    "workplace": "Hybrid",
    "yoe": 5
+  },
+  "abridge:19fd0e74623c": {
+   "comp": "$57",
+   "company": "Abridge",
+   "department": "Builder",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-24",
+   "location": "NYC Office",
+   "posted_at": "2026-12-08",
+   "role": "ml-ai",
+   "source": "ashby",
+   "status": "new",
+   "tier": "intern",
+   "title": "Research Scientist Intern",
+   "url": "https://jobs.ashbyhq.com/Abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6",
+   "workplace": "On-site"
   },
   "abridge:2632d4cafd55": {
    "comp": "$221K – $260K",
@@ -5096,6 +5125,18 @@
    "tier": "newgrad",
    "title": "2027 University Graduate - AI Forward Deployed Engineer",
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---AI-Forward-Deployed-Engineer_R172018"
+  },
+  "adobe:b0c77b9bfd55": {
+   "company": "Adobe",
+   "first_seen": "2026-12-24",
+   "location": "San Jose, CA",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "GTM AI Engineer Intern",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509"
   },
   "adobe:b52d1985bd9e": {
    "applied_on": "2026-10-27",
@@ -12079,6 +12120,19 @@
    "title": "Technology Intern - Software Engineering",
    "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501"
   },
+  "ally:1423c05e5b19": {
+   "company": "Ally",
+   "first_seen": "2026-12-24",
+   "location": "Detroit, MI, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504069781"
+  },
   "ally:7eaec7f8ca09": {
    "checked_at": "2026-12-07",
    "closed_at": "2026-12-07",
@@ -13705,6 +13759,19 @@
    "title": "Software Development Engineer, Region Reliability",
    "url": "https://www.linkedin.com/jobs/view/4483689416"
   },
+  "amazon-web-services-aws:890e92b7c769": {
+   "company": "Amazon Web Services (AWS)",
+   "first_seen": "2026-12-24",
+   "location": "New York, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+   "url": "https://www.linkedin.com/jobs/view/4505942387"
+  },
   "amazon-web-services-aws:89eff5a1a7b0": {
    "checked_at": "2026-12-17",
    "company": "Amazon Web Services (AWS)",
@@ -14093,6 +14160,19 @@
    "tier": "experienced",
    "title": "Agentic Data Engineer, Frontier AI Tooling",
    "url": "https://www.linkedin.com/jobs/view/4479231392"
+  },
+  "amazon-web-services-aws:be83d3368d5a": {
+   "company": "Amazon Web Services (AWS)",
+   "first_seen": "2026-12-24",
+   "location": "Arlington, VA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, AWS Data Services, Early Career - 2027 (US)",
+   "url": "https://www.linkedin.com/jobs/view/4505930850"
   },
   "amazon-web-services-aws:bf6466613fb5": {
    "checked_at": "2026-11-24",
@@ -34859,6 +34939,20 @@
    "url": "https://www.amazon.jobs/en/jobs/10543812/software-development-engineer-iii-contribution-and-item-pipelines",
    "yoe": 5
   },
+  "amazon:e55ecd69d162": {
+   "company": "Amazon",
+   "employer_url": "https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027",
+   "first_seen": "2026-12-24",
+   "location": "Bellevue, WA, USA",
+   "posted_at": "2026-12-23",
+   "role": "embedded",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, Robotics Manipulation and Automation - 2027",
+   "url": "https://www.linkedin.com/jobs/view/4505994262"
+  },
   "amazon:e58647730a96": {
    "company": "Amazon",
    "department": "Software Development",
@@ -43386,6 +43480,19 @@
    "title": "Junior Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4474514921"
   },
+  "ametek:6dc0e31e2815": {
+   "company": "AMETEK",
+   "first_seen": "2026-12-24",
+   "location": "Norwood, MA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505964767"
+  },
   "ametek:d4ccfc7f6afb": {
    "checked_at": "2026-12-19",
    "company": "AMETEK",
@@ -43669,6 +43776,19 @@
    "tier": "experienced",
    "title": "Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4498594615"
+  },
+  "amoha-recruitment-services-llc:e5aff9dc8367": {
+   "company": "Amoha Recruitment Services LLC",
+   "first_seen": "2026-12-24",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "SOFTWARE ENGINEER",
+   "url": "https://www.linkedin.com/jobs/view/4503847235"
   },
   "ampacity:df41d41291cd": {
    "checked_at": "2026-12-01",
@@ -47487,6 +47607,18 @@
    "tier": "experienced",
    "title": "Flight Test Engineer - MA",
    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257268007?gh_jid=5257268007"
+  },
+  "anduril:4c607142c300": {
+   "company": "Anduril",
+   "first_seen": "2026-12-24",
+   "location": "Waltham, Massachusetts, United States",
+   "posted_at": "2026-12-23",
+   "role": "solutions",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Forward Deployed Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5336183007?gh_jid=5336183007"
   },
   "anduril:4c8a47094dd8": {
    "company": "Anduril",
@@ -57463,6 +57595,19 @@
    "title": "Machine Learning Algorithm Engineer",
    "url": "https://jobs.apple.com/en-us/details/200689245/machine-learning-algorithm-engineer"
   },
+  "apple:070bcc7eeb81": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Atlanta",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead (Atlanta)",
+   "url": "https://jobs.apple.com/en-us/details/200702825/ml-data-operations-lead-atlanta"
+  },
   "apple:071478391136": {
    "company": "Apple",
    "department": "Software and Services",
@@ -57606,6 +57751,19 @@
    "title": "Software Development Engineer in Test",
    "url": "https://jobs.apple.com/en-us/details/200699875/software-development-engineer-in-test"
   },
+  "apple:0bdee18f0ed0": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Philadelphia",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead (Philadelphia)",
+   "url": "https://jobs.apple.com/en-us/details/200702798/ml-data-operations-lead-philadelphia"
+  },
   "apple:0c7823f98e78": {
    "company": "Apple",
    "department": "Software and Services",
@@ -57748,6 +57906,19 @@
    "tier": "experienced",
    "title": "Embedded 5G/4G Cellular Physical Layer Data Path Signal Processing Firmware Engineer",
    "url": "https://jobs.apple.com/en-us/details/200667514/embedded-5g-4g-cellular-physical-layer-data-path-signal-processing-firmware-engineer"
+  },
+  "apple:0fe1d314ee65": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Tempe",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead  (Tempe)",
+   "url": "https://jobs.apple.com/en-us/details/200702829/ml-data-operations-lead-tempe"
   },
   "apple:1052d244cb52": {
    "company": "Apple",
@@ -58542,6 +58713,19 @@
    "title": "Embedded Software Infrastructure Engineer",
    "url": "https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer"
   },
+  "apple:22196b1f6f99": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "New York City",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead (New York)",
+   "url": "https://jobs.apple.com/en-us/details/200702805/ml-data-operations-lead-new-york"
+  },
   "apple:22563e3cfafc": {
    "company": "Apple",
    "department": "Corporate Functions",
@@ -59322,6 +59506,19 @@
    "tier": "experienced",
    "title": "ISE, Incubation - Software Development Engineer - Proactive",
    "url": "https://jobs.apple.com/en-us/details/200695596/ise-incubation-software-development-engineer-proactive"
+  },
+  "apple:35c628d5e20e": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Tempe",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead  (Tempe)",
+   "url": "https://jobs.apple.com/en-us/details/200702830/ml-data-operations-lead-tempe"
   },
   "apple:360fb30f9569": {
    "company": "Apple",
@@ -61155,6 +61352,19 @@
    "title": "Embedded QA Engineer - Camera,  ISP FW & Driver",
    "url": "https://jobs.apple.com/en-us/details/200690499/embedded-qa-engineer-camera-isp-fw-driver"
   },
+  "apple:731b447a77b0": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Atlanta",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead (Atlanta)",
+   "url": "https://jobs.apple.com/en-us/details/200702823/ml-data-operations-lead-atlanta"
+  },
   "apple:734afa807f9f": {
    "company": "Apple",
    "department": "Software and Services",
@@ -61895,6 +62105,19 @@
    "tier": "experienced",
    "title": "Software Engineer, App Store Frameworks",
    "url": "https://jobs.apple.com/en-us/details/200674464/software-engineer-app-store-frameworks"
+  },
+  "apple:86b0f4ebd12d": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Santa Clara",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead  (SCV)",
+   "url": "https://jobs.apple.com/en-us/details/200702581/ml-data-operations-lead-scv"
   },
   "apple:86e81c9f048a": {
    "company": "Apple",
@@ -63119,6 +63342,19 @@
    "title": "Software Development Engineer Test - Customer Systems ",
    "url": "https://jobs.apple.com/en-us/details/200700043/software-development-engineer-test-customer-systems"
   },
+  "apple:a7d40017eca2": {
+   "company": "Apple",
+   "department": "Hardware",
+   "first_seen": "2026-12-24",
+   "location": "Santa Clara",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "ML Data Operations - Lead  (SCV)",
+   "url": "https://jobs.apple.com/en-us/details/200702827/ml-data-operations-lead-scv"
+  },
   "apple:a859043014e3": {
    "company": "Apple",
    "department": "Hardware",
@@ -63325,6 +63561,19 @@
    "tier": "intern",
    "title": "AI/ML Resident - Multimodal Intelligence 🎓",
    "url": "https://jobs.apple.com/en-us/details/200700448"
+  },
+  "apple:af1cd752c387": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-24",
+   "location": "Sunnyvale",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior 3D Production Artist, Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200702849/junior-3d-production-artist-vision-products-software"
   },
   "apple:af251d2bb8b3": {
    "company": "Apple",
@@ -64522,6 +64771,19 @@
    "title": "Graphics Software Engineer",
    "url": "https://jobs.apple.com/en-us/details/200695611/graphics-software-engineer"
   },
+  "apple:d3321ebcf290": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-24",
+   "location": "Cupertino",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Wireless Software Development Engineer, Wireless Technologies & Ecosystems",
+   "url": "https://jobs.apple.com/en-us/details/200702844/wireless-software-development-engineer-wireless-technologies-ecosystems"
+  },
   "apple:d36368cdd053": {
    "company": "Apple",
    "department": "Software and Services",
@@ -64534,6 +64796,19 @@
    "tier": "experienced",
    "title": "Location Software Engineer",
    "url": "https://jobs.apple.com/en-us/details/200690587/location-software-engineer"
+  },
+  "apple:d37196c61f16": {
+   "company": "Apple",
+   "department": "Software and Services",
+   "first_seen": "2026-12-24",
+   "location": "Sunnyvale",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "RealityKit Framework Engineer, Vision Products Software",
+   "url": "https://jobs.apple.com/en-us/details/200702527/realitykit-framework-engineer-vision-products-software"
   },
   "apple:d3d0682ddba9": {
    "company": "Apple",
@@ -70074,6 +70349,19 @@
    "title": "Software Engineer I",
    "url": "https://www.linkedin.com/jobs/view/4479137392"
   },
+  "arch-systems-llc:a6b8a8c5bbd4": {
+   "company": "Arch Systems, LLC",
+   "first_seen": "2026-12-24",
+   "location": "Washington DC-Baltimore Area",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead DevOps and Cloud Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505426056"
+  },
   "arch:2ad1d119c0ce": {
    "company": "Arch",
    "first_seen": "2026-09-03",
@@ -71337,6 +71625,19 @@
    "tier": "experienced",
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4490941804"
+  },
+  "argonne-national-laboratory:41bfca17cb9c": {
+   "company": "Argonne National Laboratory",
+   "first_seen": "2026-12-24",
+   "location": "Lemont, IL, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Assistant Software Engineer, Data Systems",
+   "url": "https://www.linkedin.com/jobs/view/4504914009"
   },
   "argonne-national-laboratory:57ba61341ba1": {
    "checked_at": "2026-11-28",
@@ -73976,6 +74277,19 @@
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479757635"
   },
+  "atlassian:58ed4282ad7d": {
+   "company": "Atlassian",
+   "first_seen": "2026-12-24",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Infrastructure Engineer, DX",
+   "url": "https://www.linkedin.com/jobs/view/4503131767"
+  },
   "atlassian:649bec480f46": {
    "checked_at": "2026-12-21",
    "company": "Atlassian",
@@ -74666,6 +74980,19 @@
    "tier": "newgrad",
    "title": "Software Engineer New Grad",
    "url": "https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e/application?embed=true"
+  },
+  "auria-space:3c5e6c577105": {
+   "company": "Auria Space",
+   "first_seen": "2026-12-24",
+   "location": "Colorado Springs, CO, USA",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505423497"
   },
   "auria-space:6f18facb4df5": {
    "checked_at": "2026-12-22",
@@ -78766,6 +79093,19 @@
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4463112774"
   },
+  "baseten:5ba06b8d1eac": {
+   "company": "Baseten",
+   "first_seen": "2026-12-24",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-23",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Frontend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503839871"
+  },
   "baseten:619eec3d8adb": {
    "checked_at": "2026-12-22",
    "company": "Baseten",
@@ -78809,6 +79149,19 @@
    "tier": "experienced",
    "title": "Software Engineer - Infrastructure",
    "url": "https://www.linkedin.com/jobs/view/4377873963"
+  },
+  "baseten:e1f34426af37": {
+   "company": "Baseten",
+   "first_seen": "2026-12-24",
+   "location": "San Francisco, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Frontend Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503835869"
   },
   "basis:2a8eba5d146e": {
    "checked_at": "2026-11-28",
@@ -97880,6 +98233,19 @@
    "title": "Junior Full Stack Software Engineer",
    "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/Newark-NJ/Full-Stack-Software-Engineer--Hybrid-_JR1086388"
   },
+  "broadridge:fc34a33f8b89": {
+   "company": "Broadridge",
+   "first_seen": "2026-12-24",
+   "location": "Newark, NJ, USA",
+   "posted_at": "2026-12-24",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Software Engineer (Hybrid)",
+   "url": "https://www.linkedin.com/jobs/view/4504956066"
+  },
   "broadway-com:5e6106fd78e5": {
    "checked_at": "2026-11-26",
    "closed_at": "2026-11-26",
@@ -102637,6 +103003,19 @@
    "title": "Health Data Research Scientist",
    "url": "https://www.linkedin.com/jobs/view/4497216720"
   },
+  "calpion-inc:fbba104ae802": {
+   "company": "Calpion Inc.",
+   "first_seen": "2026-12-24",
+   "location": "Addison, TX, USA",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI Engineering Intern (Python & Agentic AI)",
+   "url": "https://www.linkedin.com/jobs/view/4505996394"
+  },
   "caltech:a628c83fe9d4": {
    "checked_at": "2026-11-27",
    "closed_at": "2026-11-27",
@@ -102664,6 +103043,19 @@
    "tier": "newgrad",
    "title": "Junior Software Developer - Print & Packaging",
    "url": "https://calyxcontainers.applytojob.com/apply/HHSphZTCc2/Junior-Software-Developer-Print-Packaging"
+  },
+  "cambia-health-solutions:05ec66a058bb": {
+   "company": "Cambia Health Solutions",
+   "first_seen": "2026-12-24",
+   "location": "Boise, ID, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Platform Infrastructure Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504040704"
   },
   "cambia-health-solutions:5998e934b511": {
    "checked_at": "2026-11-27",
@@ -112239,6 +112631,20 @@
    "title": "AI Engineer 5 (Gen AI Platform Services: Agentic AI, Guardrails, Evaluation)",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/AI-Engineer-5--Gen-AI-Platform-Services--Agentic-AI--Guardrails--Evaluation-_R1003152-1"
   },
+  "capital-one:95cb4ec700fe": {
+   "company": "Capital One",
+   "employer_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Security-Engineer-4_R1008056-1",
+   "first_seen": "2026-12-24",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer 4",
+   "url": "https://www.linkedin.com/jobs/view/4505968292"
+  },
   "capital-one:95e3c11b066f": {
    "company": "Capital One",
    "first_seen": "2026-10-01",
@@ -118705,6 +119111,19 @@
    "title": "Frontend Developer",
    "url": "https://www.linkedin.com/jobs/view/4479112205"
   },
+  "carex-consulting-group:8f2e5fefcec6": {
+   "company": "Carex Consulting Group",
+   "first_seen": "2026-12-24",
+   "location": "Bethesda, MD, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503563000"
+  },
   "cargill:43dc8ada73eb": {
    "checked_at": "2026-12-15",
    "closed_at": "2026-12-15",
@@ -120085,6 +120504,19 @@
    "title": "EDI IT Software Developer Intern",
    "url": "https://www.linkedin.com/jobs/view/4470198656"
   },
+  "cencora:78fbe9ebf8d0": {
+   "company": "Cencora",
+   "first_seen": "2026-12-24",
+   "location": "United, PA, USA",
+   "posted_at": "2026-12-23",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Engineer I, Full-Stack Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4504941315"
+  },
   "cencora:7ba3c554124e": {
    "company": "Cencora",
    "first_seen": "2026-09-25",
@@ -121226,6 +121658,19 @@
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4474484592"
   },
+  "cfs:524b0c503f6d": {
+   "company": "CFS",
+   "first_seen": "2026-12-24",
+   "location": "Madison, WI, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Information Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503838298"
+  },
   "cgi:0908e8539aa0": {
    "checked_at": "2026-12-20",
    "company": "CGI",
@@ -121343,6 +121788,19 @@
    "title": "Databricks Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4462741073"
   },
+  "cgi:3bd41ada1d67": {
+   "company": "CGI",
+   "first_seen": "2026-12-24",
+   "location": "Prince George's County, MD, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud Platform Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505621537"
+  },
   "cgi:3c0b53526646": {
    "checked_at": "2026-12-17",
    "company": "CGI",
@@ -121400,6 +121858,19 @@
    "tier": "experienced",
    "title": "AWS AI/Data Engineer *",
    "url": "https://www.linkedin.com/jobs/view/4473017042"
+  },
+  "cgi:54e2a05b9b63": {
+   "company": "CGI",
+   "first_seen": "2026-12-24",
+   "location": "Lebanon, VA, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505962866"
   },
   "cgi:5d5047304b25": {
    "checked_at": "2026-12-23",
@@ -122730,6 +123201,19 @@
    "tier": "experienced",
    "title": "Mid Cloud DevOps Engineer – Kubernetes",
    "url": "https://www.linkedin.com/jobs/view/4502795026"
+  },
+  "cherokee-federal:a99a7201f578": {
+   "company": "Cherokee Federal",
+   "first_seen": "2026-12-24",
+   "location": "Washington DC-Baltimore Area",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud DevOps Engineer – Kubernetes",
+   "url": "https://www.linkedin.com/jobs/view/4504693085"
   },
   "cherokee-federal:e362e76dc45f": {
    "checked_at": "2026-11-29",
@@ -129878,6 +130362,19 @@
    "title": "Software Engineer Intern",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958"
   },
+  "cloudshape:4ec1fb67614d": {
+   "company": "Cloudshape",
+   "first_seen": "2026-12-24",
+   "location": "Washington, DC, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Azure Engineer / Cloud DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503195951"
+  },
   "clover:2b99c7c1b366": {
    "checked_at": "2026-12-16",
    "company": "Clover",
@@ -130924,6 +131421,18 @@
    "tier": "experienced",
    "title": "Software Engineer, Backend",
    "url": "https://www.linkedin.com/jobs/view/4475395417"
+  },
+  "cognitiv:ad0b6537ad03": {
+   "company": "Cognitiv",
+   "first_seen": "2026-12-24",
+   "location": "San Mateo, CA",
+   "posted_at": "2026-12-24",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Machine Learning Engineer New Grad - Features",
+   "url": "https://job-boards.greenhouse.io/cognitiv/jobs/4567394009"
   },
   "cognitiv:d7dda3403786": {
    "company": "Cognitiv",
@@ -135482,6 +135991,19 @@
    "tier": "experienced",
    "title": "Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4479436150"
+  },
+  "cornell-fitness-centers:b5d5a66fb9e4": {
+   "company": "Cornell Fitness Centers",
+   "first_seen": "2026-12-24",
+   "location": "Newport News, VA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4503856571"
   },
   "cornerstone-defense:d972ad45c2c8": {
    "checked_at": "2026-12-09",
@@ -142842,6 +143364,18 @@
    "tier": "newgrad",
    "title": "Programmer Analyst - (entry-level data analyst/data scientist) Marketing Analytics",
    "url": "https://www.linkedin.com/jobs/view/4475897672"
+  },
+  "datalab-usa:c0fe7ac23633": {
+   "company": "Datalab USA",
+   "first_seen": "2026-12-24",
+   "location": "Germantown, MD",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Production Programmer – Entry Level SQL Developer",
+   "url": "https://jobs.lever.co/datalabusa/48aee321-77e5-41f2-b847-06274c190c28/apply"
   },
   "datalab-usa:c9ecd20e51a7": {
    "company": "Datalab USA",
@@ -152387,6 +152921,19 @@
    "tier": "intern",
    "title": "Software Engineer Intern",
    "url": "https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/NYC---1211-Ave-of-the-Americas/Summer-2027-Internship-Program---Software-Engineering-Intern_Job_Req_55891"
+  },
+  "dow:096b9fad8517": {
+   "company": "Dow",
+   "first_seen": "2026-12-24",
+   "location": "Midland, MI, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Associate Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503582010"
   },
   "dpr-construction:18f13495f4f3": {
    "checked_at": "2026-12-22",
@@ -165305,6 +165852,18 @@
    "title": "Machine Learning Engineer",
    "url": "https://www.linkedin.com/jobs/view/4504103762"
   },
+  "evolve-technology:0fd20711cf84": {
+   "company": "Evolve Technology",
+   "first_seen": "2026-12-24",
+   "location": "Waltham, MA",
+   "posted_at": "2026-12-24",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+   "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply"
+  },
   "evolve-technology:1fa1b3a2410a": {
    "company": "Evolve Technology",
    "first_seen": "2026-12-19",
@@ -166839,6 +167398,19 @@
    "tier": "experienced",
    "title": "Machine Learning Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4472128056"
+  },
+  "expediteinfotech-inc:852c7a6dea96": {
+   "company": "ExpediteInfoTech, Inc.",
+   "first_seen": "2026-12-24",
+   "location": "San Diego, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Entry Level Data Scientist I - Active Secret",
+   "url": "https://www.linkedin.com/jobs/view/4503830504"
   },
   "expedition-technology:2cfa26b37e0d": {
    "checked_at": "2026-12-23",
@@ -175268,6 +175840,19 @@
    "title": "Lead Software Engineer - Backend",
    "url": "https://www.linkedin.com/jobs/view/4413732329"
   },
+  "freshworks:bc6100541243": {
+   "company": "Freshworks",
+   "first_seen": "2026-12-24",
+   "location": "San Mateo, CA, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Software Engineer - Site Reliability",
+   "url": "https://www.linkedin.com/jobs/view/4496393955"
+  },
   "frontdoor-inc:ef0a2c8de850": {
    "checked_at": "2026-11-22",
    "closed_at": "2026-11-22",
@@ -175383,6 +175968,18 @@
    "tier": "experienced",
    "title": "Software Engineer III – Open Banking",
    "url": "https://www.linkedin.com/jobs/view/4444502196"
+  },
+  "frost:4484d11f0fa7": {
+   "company": "Frost",
+   "first_seen": "2026-12-24",
+   "location": "5 locationsHouston, TX; Austin, TX; Dallas, TX; San Antonio, TX; Fort Worth, TX",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1 - Financial Crimes",
+   "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568"
   },
   "frost:69e71b986402": {
    "checked_at": "2026-12-23",
@@ -183916,6 +184513,18 @@
    "title": "IT Software Engineer, Digital Information",
    "url": "https://www.linkedin.com/jobs/view/4494684142"
   },
+  "genuine-parts-company:5867a52fd32f": {
+   "company": "Genuine Parts Company",
+   "first_seen": "2026-12-24",
+   "location": "Birmingham, AL",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1",
+   "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Birmingham-AL-USA/Software-Engineer-I_R26_0000041860"
+  },
   "genworth-financial:2e460285116d": {
    "company": "Genworth Financial",
    "first_seen": "2026-09-14",
@@ -184788,6 +185397,20 @@
    "tier": "newgrad",
    "title": "Research Engineer 1 - AI / Machine Learning - Jain Lab",
    "url": "https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/Research-Engineer--ai--I-II-or-III---Jain-Lab_REQ-3845"
+  },
+  "glassbox:7218f1879108": {
+   "company": "Glassbox",
+   "first_seen": "2026-12-24",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "SRE - Remote",
+   "url": "https://www.linkedin.com/jobs/view/4468258738",
+   "workplace": "Remote"
   },
   "glasslake-formerly-luzid:0d8d22151cf0": {
    "checked_at": "2026-11-29",
@@ -186947,6 +187570,19 @@
    "tier": "intern",
    "title": "Software Engineer Intern",
    "url": "https://ats.rippling.com/golden/jobs/2ba326f7-9259-47df-9f54-bef4ce5c5fb5"
+  },
+  "goldman-lloyds:cb64ed3cbb73": {
+   "company": "Goldman Lloyds",
+   "first_seen": "2026-12-24",
+   "location": "New York City Metropolitan Area",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "UI Software Engineer – Trading Systems",
+   "url": "https://www.linkedin.com/jobs/view/4503183472"
   },
   "goldman-lloyds:e4cb5f623b12": {
    "checked_at": "2026-12-08",
@@ -196248,6 +196884,18 @@
    "title": "Claims Lab Developer Intern – Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4484285495"
   },
+  "greatamerica-financial-services:cd989b08056b": {
+   "company": "GreatAmerica Financial Services",
+   "first_seen": "2026-12-24",
+   "location": "Cedar Rapids, IA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1",
+   "url": "https://greatamerica.wd12.myworkdayjobs.com/en-US/greatamericacareers/job/Cedar-Rapids-IA/Software-Engineer-I_JR1279-1"
+  },
   "greatamerica:0d123075990a": {
    "checked_at": "2026-11-23",
    "closed_at": "2026-11-23",
@@ -196262,6 +196910,19 @@
    "tier": "intern",
    "title": "Software Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4463053865"
+  },
+  "greatamerica:4cbfde91aa02": {
+   "company": "GreatAmerica",
+   "first_seen": "2026-12-24",
+   "location": "Cedar Rapids, IA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer I",
+   "url": "https://www.linkedin.com/jobs/view/4504939085"
   },
   "greatamerica:7cfd0eee6e3e": {
    "checked_at": "2026-12-11",
@@ -200785,6 +201446,19 @@
    "tier": "experienced",
    "title": "Junior Java Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4469012992"
+  },
+  "haystack:8c38a73aaf7f": {
+   "company": "Haystack",
+   "first_seen": "2026-12-24",
+   "location": "USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504601549"
   },
   "haystack:8f342d43a461": {
    "checked_at": "2026-11-25",
@@ -208358,6 +209032,19 @@
    "tier": "experienced",
    "title": "AI Engineer",
    "url": "https://www.linkedin.com/jobs/view/4483423222"
+  },
+  "humanworks8:9acd6cd8b035": {
+   "company": "humanworks8",
+   "first_seen": "2026-12-24",
+   "location": "Miami, FL, USA",
+   "posted_at": "2026-12-22",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Machine Learning Engineer - Model Development, The Mark Intelligence Group",
+   "url": "https://www.linkedin.com/jobs/view/4504493718"
   },
   "humble-robotics:8782cdfbbad2": {
    "checked_at": "2026-12-01",
@@ -216669,6 +217356,20 @@
    "title": "Software Engineer Intern",
    "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Engineering---Intern--Bachelor-s_JR0286834"
   },
+  "intel:7bc4aab465db": {
+   "company": "Intel",
+   "employer_url": "https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0283073",
+   "first_seen": "2026-12-24",
+   "location": "Folsom, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "GPU Software Development Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504925576"
+  },
   "intel:7c4a0e2e709a": {
    "company": "Intel",
    "first_seen": "2026-09-25",
@@ -217792,6 +218493,19 @@
    "title": "Software Engineer Level 0",
    "url": "https://www.linkedin.com/jobs/view/4491555886"
   },
+  "interlock-systems-inc:bee57e0cc0c6": {
+   "company": "Interlock Systems Inc.",
+   "first_seen": "2026-12-24",
+   "location": "Cambridge, MA, USA",
+   "posted_at": "2026-12-22",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI Engineering Intern (Spring 2027)",
+   "url": "https://www.linkedin.com/jobs/view/4504472117"
+  },
   "intermountain-health:33f904e149ab": {
    "checked_at": "2026-12-22",
    "company": "Intermountain Health",
@@ -218373,6 +219087,19 @@
    "tier": "intern",
    "title": "Computer Vision Engineer Intern 🎓",
    "url": "https://jobs.smartrecruiters.com/Intuitive/744000165830379"
+  },
+  "intuitive:1217a9125b7f": {
+   "company": "Intuitive",
+   "first_seen": "2026-12-24",
+   "location": "Sunnyvale, CA, USA",
+   "posted_at": "2026-12-22",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Computer Vision Software Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4505454171"
   },
   "intuitive:9edaf0089eaa": {
    "checked_at": "2026-11-30",
@@ -224475,6 +225202,19 @@
    "title": "Software Engineer II - Python, Databricks, ETL",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210798585"
   },
+  "jp-morgan-chase:03cd5b8e2ae6": {
+   "company": "JP Morgan Chase",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-24",
+   "location": "Jersey City, NJ, United States",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer III- Mainframe",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812298"
+  },
   "jp-morgan-chase:04d869c0e934": {
    "company": "JP Morgan Chase",
    "department": "Software Engineering",
@@ -226410,6 +227150,19 @@
    "tier": "experienced",
    "title": "Software Engineer [Multiple Position Available]",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807553"
+  },
+  "jp-morgan-chase:3d0d31045a15": {
+   "company": "JP Morgan Chase",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-24",
+   "location": "OH, United States",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Lead Software Engineer: DevOps & Infrastructure",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785531"
   },
   "jp-morgan-chase:3d73c28cff36": {
    "company": "JP Morgan Chase",
@@ -232427,6 +233180,19 @@
    "title": "Software Engineer III -Java with Agentic AI",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816070"
   },
+  "jp-morgan-chase:d9aef8cf06fe": {
+   "company": "JP Morgan Chase",
+   "department": "Software Engineering",
+   "first_seen": "2026-12-24",
+   "location": "Jersey City, NJ, United States; Columbus, OH, United States",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Java / AWS Lead Software Engineer",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815558"
+  },
   "jp-morgan-chase:da159634d935": {
    "company": "JP Morgan Chase",
    "department": "Software Engineering",
@@ -234275,6 +235041,19 @@
    "tier": "experienced",
    "title": "DevOps Software Engineer III",
    "url": "https://www.linkedin.com/jobs/view/4475316076"
+  },
+  "jpmorganchase:2605218f73a8": {
+   "company": "JPMorganChase",
+   "first_seen": "2026-12-24",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-23",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Backend Software Engineer III - JAVA/Springboot",
+   "url": "https://www.linkedin.com/jobs/view/4505934359"
   },
   "jpmorganchase:28951a3eb02a": {
    "checked_at": "2026-11-26",
@@ -242873,6 +243652,19 @@
    "title": "Software Engineer",
    "url": "https://www.linkedin.com/jobs/view/4488922800"
   },
+  "leidos:9f6a75582cd0": {
+   "company": "Leidos",
+   "first_seen": "2026-12-24",
+   "location": "Lawton, OK, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Defensive Cyber Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505924176"
+  },
   "leidos:a033fea3fd5a": {
    "checked_at": "2026-12-17",
    "closed_at": "2026-12-17",
@@ -245813,6 +246605,19 @@
    "tier": "newgrad",
    "title": "Software Engineer - Early Career",
    "url": "https://www.linkedin.com/jobs/view/4477089376"
+  },
+  "lockheed-martin:15aac7dc9687": {
+   "company": "Lockheed Martin",
+   "first_seen": "2026-12-24",
+   "location": "Manassas, VA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer- Early Career",
+   "url": "https://www.linkedin.com/jobs/view/4503817712"
   },
   "lockheed-martin:15f83fdc1305": {
    "checked_at": "2026-11-26",
@@ -251369,6 +252174,19 @@
    "title": "Site Reliability Engineer",
    "url": "https://www.linkedin.com/jobs/view/4470890161"
   },
+  "mastech:6ee33a7063e6": {
+   "company": "Mastech",
+   "first_seen": "2026-12-24",
+   "location": "Quincy, MA, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503844490"
+  },
   "mastech:bc6b05291820": {
    "checked_at": "2026-12-20",
    "company": "Mastech",
@@ -255986,6 +256804,19 @@
    "tier": "intern",
    "title": "Software Engineering Intern",
    "url": "https://www.linkedin.com/jobs/view/4476585579"
+  },
+  "meta:a4cadb6077a7": {
+   "company": "Meta",
+   "first_seen": "2026-12-24",
+   "location": "Seattle, WA, USA",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Intern, Machine Learning (PhD)",
+   "url": "https://www.linkedin.com/jobs/view/4476592189"
   },
   "meta:aaa68ed274b1": {
    "checked_at": "2026-12-19",
@@ -265573,6 +266404,19 @@
    "title": "Software Engineer Intern - Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4472081272"
   },
+  "motorola-solutions:ea1f0b3db665": {
+   "company": "Motorola Solutions",
+   "first_seen": "2026-12-24",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505473682"
+  },
   "motorola-solutions:edb812acf5b2": {
    "company": "Motorola Solutions",
    "first_seen": "2026-12-10",
@@ -265584,6 +266428,18 @@
    "tier": "intern",
    "title": "Audio Software Engineering Intern",
    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567"
+  },
+  "motorola-solutions:f9cae5ddf897": {
+   "company": "Motorola Solutions",
+   "first_seen": "2026-12-24",
+   "location": "Schaumburg, IL",
+   "posted_at": "2026-12-23",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Scientist Intern",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914"
   },
   "motorola-solutions:fd0f693bddaf": {
    "company": "Motorola Solutions",
@@ -270676,6 +271532,18 @@
    "title": "Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4470981232"
   },
+  "neurocrine-biosciences:c7d859dd0223": {
+   "company": "Neurocrine Biosciences",
+   "first_seen": "2026-12-24",
+   "location": "San Diego, CA",
+   "posted_at": "2026-12-23",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Clinical Solutions Data Engineering Intern",
+   "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597"
+  },
   "new-edge-associates-a-talent-acquisition-firm:e2018d3402c1": {
    "checked_at": "2026-12-04",
    "closed_at": "2026-12-04",
@@ -272367,6 +273235,19 @@
    "tier": "experienced",
    "title": "Research Scientist, Decision Science and Supply Chain Optimization",
    "url": "https://www.linkedin.com/jobs/view/4503997946"
+  },
+  "nj-transit:ddc2e20f660c": {
+   "company": "NJ TRANSIT",
+   "first_seen": "2026-12-24",
+   "location": "Newark, NJ, USA",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505485070"
   },
   "njf-global-holdings-ltd:097b139f3161": {
    "checked_at": "2026-12-04",
@@ -274089,6 +274970,19 @@
    "tier": "experienced",
    "title": "Calling all Embedded Software Engineers!",
    "url": "https://www.linkedin.com/jobs/view/4474128069"
+  },
+  "northrop-grumman:1b5a9a033980": {
+   "company": "Northrop Grumman",
+   "first_seen": "2026-12-24",
+   "location": "Redondo Beach, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Front-End SW Engineer (Human Computer Interface) - Level 2 or 3 (AHT)",
+   "url": "https://www.linkedin.com/jobs/view/4503857635"
   },
   "northrop-grumman:1d86b75b410b": {
    "company": "Northrop Grumman",
@@ -280402,6 +281296,20 @@
    "title": "Deep Learning Framework Communications Engineer - New College Grad 2026",
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Framework-Communications-Engineer---New-College-Grad-2026_JR2026129-1"
   },
+  "nvidia:8edcbac7b47c": {
+   "company": "NVIDIA",
+   "employer_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573",
+   "first_seen": "2026-12-24",
+   "location": "Santa Clara, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "System Software Engineer - New College Grad 2027",
+   "url": "https://www.linkedin.com/jobs/view/4504644796"
+  },
   "nvidia:8f04391accb3": {
    "company": "Nvidia",
    "first_seen": "2026-10-06",
@@ -282735,6 +283643,19 @@
    "title": "Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4470021386"
   },
+  "ohio-cat:ed2d3e20a84c": {
+   "company": "Ohio Cat",
+   "first_seen": "2026-12-24",
+   "location": "Broadview Heights, OH, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cybersecurity Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503848961"
+  },
   "ohio-cat:fe288646fc87": {
    "checked_at": "2026-12-05",
    "closed_at": "2026-12-05",
@@ -283739,6 +284660,19 @@
    "tier": "experienced",
    "title": "Cloud Security Engineer II",
    "url": "https://www.linkedin.com/jobs/view/4503334532"
+  },
+  "open-systems-technologies-corporation:a6bc23fdee73": {
+   "company": "Open Systems Technologies Corporation",
+   "first_seen": "2026-12-24",
+   "location": "Huntsville, AL, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505426703"
   },
   "open-systems-technologies:1323da2b0fe6": {
    "checked_at": "2026-11-23",
@@ -292434,6 +293368,18 @@
    "title": "Software Developer – Oracle Health CCL / SQL",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352187"
   },
+  "oracle:6b24b144685a": {
+   "company": "Oracle",
+   "first_seen": "2026-12-24",
+   "location": "Kansas City, MO, United States",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Developer 3",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355374"
+  },
   "oracle:6bc047002adf": {
    "company": "Oracle",
    "first_seen": "2026-10-27",
@@ -292838,6 +293784,18 @@
    "title": "Network Developer 4 - AI Infrastructure, Network Operations",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350576"
   },
+  "oracle:ac68bd8a18c1": {
+   "company": "Oracle",
+   "first_seen": "2026-12-24",
+   "location": "Austin, TX, United States",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Developer 3",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355380"
+  },
   "oracle:ac88a40291d4": {
    "company": "Oracle",
    "first_seen": "2026-12-17",
@@ -293042,6 +294000,18 @@
    "tier": "experienced",
    "title": "Software Developer 2",
    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350540"
+  },
+  "oracle:e032d16929fd": {
+   "company": "Oracle",
+   "first_seen": "2026-12-24",
+   "location": "Austin, TX, United States",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Developer 2",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/355370"
   },
   "oracle:e136d0682e05": {
    "checked_at": "2026-11-23",
@@ -293896,6 +294866,18 @@
    "title": "Infrastructure Engineer",
    "url": "https://www.linkedin.com/jobs/view/4436700672"
   },
+  "overview-energy:fe9892877b36": {
+   "company": "Overview Energy",
+   "first_seen": "2026-12-24",
+   "location": "Ashburn, VA",
+   "posted_at": "2026-12-23",
+   "role": "embedded",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Embedded Systems Intern",
+   "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true"
+  },
   "ovivo:2587b632c608": {
    "checked_at": "2026-11-26",
    "closed_at": "2026-11-26",
@@ -293925,6 +294907,19 @@
    "tier": "experienced",
    "title": "Enterprise Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4473042541"
+  },
+  "oxy:9f3166e63c04": {
+   "company": "Oxy",
+   "first_seen": "2026-12-24",
+   "location": "Houston, TX, USA",
+   "posted_at": "2026-12-22",
+   "role": "fullstack",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full-Stack Software Engineer (University Relations)",
+   "url": "https://www.linkedin.com/jobs/view/4494574381"
   },
   "p-l-marketing-inc:7d2539455308": {
    "checked_at": "2026-12-20",
@@ -303105,6 +304100,19 @@
    "title": "Software Engineering Intern - Technology Analyst",
    "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745"
   },
+  "pinecone:e42346841c36": {
+   "company": "Pinecone",
+   "first_seen": "2026-12-24",
+   "location": "New York, NY, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer II",
+   "url": "https://www.linkedin.com/jobs/view/4504932694"
+  },
   "pineq-lab-technology:4970a7b832e1": {
    "checked_at": "2026-12-07",
    "closed_at": "2026-12-07",
@@ -303907,6 +304915,19 @@
    "tier": "experienced",
    "title": "DevOps Engineer - Secret Cleared",
    "url": "https://www.linkedin.com/jobs/view/4494737423"
+  },
+  "piper-companies:e8e0cd3a591d": {
+   "company": "Piper Companies",
+   "first_seen": "2026-12-24",
+   "location": "McLean, VA, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer (SRE) – Kubernetes Platform",
+   "url": "https://www.linkedin.com/jobs/view/4504082264"
   },
   "piper-sandler:0beedac8d9db": {
    "company": "Piper Sandler",
@@ -306381,6 +307402,19 @@
    "tier": "experienced",
    "title": "Junior Software Developer with Security Clearance",
    "url": "https://www.linkedin.com/jobs/view/4478056582"
+  },
+  "prescient-edge:2db7131a7976": {
+   "company": "Prescient Edge",
+   "first_seen": "2026-12-24",
+   "location": "Kiln, MS, USA",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Software Developer",
+   "url": "https://www.linkedin.com/jobs/view/4505461221"
   },
   "prescient-edge:49d89876f2ce": {
    "checked_at": "2026-12-01",
@@ -309626,6 +310660,19 @@
    "tier": "experienced",
    "title": "Associate Data Scientist",
    "url": "https://www.linkedin.com/jobs/view/4500180050"
+  },
+  "qualcomm:607ba1a82ac9": {
+   "company": "Qualcomm",
+   "first_seen": "2026-12-24",
+   "location": "San Diego, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Associate Data Scientist_Supply Chain Analytics & AI",
+   "url": "https://www.linkedin.com/jobs/view/4504699642"
   },
   "qualcomm:6a266c31bac5": {
    "checked_at": "2026-12-17",
@@ -320427,6 +321474,19 @@
    "title": "Software Engineering Intern - Design Automation (Spring 2027 Co-Op)",
    "url": "https://www.linkedin.com/jobs/view/4469991636"
   },
+  "rivian:c4aa2a215bbb": {
+   "company": "Rivian",
+   "first_seen": "2026-12-24",
+   "location": "Atlanta, GA, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer, Platform SRE",
+   "url": "https://www.linkedin.com/jobs/view/4497608084"
+  },
   "rivian:cccf4d56b556": {
    "checked_at": "2026-12-22",
    "company": "Rivian",
@@ -322558,6 +323618,19 @@
    "tier": "experienced",
    "title": "Cybersecurity Engineer II - Secret Clearance",
    "url": "https://www.linkedin.com/jobs/view/4452852597"
+  },
+  "rocket-lab:75501d70e41c": {
+   "company": "Rocket Lab",
+   "first_seen": "2026-12-24",
+   "location": "Long Beach, CA, USA",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Flight Software Intern Summer 2027",
+   "url": "https://www.linkedin.com/jobs/view/4503545149"
   },
   "rocket-lab:7b39f22ae46d": {
    "checked_at": "2026-12-06",
@@ -329134,6 +330207,19 @@
    "title": "Cloud Engineer",
    "url": "https://www.linkedin.com/jobs/view/4466302897"
   },
+  "saic:e4f5c9737f4b": {
+   "company": "SAIC",
+   "first_seen": "2026-12-24",
+   "location": "Springfield, VA, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cyber Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505977245"
+  },
   "saic:e9a4c6c718f9": {
    "checked_at": "2026-12-23",
    "company": "SAIC",
@@ -332944,6 +334030,18 @@
    "title": "Computer Vision Intern 🎓",
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8955802002"
   },
+  "samsung-research-america:d3ccca89bd80": {
+   "company": "Samsung Research America",
+   "first_seen": "2026-12-24",
+   "location": "Mountain View, CA",
+   "posted_at": "2026-12-24",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Research Intern - Agentic Browser Research Engineer 🎓",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"
+  },
   "samsung-sds-america:9ae374ad52fd": {
    "checked_at": "2026-11-23",
    "closed_at": "2026-11-23",
@@ -336460,6 +337558,19 @@
    "title": "Enterprise Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4463671187"
   },
+  "seneca-gaming-corporation:dcf5e6775857": {
+   "company": "Seneca Gaming Corporation",
+   "first_seen": "2026-12-24",
+   "location": "Buffalo, NY, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Info Security Engineer I",
+   "url": "https://www.linkedin.com/jobs/view/4504935303"
+  },
   "seneca-resources:be3a10673c5d": {
    "checked_at": "2026-12-18",
    "company": "Seneca Resources",
@@ -336517,6 +337628,19 @@
    "tier": "experienced",
    "title": "AI Engineer",
    "url": "https://www.linkedin.com/jobs/view/4490518132"
+  },
+  "sentar-inc:6d36197b4845": {
+   "company": "Sentar Inc.",
+   "first_seen": "2026-12-24",
+   "location": "San Diego, CA, USA",
+   "posted_at": "2026-12-23",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Scientist I",
+   "url": "https://www.linkedin.com/jobs/view/4504689691"
   },
   "sentara-health:d653ee5b17ce": {
    "checked_at": "2026-12-04",
@@ -345493,6 +346617,19 @@
    "tier": "newgrad",
    "title": "Associate Software Engineer (College Grad 2027)",
    "url": "https://www.linkedin.com/jobs/view/4450031020"
+  },
+  "soleo-health:a31824924977": {
+   "company": "Soleo Health",
+   "employer_url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796",
+   "first_seen": "2026-12-24",
+   "location": "Chesterfield, MO",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Junior Software Engineer",
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4754796"
   },
   "solidigm:43edff811f43": {
    "company": "Solidigm",
@@ -357196,6 +358333,19 @@
    "title": "Platform Developer",
    "url": "https://www.linkedin.com/jobs/view/4466866744"
   },
+  "spring-eq:e84d926a7a9c": {
+   "company": "Spring EQ",
+   "first_seen": "2026-12-24",
+   "location": "Philadelphia, PA, USA",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer I",
+   "url": "https://www.linkedin.com/jobs/view/4504951411"
+  },
   "spring-venture-group:798d90788773": {
    "checked_at": "2026-12-03",
    "closed_at": "2026-12-03",
@@ -361031,8 +362181,7 @@
    "employer_url": "https://stripe.com/jobs/search?gh_jid=8128744",
    "first_seen": "2026-10-01",
    "location": "New York, United States",
-   "posted_approx": true,
-   "posted_at": "2026-10-01",
+   "posted_at": "2026-12-23",
    "role": "software",
    "soft_dedupe": true,
    "source": "jobspy-linkedin",
@@ -362104,6 +363253,19 @@
    "tier": "experienced",
    "title": "Backend Engineer, Core Technology",
    "url": "https://stripe.com/jobs/search?gh_jid=6042172"
+  },
+  "stripe:8d0d3e17f47a": {
+   "company": "Stripe",
+   "first_seen": "2026-12-24",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-23",
+   "role": "backend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Backend Engineer, Developer & End-user Experience Platform",
+   "url": "https://www.linkedin.com/jobs/view/4505988789"
   },
   "stripe:8dbfd78922e9": {
    "company": "Stripe",
@@ -363467,6 +364629,19 @@
    "tier": "experienced",
    "title": "Junior Software Developer",
    "url": "https://www.linkedin.com/jobs/view/4477272443"
+  },
+  "summit-credit-union:d4c027be0b99": {
+   "company": "Summit Credit Union",
+   "first_seen": "2026-12-24",
+   "location": "Cottage Grove, WI, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1",
+   "url": "https://www.linkedin.com/jobs/view/4503833082"
   },
   "summit-global-investments:37a2959a9735": {
    "checked_at": "2026-10-02",
@@ -364981,6 +366156,19 @@
    "tier": "experienced",
    "title": "Frontend Engineer",
    "url": "https://www.linkedin.com/jobs/view/4491391868"
+  },
+  "surge-it:b8a7d97b8af7": {
+   "company": "Surge IT",
+   "first_seen": "2026-12-24",
+   "location": "Alexandria, VA, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503138185"
   },
   "surge-technology-solutions-inc:f42163b25bfe": {
    "checked_at": "2026-11-30",
@@ -367650,6 +368838,19 @@
    "title": "Back End Developer",
    "url": "https://www.linkedin.com/jobs/view/4489828204"
   },
+  "tablet-hotels:f8f4d986656c": {
+   "company": "Tablet Hotels",
+   "first_seen": "2026-12-24",
+   "location": "New York City Metropolitan Area",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4503117710"
+  },
   "tacit:64a2ad8ae83d": {
    "company": "Tacit",
    "first_seen": "2026-11-12",
@@ -369539,6 +370740,19 @@
    "title": "React Developer",
    "url": "https://www.linkedin.com/jobs/view/4476298772"
   },
+  "talentola:d437625cb2cc": {
+   "company": "TalentOla",
+   "first_seen": "2026-12-24",
+   "location": "Dallas, TX, USA",
+   "posted_at": "2026-12-21",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "DevOps Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504050977"
+  },
   "talentola:e42027e1f740": {
    "checked_at": "2026-12-07",
    "closed_at": "2026-12-07",
@@ -369766,6 +370980,7 @@
   },
   "tangram-flex:4010fa0cfceb": {
    "company": "Tangram Flex",
+   "employer_url": "https://tangramflex.bamboohr.com/careers/157/",
    "first_seen": "2026-12-23",
    "location": "Dayton, OH",
    "posted_at": "2026-12-23",
@@ -377062,6 +378277,19 @@
    "tier": "experienced",
    "title": "Junior Data Analyst (AI/ML)",
    "url": "https://www.linkedin.com/jobs/view/4500068392"
+  },
+  "the-davey-tree-expert-company:cd3038e597bc": {
+   "company": "The Davey Tree Expert Company",
+   "first_seen": "2026-12-24",
+   "location": "Richfield, OH, USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineering Intern",
+   "url": "https://www.linkedin.com/jobs/view/4504931927"
   },
   "the-depository-trust-clearing-corporation-dtcc:1659b70ab9fd": {
    "checked_at": "2026-11-26",
@@ -387165,6 +388393,20 @@
    "url": "https://www.linkedin.com/jobs/view/4481591638",
    "workplace": "Remote"
   },
+  "torentify:122849262a9f": {
+   "company": "Torentify",
+   "first_seen": "2026-12-24",
+   "location": "USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Entry Level Java Cloud Developer (Remote)",
+   "url": "https://www.linkedin.com/jobs/view/4505943697",
+   "workplace": "Remote"
+  },
   "torentify:14d233b07c38": {
    "checked_at": "2026-12-21",
    "closed_at": "2026-12-21",
@@ -388516,6 +389758,19 @@
    "tier": "experienced",
    "title": "Data analyst/ Data Scientist /Java programmer",
    "url": "https://www.linkedin.com/jobs/view/4504131895"
+  },
+  "torentify:ce2a9c83cf9e": {
+   "company": "Torentify",
+   "first_seen": "2026-12-24",
+   "location": "USA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Aws Developer",
+   "url": "https://www.linkedin.com/jobs/view/4506103067"
   },
   "torentify:cf074d9f9067": {
    "checked_at": "2026-12-04",
@@ -389970,6 +391225,19 @@
    "tier": "experienced",
    "title": "Intermediate Data Engineer",
    "url": "https://www.linkedin.com/jobs/view/4487993583"
+  },
+  "transamerica:45ab8ac508fe": {
+   "company": "Transamerica",
+   "first_seen": "2026-12-24",
+   "location": "Denver, CO, USA",
+   "posted_at": "2026-12-23",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer - AI Assisted Engineering",
+   "url": "https://www.linkedin.com/jobs/view/4496907040"
   },
   "transamerica:524486a1a6c8": {
    "checked_at": "2026-12-11",
@@ -391752,6 +393020,19 @@
    "tier": "experienced",
    "title": "Applied AI Engineer - National Security (TS/SCI)",
    "url": "https://www.linkedin.com/jobs/view/4295518543"
+  },
+  "troon:524797e95ded": {
+   "company": "Troon",
+   "first_seen": "2026-12-24",
+   "location": "Scottsdale, AZ, USA",
+   "posted_at": "2026-12-23",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504941525"
   },
   "troon:6ce2d769159b": {
    "checked_at": "2026-12-23",
@@ -414725,6 +416006,19 @@
    "title": "Software Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4472976095"
   },
+  "wolters-kluwer:12c0592edaf1": {
+   "company": "Wolters Kluwer",
+   "first_seen": "2026-12-24",
+   "location": "Waltham, MA, USA",
+   "posted_at": "2026-12-23",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Product Software Engineer - Cloud SRE",
+   "url": "https://www.linkedin.com/jobs/view/4503851437"
+  },
   "wolters-kluwer:390bb1e97543": {
    "checked_at": "2026-12-17",
    "closed_at": "2026-12-17",
@@ -415266,6 +416560,19 @@
    "tier": "experienced",
    "title": "Cybersecurity Engineer - US Federal",
    "url": "https://www.linkedin.com/jobs/view/4472621655"
+  },
+  "workday:c3dbea2a7143": {
+   "company": "Workday",
+   "first_seen": "2026-12-24",
+   "location": "Reston, VA, USA",
+   "posted_at": "2026-12-22",
+   "role": "devops-sre",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Site Reliability Engineer (US Federal)",
+   "url": "https://www.linkedin.com/jobs/view/4494574370"
   },
   "workday:cbc98424822f": {
    "checked_at": "2026-12-16",
@@ -419676,8 +420983,8 @@
   },
   "Abridge": {
    "best": 50,
-   "last": 35,
-   "last_ok": "2026-12-23"
+   "last": 37,
+   "last_ok": "2026-12-24"
   },
   "Adobe": {
    "best": 190,
@@ -419687,37 +420994,37 @@
   "Affirm": {
    "best": 246,
    "last": 203,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Airbnb": {
    "best": 218,
    "last": 198,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Airtable": {
    "best": 16,
-   "last": 11,
-   "last_ok": "2026-12-23"
+   "last": 10,
+   "last_ok": "2026-12-24"
   },
   "Amazon": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "American Express": {
    "best": 500,
-   "last": 375,
-   "last_ok": "2026-12-23"
+   "last": 374,
+   "last_ok": "2026-12-24"
   },
   "Anduril": {
    "best": 2651,
-   "last": 2648,
-   "last_ok": "2026-12-23"
+   "last": 2650,
+   "last_ok": "2026-12-24"
   },
   "Anthropic": {
    "best": 737,
-   "last": 737,
-   "last_ok": "2026-12-23"
+   "last": 736,
+   "last_ok": "2026-12-24"
   },
   "Anysphere": {
    "best": 137,
@@ -419727,12 +421034,12 @@
   "Apple": {
    "best": 186,
    "last": 167,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Applied Intuition": {
    "best": 336,
-   "last": 240,
-   "last_ok": "2026-12-23"
+   "last": 239,
+   "last_ok": "2026-12-24"
   },
   "Applied Materials": {
    "best": 195,
@@ -419741,13 +421048,13 @@
   },
   "Asana": {
    "best": 126,
-   "last": 113,
-   "last_ok": "2026-12-23"
+   "last": 115,
+   "last_ok": "2026-12-24"
   },
   "Attentive": {
    "best": 39,
    "last": 35,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Auto-Owners Insurance": {
    "best": 105,
@@ -419755,19 +421062,19 @@
    "last_ok": "2026-12-05"
   },
   "Berkshire Hathaway Energy": {
-   "best": 188,
-   "last": 188,
-   "last_ok": "2026-12-23"
+   "best": 190,
+   "last": 190,
+   "last_ok": "2026-12-24"
   },
   "Betterment": {
    "best": 32,
    "last": 15,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Block": {
    "best": 231,
-   "last": 176,
-   "last_ok": "2026-12-23"
+   "last": 175,
+   "last_ok": "2026-12-24"
   },
   "Boeing": {
    "best": 196,
@@ -419776,8 +421083,8 @@
   },
   "Brex": {
    "best": 299,
-   "last": 280,
-   "last_ok": "2026-12-23"
+   "last": 278,
+   "last_ok": "2026-12-24"
   },
   "CVS Health": {
    "best": 200,
@@ -419787,27 +421094,27 @@
   "Capital One": {
    "best": 171,
    "last": 151,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Carta": {
    "best": 82,
    "last": 62,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Cerebras": {
    "best": 137,
-   "last": 108,
-   "last_ok": "2026-12-23"
+   "last": 109,
+   "last_ok": "2026-12-24"
   },
   "Checkr": {
    "best": 51,
    "last": 33,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Chime": {
    "best": 84,
    "last": 74,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Cisco": {
    "best": 152,
@@ -419822,108 +421129,108 @@
   },
   "Cloudflare": {
    "best": 563,
-   "last": 544,
-   "last_ok": "2026-12-23"
+   "last": 543,
+   "last_ok": "2026-12-24"
   },
   "Cognition": {
    "best": 188,
    "last": 188,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Coinbase": {
    "best": 286,
-   "last": 218,
-   "last_ok": "2026-12-23"
+   "last": 215,
+   "last_ok": "2026-12-24"
   },
   "DTCC": {
    "best": 459,
    "last": 370,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Databricks": {
    "best": 928,
-   "last": 726,
-   "last_ok": "2026-12-23"
+   "last": 724,
+   "last_ok": "2026-12-24"
   },
   "Datadog": {
    "best": 456,
-   "last": 380,
-   "last_ok": "2026-12-23"
+   "last": 379,
+   "last_ok": "2026-12-24"
   },
   "Decagon": {
    "best": 148,
    "last": 86,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Dell Technologies": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Discord": {
    "best": 52,
    "last": 27,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "DoorDash": {
    "best": 475,
-   "last": 392,
-   "last_ok": "2026-12-23"
+   "last": 393,
+   "last_ok": "2026-12-24"
   },
   "Dropbox": {
    "best": 93,
    "last": 82,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Duolingo": {
    "best": 92,
    "last": 61,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Elastic": {
    "best": 430,
-   "last": 317,
-   "last_ok": "2026-12-23"
+   "last": 315,
+   "last_ok": "2026-12-24"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 74,
-   "last_ok": "2026-12-23"
+   "last": 70,
+   "last_ok": "2026-12-24"
   },
   "Emerson Electric": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Expedia Group": {
    "best": 134,
    "last": 103,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Faire": {
    "best": 82,
-   "last": 67,
-   "last_ok": "2026-12-23"
+   "last": 69,
+   "last_ok": "2026-12-24"
   },
   "Fidelity National Information Services": {
    "best": 183,
-   "last": 180,
+   "last": 0,
    "last_ok": "2026-12-23"
   },
   "Figma": {
    "best": 165,
    "last": 152,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Flexport": {
    "best": 230,
-   "last": 229,
-   "last_ok": "2026-12-23"
+   "last": 230,
+   "last_ok": "2026-12-24"
   },
   "GM Financial": {
    "best": 132,
    "last": 120,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "General Motors": {
    "best": 199,
@@ -419932,28 +421239,28 @@
   },
   "GitLab": {
    "best": 259,
-   "last": 236,
-   "last_ok": "2026-12-23"
+   "last": 241,
+   "last_ok": "2026-12-24"
   },
   "Glean": {
    "best": 137,
-   "last": 113,
-   "last_ok": "2026-12-23"
+   "last": 110,
+   "last_ok": "2026-12-24"
   },
   "Google": {
    "best": 100,
    "last": 100,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Gusto": {
    "best": 104,
-   "last": 83,
-   "last_ok": "2026-12-23"
+   "last": 87,
+   "last_ok": "2026-12-24"
   },
   "Harvey": {
    "best": 396,
-   "last": 323,
-   "last_ok": "2026-12-23"
+   "last": 329,
+   "last_ok": "2026-12-24"
   },
   "Hewlett Packard Enterprise": {
    "best": 200,
@@ -419963,17 +421270,17 @@
   "Honeywell": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "IMC Trading": {
    "best": 176,
    "last": 141,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Instacart": {
    "best": 131,
-   "last": 66,
-   "last_ok": "2026-12-23"
+   "last": 67,
+   "last_ok": "2026-12-24"
   },
   "Intel": {
    "best": 173,
@@ -419982,33 +421289,33 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 427,
-   "last_ok": "2026-12-23"
+   "last": 411,
+   "last_ok": "2026-12-24"
   },
   "Komodo Health": {
    "best": 37,
    "last": 22,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Lazard": {
    "best": 137,
    "last": 68,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Linear": {
    "best": 34,
    "last": 30,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 410,
-   "last_ok": "2026-12-23"
+   "last": 752,
+   "last_ok": "2026-12-24"
   },
   "Lyft": {
    "best": 195,
-   "last": 156,
-   "last_ok": "2026-12-23"
+   "last": 155,
+   "last_ok": "2026-12-24"
   },
   "Marqeta": {
    "best": 2,
@@ -420023,7 +421330,7 @@
   "Match Group": {
    "best": 81,
    "last": 65,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "McKesson": {
    "best": 194,
@@ -420032,48 +421339,48 @@
   },
   "Mercury": {
    "best": 80,
-   "last": 55,
-   "last_ok": "2026-12-23"
+   "last": 54,
+   "last_ok": "2026-12-24"
   },
   "Microsoft": {
    "best": 150,
    "last": 150,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "MongoDB": {
    "best": 456,
    "last": 445,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "NOV": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Navy Federal": {
    "best": 189,
-   "last": 139,
-   "last_ok": "2026-12-23"
+   "last": 141,
+   "last_ok": "2026-12-24"
   },
   "Netflix": {
    "best": 10,
    "last": 10,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Nokia": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Nuro": {
    "best": 111,
    "last": 99,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Nvidia": {
    "best": 197,
@@ -420083,12 +421390,12 @@
   "Okta": {
    "best": 400,
    "last": 327,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "OpenAI": {
    "best": 909,
-   "last": 887,
-   "last_ok": "2026-12-23"
+   "last": 885,
+   "last_ok": "2026-12-24"
   },
   "OpenEvidence": {
    "best": 11,
@@ -420098,37 +421405,37 @@
   "Oracle": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "PagerDuty": {
    "best": 61,
-   "last": 46,
-   "last_ok": "2026-12-23"
+   "last": 47,
+   "last_ok": "2026-12-24"
   },
   "Palantir": {
    "best": 324,
    "last": 315,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Peloton": {
    "best": 61,
    "last": 56,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Perplexity": {
    "best": 153,
-   "last": 150,
-   "last_ok": "2026-12-23"
+   "last": 152,
+   "last_ok": "2026-12-24"
   },
   "Pinterest": {
    "best": 225,
    "last": 130,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Plaid": {
    "best": 149,
-   "last": 126,
-   "last_ok": "2026-12-23"
+   "last": 125,
+   "last_ok": "2026-12-24"
   },
   "RELX": {
    "best": 196,
@@ -420138,67 +421445,67 @@
   "Ramp": {
    "best": 188,
    "last": 178,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Reddit": {
    "best": 183,
    "last": 170,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Replit": {
    "best": 79,
    "last": 31,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Robinhood": {
    "best": 219,
-   "last": 216,
-   "last_ok": "2026-12-23"
+   "last": 219,
+   "last_ok": "2026-12-24"
   },
   "Roblox": {
    "best": 277,
    "last": 256,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Salesforce": {
    "best": 178,
-   "last": 148,
-   "last_ok": "2026-12-23"
+   "last": 151,
+   "last_ok": "2026-12-24"
   },
   "Samsara": {
    "best": 340,
    "last": 308,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Scale AI": {
    "best": 228,
-   "last": 148,
-   "last_ok": "2026-12-23"
+   "last": 147,
+   "last_ok": "2026-12-24"
   },
   "Sierra": {
    "best": 220,
    "last": 194,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1734,
-   "last_ok": "2026-12-23"
+   "last": 1759,
+   "last_ok": "2026-12-24"
   },
   "Snowflake": {
    "best": 418,
-   "last": 401,
-   "last_ok": "2026-12-23"
+   "last": 399,
+   "last_ok": "2026-12-24"
   },
   "SoFi": {
    "best": 73,
-   "last": 72,
-   "last_ok": "2026-12-23"
+   "last": 70,
+   "last_ok": "2026-12-24"
   },
   "SpaceX": {
-   "best": 3628,
-   "last": 3627,
-   "last_ok": "2026-12-23"
+   "best": 3634,
+   "last": 3634,
+   "last_ok": "2026-12-24"
   },
   "Spotify": {
    "best": 110,
@@ -420208,12 +421515,12 @@
   "Stripe": {
    "best": 795,
    "last": 726,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Suno": {
    "best": 73,
    "last": 44,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Target": {
    "best": 200,
@@ -420244,12 +421551,12 @@
   "Twilio": {
    "best": 154,
    "last": 110,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Two Sigma": {
    "best": 75,
    "last": 68,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Uber": {
    "best": 0,
@@ -420260,22 +421567,22 @@
   "Upstart": {
    "best": 101,
    "last": 55,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Vanta": {
    "best": 112,
    "last": 39,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Verizon": {
    "best": 142,
    "last": 123,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Verkada": {
    "best": 364,
    "last": 364,
-   "last_ok": "2026-12-23"
+   "last_ok": "2026-12-24"
   },
   "Visa": {
    "best": 183,
@@ -420289,8 +421596,8 @@
   },
   "Waymo": {
    "best": 382,
-   "last": 309,
-   "last_ok": "2026-12-23"
+   "last": 306,
+   "last_ok": "2026-12-24"
   },
   "Webflow": {
    "best": 31,
@@ -420299,8 +421606,8 @@
   },
   "Whoop": {
    "best": 173,
-   "last": 72,
-   "last_ok": "2026-12-23"
+   "last": 71,
+   "last_ok": "2026-12-24"
   },
   "xAI": {
    "best": 312,
@@ -420308,6 +421615,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-23T22:04:09Z",
+ "updated": "2026-12-24T00:44:13Z",
  "version": 1
 }
