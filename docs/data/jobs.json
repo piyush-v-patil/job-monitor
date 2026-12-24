@@ -32738,6 +32738,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10607218/software-development-engineer-virtsat-team",
    "yoe": 1
   },
+  "amazon:cbb34cf15504": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-24",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-24",
+   "role": "ml-ai",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "yoe": 18
+  },
   "amazon:cbc07d963ad7": {
    "company": "Amazon",
    "department": "Software Development",
@@ -63621,6 +63636,19 @@
    "tier": "experienced",
    "title": "Camera Embedded Software Engineer",
    "url": "https://jobs.apple.com/en-us/details/200699340/camera-embedded-software-engineer"
+  },
+  "apple:a85e7318ab52": {
+   "company": "Apple",
+   "department": "Marketing",
+   "first_seen": "2026-12-24",
+   "location": "Cupertino",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "jobs.apple.com",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Developer Event and Broadcast Producer, WWDR",
+   "url": "https://jobs.apple.com/en-us/details/200699627/developer-event-and-broadcast-producer-wwdr"
   },
   "apple:a97665736fed": {
    "company": "Apple",
@@ -422520,7 +422548,7 @@
   },
   "OpenAI": {
    "best": 909,
-   "last": 884,
+   "last": 877,
    "last_ok": "2026-12-24"
   },
   "OpenEvidence": {
@@ -422741,6 +422769,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-24T17:32:05Z",
+ "updated": "2026-12-24T19:38:14Z",
  "version": 1
 }
