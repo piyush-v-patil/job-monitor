@@ -30186,6 +30186,20 @@
    "url": "https://www.amazon.jobs/en/jobs/10610551/software-dev-engineer-antenna-calibration-amazon-leo",
    "yoe": 1
   },
+  "amazon:b021dfcee81e": {
+   "company": "Amazon",
+   "employer_url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "first_seen": "2026-12-25",
+   "location": "Arlington, VA, USA",
+   "posted_at": "2026-12-25",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+   "url": "https://www.linkedin.com/jobs/view/4506316612"
+  },
   "amazon:b0458ef2e6e2": {
    "checked_at": "2026-12-21",
    "company": "Amazon",
@@ -32033,6 +32047,20 @@
    "title": "Software Development Engineer, Provisioning - Amazon Leo",
    "url": "https://www.amazon.jobs/en/jobs/10596899/software-development-engineer-provisioning-amazon-leo",
    "yoe": 1
+  },
+  "amazon:c43b28f93ee5": {
+   "company": "Amazon",
+   "employer_url": "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "first_seen": "2026-12-25",
+   "location": "Sunnyvale, CA, USA",
+   "posted_at": "2026-12-25",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
+   "url": "https://www.linkedin.com/jobs/view/4506325391"
   },
   "amazon:c476161c0814": {
    "company": "Amazon",
@@ -144625,6 +144653,18 @@
    "title": "DevOps Engineer",
    "url": "https://www.linkedin.com/jobs/view/4470993357"
   },
+  "decision-technologies:4a803d62f878": {
+   "company": "Decision Technologies",
+   "first_seen": "2026-12-25",
+   "location": "Washington, DC",
+   "posted_at": "2026-12-25",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Junior Software Engineer",
+   "url": "https://ats.rippling.com/decision-technologies-inc/jobs/a3255405-deb3-4488-8063-1df9b02758ca"
+  },
   "decisionpoint:9db148d45dd3": {
    "company": "DecisionPoint",
    "employer_url": "https://careers-decisionpointcorp.icims.com/jobs/3786/job?mobile=true&needsRedirect=false",
@@ -173324,6 +173364,19 @@
    "tier": "experienced",
    "title": "Lead Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4480716246"
+  },
+  "firstrust-bank:66bb7acf1f56": {
+   "company": "Firstrust Bank",
+   "first_seen": "2026-12-25",
+   "location": "Horsham, PA, USA",
+   "posted_at": "2026-12-24",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Information Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4467565660"
   },
   "fis:05b2c6120259": {
    "checked_at": "2026-12-21",
@@ -278954,6 +279007,18 @@
    "title": "Software Engineer I",
    "url": "https://www.linkedin.com/jobs/view/4497475332"
   },
+  "nova-biomedical:da61302229f8": {
+   "company": "Nova Biomedical",
+   "first_seen": "2026-12-25",
+   "location": "Waltham, MA",
+   "posted_at": "2026-12-23",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer 1",
+   "url": "https://job-boards.greenhouse.io/novabiomedical/jobs/4562784009"
+  },
   "nova-tech:384ebae52b59": {
    "company": "Nova-Tech",
    "first_seen": "2026-09-10",
@@ -338767,6 +338832,19 @@
    "title": "Security Engineer",
    "url": "https://www.linkedin.com/jobs/view/4454335065"
   },
+  "sentry-workforce:94e205994b4c": {
+   "company": "Sentry Workforce",
+   "first_seen": "2026-12-25",
+   "location": "Phoenix, AZ, USA",
+   "posted_at": "2026-12-25",
+   "role": "software",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Junior Software Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4506340200"
+  },
   "sentry:27e620bb1a03": {
    "checked_at": "2026-12-10",
    "closed_at": "2026-12-10",
@@ -380604,6 +380682,19 @@
    "title": "Junior Data Scientist",
    "url": "https://www.linkedin.com/jobs/view/4502018705"
   },
+  "the-pok-mon-company-international:922bcbdcdfcd": {
+   "company": "The Pokémon Company International",
+   "first_seen": "2026-12-25",
+   "location": "Bellevue, WA, USA",
+   "posted_at": "2026-12-25",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Cloud Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4504230520"
+  },
   "the-printing-room:2e0e310e9578": {
    "company": "The Printing Room",
    "first_seen": "2026-12-24",
@@ -422264,7 +422355,7 @@
   "Abridge": {
    "best": 50,
    "last": 37,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Adobe": {
    "best": 190,
@@ -422274,7 +422365,7 @@
   "Affirm": {
    "best": 246,
    "last": 202,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Airbnb": {
    "best": 218,
@@ -422284,7 +422375,7 @@
   "Airtable": {
    "best": 16,
    "last": 10,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Amazon": {
    "best": 100,
@@ -422293,13 +422384,13 @@
   },
   "American Express": {
    "best": 500,
-   "last": 356,
-   "last_ok": "2026-12-24"
+   "last": 321,
+   "last_ok": "2026-12-25"
   },
   "Anduril": {
    "best": 2651,
    "last": 2649,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Anthropic": {
    "best": 737,
@@ -422319,7 +422410,7 @@
   "Applied Intuition": {
    "best": 336,
    "last": 239,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Applied Materials": {
    "best": 195,
@@ -422329,12 +422420,12 @@
   "Asana": {
    "best": 126,
    "last": 117,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Attentive": {
    "best": 39,
    "last": 35,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Auto-Owners Insurance": {
    "best": 105,
@@ -422344,17 +422435,17 @@
   "Berkshire Hathaway Energy": {
    "best": 190,
    "last": 190,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Betterment": {
    "best": 32,
    "last": 14,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Block": {
    "best": 231,
    "last": 174,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Boeing": {
    "best": 196,
@@ -422364,7 +422455,7 @@
   "Brex": {
    "best": 299,
    "last": 283,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "CVS Health": {
    "best": 200,
@@ -422374,27 +422465,27 @@
   "Capital One": {
    "best": 171,
    "last": 150,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Carta": {
    "best": 82,
    "last": 60,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Cerebras": {
    "best": 137,
    "last": 109,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Checkr": {
    "best": 51,
    "last": 33,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Chime": {
    "best": 84,
    "last": 75,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Cisco": {
    "best": 152,
@@ -422409,88 +422500,88 @@
   },
   "Cloudflare": {
    "best": 563,
-   "last": 543,
-   "last_ok": "2026-12-24"
+   "last": 542,
+   "last_ok": "2026-12-25"
   },
   "Cognition": {
    "best": 188,
    "last": 188,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Coinbase": {
    "best": 286,
    "last": 214,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "DTCC": {
    "best": 459,
    "last": 371,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Databricks": {
    "best": 928,
    "last": 719,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Datadog": {
    "best": 456,
    "last": 375,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Decagon": {
    "best": 148,
    "last": 87,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Dell Technologies": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Discord": {
    "best": 52,
    "last": 27,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "DoorDash": {
    "best": 475,
    "last": 395,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Dropbox": {
    "best": 93,
    "last": 82,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Duolingo": {
    "best": 92,
    "last": 61,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Elastic": {
    "best": 430,
    "last": 316,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "ElevenLabs": {
    "best": 256,
    "last": 68,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Emerson Electric": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Expedia Group": {
    "best": 134,
    "last": 101,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Faire": {
    "best": 82,
    "last": 69,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Fidelity National Information Services": {
    "best": 183,
@@ -422500,17 +422591,17 @@
   "Figma": {
    "best": 165,
    "last": 152,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Flexport": {
    "best": 231,
    "last": 231,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "GM Financial": {
    "best": 132,
    "last": 121,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "General Motors": {
    "best": 199,
@@ -422520,12 +422611,12 @@
   "GitLab": {
    "best": 259,
    "last": 246,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Glean": {
    "best": 137,
    "last": 111,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Google": {
    "best": 100,
@@ -422535,12 +422626,12 @@
   "Gusto": {
    "best": 104,
    "last": 87,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Harvey": {
    "best": 396,
    "last": 329,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Hewlett Packard Enterprise": {
    "best": 200,
@@ -422550,17 +422641,17 @@
   "Honeywell": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "IMC Trading": {
    "best": 176,
    "last": 141,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Instacart": {
    "best": 131,
    "last": 67,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Intel": {
    "best": 173,
@@ -422575,27 +422666,27 @@
   "Komodo Health": {
    "best": 37,
    "last": 21,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Lazard": {
    "best": 137,
    "last": 68,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Linear": {
    "best": 34,
    "last": 30,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 259,
-   "last_ok": "2026-12-24"
+   "last": 292,
+   "last_ok": "2026-12-25"
   },
   "Lyft": {
    "best": 195,
    "last": 154,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Marqeta": {
    "best": 2,
@@ -422610,7 +422701,7 @@
   "Match Group": {
    "best": 81,
    "last": 65,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "McKesson": {
    "best": 194,
@@ -422620,7 +422711,7 @@
   "Mercury": {
    "best": 80,
    "last": 54,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Microsoft": {
    "best": 150,
@@ -422630,17 +422721,17 @@
   "MongoDB": {
    "best": 456,
    "last": 441,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "NOV": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Navy Federal": {
    "best": 189,
-   "last": 139,
-   "last_ok": "2026-12-24"
+   "last": 131,
+   "last_ok": "2026-12-25"
   },
   "Netflix": {
    "best": 10,
@@ -422650,17 +422741,17 @@
   "Nokia": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Nuro": {
    "best": 111,
    "last": 99,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Nvidia": {
    "best": 197,
@@ -422669,8 +422760,8 @@
   },
   "Okta": {
    "best": 400,
-   "last": 317,
-   "last_ok": "2026-12-24"
+   "last": 314,
+   "last_ok": "2026-12-25"
   },
   "OpenAI": {
    "best": 909,
@@ -422685,37 +422776,37 @@
   "Oracle": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "PagerDuty": {
    "best": 61,
    "last": 47,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Palantir": {
    "best": 324,
    "last": 315,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Peloton": {
    "best": 61,
    "last": 56,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Perplexity": {
    "best": 153,
    "last": 152,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Pinterest": {
    "best": 225,
    "last": 139,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Plaid": {
    "best": 149,
    "last": 126,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "RELX": {
    "best": 196,
@@ -422725,67 +422816,67 @@
   "Ramp": {
    "best": 188,
    "last": 178,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Reddit": {
    "best": 183,
    "last": 170,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Replit": {
    "best": 79,
    "last": 31,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Robinhood": {
    "best": 219,
    "last": 218,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Roblox": {
    "best": 277,
    "last": 255,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Salesforce": {
    "best": 178,
-   "last": 150,
-   "last_ok": "2026-12-24"
+   "last": 149,
+   "last_ok": "2026-12-25"
   },
   "Samsara": {
    "best": 340,
    "last": 308,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Scale AI": {
    "best": 228,
    "last": 145,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Sierra": {
    "best": 220,
    "last": 195,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 1775,
-   "last_ok": "2026-12-24"
+   "last": 1767,
+   "last_ok": "2026-12-25"
   },
   "Snowflake": {
    "best": 418,
-   "last": 398,
-   "last_ok": "2026-12-24"
+   "last": 399,
+   "last_ok": "2026-12-25"
   },
   "SoFi": {
    "best": 73,
    "last": 70,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "SpaceX": {
    "best": 3638,
-   "last": 3635,
-   "last_ok": "2026-12-24"
+   "last": 3636,
+   "last_ok": "2026-12-25"
   },
   "Spotify": {
    "best": 110,
@@ -422794,13 +422885,13 @@
   },
   "Stripe": {
    "best": 795,
-   "last": 723,
+   "last": 721,
    "last_ok": "2026-12-25"
   },
   "Suno": {
    "best": 73,
    "last": 44,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Target": {
    "best": 200,
@@ -422831,12 +422922,12 @@
   "Twilio": {
    "best": 154,
    "last": 111,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Two Sigma": {
    "best": 75,
    "last": 67,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Uber": {
    "best": 0,
@@ -422847,22 +422938,22 @@
   "Upstart": {
    "best": 101,
    "last": 55,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Vanta": {
    "best": 112,
    "last": 37,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Verizon": {
    "best": 142,
-   "last": 123,
-   "last_ok": "2026-12-24"
+   "last": 122,
+   "last_ok": "2026-12-25"
   },
   "Verkada": {
    "best": 364,
    "last": 364,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Visa": {
    "best": 183,
@@ -422877,7 +422968,7 @@
   "Waymo": {
    "best": 382,
    "last": 304,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "Webflow": {
    "best": 31,
@@ -422887,7 +422978,7 @@
   "Whoop": {
    "best": 173,
    "last": 71,
-   "last_ok": "2026-12-24"
+   "last_ok": "2026-12-25"
   },
   "xAI": {
    "best": 312,
@@ -422895,6 +422986,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-25T01:35:28Z",
+ "updated": "2026-12-25T06:42:51Z",
  "version": 1
 }
