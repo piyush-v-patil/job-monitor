@@ -20251,8 +20251,7 @@
    "company": "ASML",
    "first_seen": "2026-10-01",
    "location": "Wilton Center, CT",
-   "posted_approx": true,
-   "posted_at": "2026-10-01",
+   "posted_at": "2026-12-26",
    "role": "supply-chain",
    "soft_dedupe": true,
    "source": "jobspy-linkedin",
@@ -50799,6 +50798,19 @@
    "tier": "mid",
    "title": "Demand Planner",
    "url": "https://www.linkedin.com/jobs/view/4452855515"
+  },
+  "d-matrix:7d1834f86936": {
+   "company": "d-Matrix",
+   "first_seen": "2026-12-27",
+   "location": "Santa Clara, CA, USA",
+   "posted_at": "2026-12-25",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "manager",
+   "title": "Staff, Supply Chain Manager-Silicon",
+   "url": "https://www.linkedin.com/jobs/view/4498255195"
   },
   "d-matrix:f9fb94801f97": {
    "checked_at": "2026-11-22",
@@ -140736,6 +140748,19 @@
    "title": "Inventory Planner",
    "url": "https://www.linkedin.com/jobs/view/4470294256"
   },
+  "rsm-us-llp:c442d42a5c7e": {
+   "company": "RSM US LLP",
+   "first_seen": "2026-12-27",
+   "location": "Los Angeles, CA, USA",
+   "posted_at": "2026-12-27",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "entry",
+   "title": "Operations & Supply Chain Advisory, Senior Associate",
+   "url": "https://www.linkedin.com/jobs/view/4464109412"
+  },
   "rtc:fc94ecf6b013": {
    "checked_at": "2026-12-26",
    "company": "RTC",
@@ -144075,6 +144100,19 @@
    "tier": "intern",
    "title": "MBA Supply Chain Internship - Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4471744935"
+  },
+  "sc-johnson:9b0b93dd1748": {
+   "company": "SC Johnson",
+   "first_seen": "2026-12-27",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-27",
+   "role": "supply-planning",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "manager",
+   "title": "Manager, Supply Planning",
+   "url": "https://www.linkedin.com/jobs/view/4496162894"
   },
   "sc-johnson:b70ad7180317": {
    "checked_at": "2026-12-06",
@@ -158349,6 +158387,19 @@
    "tier": "mid",
    "title": "Supply Planning Analyst",
    "url": "https://www.linkedin.com/jobs/view/4489672400"
+  },
+  "suntory-global-spirits:a53810185055": {
+   "company": "Suntory Global Spirits",
+   "first_seen": "2026-12-27",
+   "location": "Chicago, IL, USA",
+   "posted_at": "2026-12-26",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "mid",
+   "title": "Senior Analyst, Commercial Planning",
+   "url": "https://www.linkedin.com/jobs/view/4465349766"
   },
   "superior-communications:85ef61705814": {
    "checked_at": "2026-11-29",
@@ -177972,6 +178023,19 @@
    "title": "Summer 2027 Internship - Supply Chain",
    "url": "https://www.linkedin.com/jobs/view/4484368900"
   },
+  "vineyard-vines:17f53e7afd97": {
+   "company": "vineyard vines",
+   "first_seen": "2026-12-27",
+   "location": "Stamford, CT, USA",
+   "posted_at": "2026-12-25",
+   "role": "supply-chain",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "entry",
+   "title": "Associate Planner, Outlet",
+   "url": "https://www.linkedin.com/jobs/view/4495720648"
+  },
   "vineyard-vines:72d7f5de3781": {
    "checked_at": "2026-12-14",
    "closed_at": "2026-12-14",
@@ -189375,7 +189439,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 738,
-   "last": 354,
+   "last": 204,
    "last_ok": "2026-12-27"
   },
   "Liquid Death": {
@@ -189390,7 +189454,7 @@
   },
   "Lyft": {
    "best": 196,
-   "last": 154,
+   "last": 153,
    "last_ok": "2026-12-27"
   },
   "Medtronic": {
@@ -189400,7 +189464,7 @@
   },
   "Micron": {
    "best": 324,
-   "last": 0,
+   "last": 7,
    "last_ok": "2026-12-27"
   },
   "Misfits Market": {
@@ -189410,7 +189474,7 @@
   },
   "Mondelez": {
    "best": 470,
-   "last": 462,
+   "last": 461,
    "last_ok": "2026-12-27"
   },
   "Nike": {
@@ -189440,7 +189504,7 @@
   },
   "Oura": {
    "best": 111,
-   "last": 98,
+   "last": 97,
    "last_ok": "2026-12-27"
   },
   "Peloton": {
@@ -189460,7 +189524,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 321,
+   "last": 319,
    "last_ok": "2026-12-27"
   },
   "Saronic": {
@@ -189470,7 +189534,7 @@
   },
   "SpaceX": {
    "best": 3638,
-   "last": 3635,
+   "last": 3620,
    "last_ok": "2026-12-27"
   },
   "Stripe": {
@@ -189520,10 +189584,10 @@
   },
   "Zebra Technologies": {
    "best": 125,
-   "last": 27,
+   "last": 16,
    "last_ok": "2026-12-27"
   }
  },
- "updated": "2026-12-27T18:53:43Z",
+ "updated": "2026-12-27T23:40:33Z",
  "version": 1
 }
