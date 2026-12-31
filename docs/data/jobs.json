@@ -18988,6 +18988,20 @@
    "url": "https://www.amazon.jobs/en/jobs/10572208/software-development-engineering-ii-bdt-insights",
    "yoe": 1
   },
+  "amazon:2afe9575d277": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-31",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer II - AMZ10593785",
+   "url": "https://www.amazon.jobs/en/jobs/10640257/software-dev-engineer-ii-amz10593785"
+  },
   "amazon:2b3ad46b66b7": {
    "company": "Amazon",
    "department": "Software Development",
@@ -38168,6 +38182,20 @@
    "tier": "experienced",
    "title": "Software Development Engineer, Ads Agentic Solutions",
    "url": "https://www.amazon.jobs/en/jobs/10502947/software-development-engineer-ads-agentic-solutions"
+  },
+  "amazon:ffeb2cbf2fa7": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2026-12-31",
+   "location": "Portland, Oregon, USA",
+   "posted_at": "2026-12-30",
+   "role": "software",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Dev Engineer II - AMZ10593743",
+   "url": "https://www.amazon.jobs/en/jobs/10639359/software-dev-engineer-ii-amz10593743"
   },
   "ambiq:b5d1bd084464": {
    "company": "Ambiq",
@@ -122332,6 +122360,19 @@
    "title": "Backend Engineer (All Levels)",
    "url": "https://www.linkedin.com/jobs/view/4454319903"
   },
+  "caseguard:448141a0f3e7": {
+   "company": "CaseGuard",
+   "first_seen": "2026-12-31",
+   "location": "Arlington, VA, USA",
+   "posted_at": "2026-12-31",
+   "role": "frontend",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer - Frontend",
+   "url": "https://www.linkedin.com/jobs/view/4507831575"
+  },
   "caselle-inc:a74fe062fd10": {
    "checked_at": "2026-11-22",
    "closed_at": "2026-11-22",
@@ -157024,6 +157065,18 @@
    "title": "Software Engineering Intern (Summer 2027)",
    "url": "https://jobs.dropbox.com/listing/8106224?gh_jid=8106224"
   },
+  "dropbox:5e634d488577": {
+   "company": "Dropbox",
+   "first_seen": "2026-12-31",
+   "location": "Remote - US: Select locations",
+   "posted_at": "2026-12-31",
+   "role": "devops-sre",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Infrastructure Software Engineer, Fleet Automation",
+   "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670"
+  },
   "dropbox:b602d8d7575f": {
    "company": "Dropbox",
    "first_seen": "2026-11-12",
@@ -164839,6 +164892,18 @@
    "tier": "experienced",
    "title": "Lead Site Reliability Engineer",
    "url": "https://www.linkedin.com/jobs/view/4486227299"
+  },
+  "empower:d84566acae9e": {
+   "company": "Empower",
+   "first_seen": "2026-12-31",
+   "location": "Greenwood Village, CO",
+   "posted_at": "2026-12-31",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Data Scientist Intern",
+   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/CO-Greenwood-Village/Summer-2027-Intern---Data-Scientist_R0064444"
   },
   "emprise-bank:7a225d3f8805": {
    "checked_at": "2026-11-23",
@@ -231585,6 +231650,19 @@
    "title": "Lead Software Engineer",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804146"
   },
+  "jp-morgan-chase:0a727d4cbe56": {
+   "company": "JP Morgan Chase",
+   "department": "Technology Support",
+   "first_seen": "2026-12-31",
+   "location": "Tampa, FL, United States",
+   "posted_at": "2026-12-31",
+   "role": "qa-test",
+   "source": "oraclecloud",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Technical Support III - QA Automation",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210758571"
+  },
   "jp-morgan-chase:0b14d5fe48df": {
    "company": "JP Morgan Chase",
    "department": "Software Engineering",
@@ -285385,6 +285463,18 @@
    "tier": "experienced",
    "title": "Software Developer Associate",
    "url": "https://www.linkedin.com/jobs/view/4502959371"
+  },
+  "northwestern-mutual:073be34afd40": {
+   "company": "Northwestern Mutual",
+   "first_seen": "2026-12-31",
+   "location": "Milwaukee, WI",
+   "posted_at": "2026-12-31",
+   "role": "data",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Data Engineer 1",
+   "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1"
   },
   "northwestern-mutual:6057bcb9e5e6": {
    "checked_at": "2026-12-28",
@@ -360693,6 +360783,18 @@
    "title": "Security Engineer (Embedded OT)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8593388002?gh_jid=8593388002"
   },
+  "spacex:2f7c66f82331": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-31",
+   "location": "Hawthorne, CA",
+   "posted_at": "2026-12-31",
+   "role": "qa-test",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Integration & Test Engineer (Composites Test)  ",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003873002?gh_jid=9003873002"
+  },
   "spacex:304c06e62939": {
    "company": "SpaceX",
    "first_seen": "2026-12-03",
@@ -361830,6 +361932,18 @@
    "title": "Software Engineer (Starlink Transit)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002"
   },
+  "spacex:542b1bdc51a4": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-31",
+   "location": "Cape Canaveral, FL",
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Fluid Systems Engineer, Production (Starship) ",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9003094002?gh_jid=9003094002"
+  },
   "spacex:544095c92915": {
    "company": "SpaceX",
    "first_seen": "2026-08-20",
@@ -362325,6 +362439,18 @@
    "tier": "experienced",
    "title": "Full Stack Engineer (Application Software)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002"
+  },
+  "spacex:60bc5ce890ac": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-31",
+   "location": "Bastrop, TX",
+   "posted_at": "2026-12-31",
+   "role": "software",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "OT Network Engineer",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004527002?gh_jid=9004527002"
   },
   "spacex:60d4b5c36cf0": {
    "company": "SpaceX",
@@ -366475,6 +366601,18 @@
    "tier": "experienced",
    "title": "Embedded Software Engineer, Laser Mesh Routing (Starlink)",
    "url": "https://boards.greenhouse.io/spacex/jobs/8849599002?gh_jid=8849599002"
+  },
+  "spacex:e13567b536d9": {
+   "company": "SpaceX",
+   "first_seen": "2026-12-31",
+   "location": "Redmond, WA",
+   "posted_at": "2026-12-31",
+   "role": "data",
+   "source": "greenhouse",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Engineer, Ground Network Engineering (Gateway)",
+   "url": "https://boards.greenhouse.io/spacex/jobs/9004109002?gh_jid=9004109002"
   },
   "spacex:e13d9748fbe2": {
    "company": "SpaceX",
@@ -412067,6 +412205,19 @@
    "title": "DevOps Engineer",
    "url": "https://www.linkedin.com/jobs/view/4486444430"
   },
+  "vaco-by-highspring:7b1bef5ec614": {
+   "company": "Vaco by Highspring",
+   "first_seen": "2026-12-31",
+   "location": "Tempe, AZ, USA",
+   "posted_at": "2026-12-30",
+   "role": "security",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Azure Security Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4507511717"
+  },
   "vaco-by-highspring:a23dbe93c884": {
    "checked_at": "2026-12-27",
    "closed_at": "2026-12-27",
@@ -433619,7 +433770,7 @@
   },
   "American Express": {
    "best": 500,
-   "last": 267,
+   "last": 263,
    "last_ok": "2026-12-31"
   },
   "Anduril": {
@@ -433629,7 +433780,7 @@
   },
   "Anthropic": {
    "best": 738,
-   "last": 735,
+   "last": 736,
    "last_ok": "2026-12-31"
   },
   "Anysphere": {
@@ -433699,7 +433850,7 @@
   },
   "Capital One": {
    "best": 171,
-   "last": 139,
+   "last": 140,
    "last_ok": "2026-12-31"
   },
   "Carta": {
@@ -433739,8 +433890,8 @@
    "last_ok": "2026-12-31"
   },
   "Cognition": {
-   "best": 188,
-   "last": 188,
+   "best": 189,
+   "last": 189,
    "last_ok": "2026-12-31"
   },
   "Coinbase": {
@@ -433755,7 +433906,7 @@
   },
   "Databricks": {
    "best": 928,
-   "last": 682,
+   "last": 683,
    "last_ok": "2026-12-31"
   },
   "Datadog": {
@@ -433785,7 +433936,7 @@
   },
   "Dropbox": {
    "best": 93,
-   "last": 87,
+   "last": 88,
    "last_ok": "2026-12-31"
   },
   "Duolingo": {
@@ -433810,7 +433961,7 @@
   },
   "Expedia Group": {
    "best": 134,
-   "last": 75,
+   "last": 73,
    "last_ok": "2026-12-31"
   },
   "Faire": {
@@ -433835,7 +433986,7 @@
   },
   "GM Financial": {
    "best": 132,
-   "last": 117,
+   "last": 118,
    "last_ok": "2026-12-31"
   },
   "General Motors": {
@@ -433895,7 +434046,7 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 431,
+   "last": 435,
    "last_ok": "2026-12-31"
   },
   "Komodo Health": {
@@ -433915,7 +434066,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 108,
+   "last": 128,
    "last_ok": "2026-12-31"
   },
   "Lyft": {
@@ -433955,7 +434106,7 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 431,
+   "last": 427,
    "last_ok": "2026-12-31"
   },
   "NOV": {
@@ -433995,7 +434146,7 @@
   },
   "Okta": {
    "best": 400,
-   "last": 307,
+   "last": 306,
    "last_ok": "2026-12-31"
   },
   "OpenAI": {
@@ -434025,12 +434176,12 @@
   },
   "Peloton": {
    "best": 61,
-   "last": 55,
+   "last": 56,
    "last_ok": "2026-12-31"
   },
   "Perplexity": {
-   "best": 153,
-   "last": 152,
+   "best": 155,
+   "last": 155,
    "last_ok": "2026-12-31"
   },
   "Pinterest": {
@@ -434065,7 +434216,7 @@
   },
   "Robinhood": {
    "best": 219,
-   "last": 216,
+   "last": 214,
    "last_ok": "2026-12-31"
   },
   "Roblox": {
@@ -434080,7 +434231,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 305,
+   "last": 306,
    "last_ok": "2026-12-31"
   },
   "Scale AI": {
@@ -434095,7 +434246,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 2122,
+   "last": 2127,
    "last_ok": "2026-12-31"
   },
   "Snowflake": {
@@ -434110,7 +434261,7 @@
   },
   "SpaceX": {
    "best": 3656,
-   "last": 3652,
+   "last": 3653,
    "last_ok": "2026-12-31"
   },
   "Spotify": {
@@ -434182,7 +434333,7 @@
   },
   "Verizon": {
    "best": 142,
-   "last": 114,
+   "last": 115,
    "last_ok": "2026-12-31"
   },
   "Verkada": {
@@ -434221,6 +434372,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2026-12-31T18:56:50Z",
+ "updated": "2026-12-31T23:52:17Z",
  "version": 1
 }
