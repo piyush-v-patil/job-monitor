@@ -15731,6 +15731,21 @@
    "url": "https://www.amazon.jobs/en/jobs/10619114/software-development-engineer-vendor-funding-applications-vendor-funding",
    "yoe": 2
   },
+  "amazon:062e63af8777": {
+   "company": "Amazon",
+   "department": "Software Development",
+   "employment_type": "Full-time",
+   "first_seen": "2027-01-01",
+   "location": "Seattle, Washington, USA",
+   "posted_at": "2026-12-21",
+   "role": "fullstack",
+   "source": "amazon.jobs",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Full Stack Software Engineer, AWS Data Center Engineering",
+   "url": "https://www.amazon.jobs/en/jobs/10634491/full-stack-software-engineer-aws-data-center-engineering",
+   "yoe": 4
+  },
   "amazon:066f694182d8": {
    "company": "Amazon",
    "department": "Software Development",
@@ -159102,6 +159117,19 @@
    "title": "Software Developer – Front-End",
    "url": "https://www.linkedin.com/jobs/view/4489449145"
   },
+  "echelon-services-llc:90a5ddfea0bf": {
+   "company": "Echelon Services, LLC",
+   "first_seen": "2027-01-01",
+   "location": "Herndon, VA, USA",
+   "posted_at": "2026-12-31",
+   "role": "ml-ai",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "AI Engineer",
+   "url": "https://www.linkedin.com/jobs/view/4505727397"
+  },
   "echo-global-logistics:ade9e0aef199": {
    "company": "Echo Global Logistics",
    "first_seen": "2026-11-11",
@@ -217384,6 +217412,18 @@
    "tier": "intern",
    "title": "AI Foundations Research Intern - Software Engineer",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307"
+  },
+  "ibm:b1bd612c5869": {
+   "company": "IBM",
+   "first_seen": "2027-01-01",
+   "location": "San Jose, CA; Yorktown Heights, NY",
+   "posted_at": "2027-01-01",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI Native Hardware & Software Codesign Intern 🎓",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"
   },
   "ibm:b29ad7ccebc7": {
    "checked_at": "2026-11-25",
@@ -433754,7 +433794,7 @@
   "Abridge": {
    "best": 50,
    "last": 36,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Adobe": {
    "best": 190,
@@ -433764,7 +433804,7 @@
   "Affirm": {
    "best": 246,
    "last": 194,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Airbnb": {
    "best": 218,
@@ -433774,7 +433814,7 @@
   "Airtable": {
    "best": 16,
    "last": 10,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Amazon": {
    "best": 100,
@@ -433783,13 +433823,13 @@
   },
   "American Express": {
    "best": 500,
-   "last": 263,
-   "last_ok": "2026-12-31"
+   "last": 248,
+   "last_ok": "2027-01-01"
   },
   "Anduril": {
    "best": 2651,
    "last": 2637,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Anthropic": {
    "best": 738,
@@ -433809,7 +433849,7 @@
   "Applied Intuition": {
    "best": 336,
    "last": 233,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Applied Materials": {
    "best": 195,
@@ -433819,12 +433859,12 @@
   "Asana": {
    "best": 126,
    "last": 116,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Attentive": {
    "best": 39,
    "last": 35,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Auto-Owners Insurance": {
    "best": 105,
@@ -433833,18 +433873,18 @@
   },
   "Berkshire Hathaway Energy": {
    "best": 199,
-   "last": 195,
-   "last_ok": "2026-12-31"
+   "last": 190,
+   "last_ok": "2027-01-01"
   },
   "Betterment": {
    "best": 32,
    "last": 14,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Block": {
    "best": 231,
    "last": 173,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Boeing": {
    "best": 196,
@@ -433854,7 +433894,7 @@
   "Brex": {
    "best": 299,
    "last": 283,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "CVS Health": {
    "best": 200,
@@ -433863,28 +433903,28 @@
   },
   "Capital One": {
    "best": 171,
-   "last": 140,
-   "last_ok": "2026-12-31"
+   "last": 139,
+   "last_ok": "2027-01-01"
   },
   "Carta": {
    "best": 82,
    "last": 60,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Cerebras": {
    "best": 137,
    "last": 109,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Checkr": {
    "best": 51,
    "last": 31,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Chime": {
    "best": 84,
    "last": 75,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Cisco": {
    "best": 152,
@@ -433900,87 +433940,87 @@
   "Cloudflare": {
    "best": 563,
    "last": 531,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Cognition": {
    "best": 189,
    "last": 189,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Coinbase": {
    "best": 286,
    "last": 211,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "DTCC": {
    "best": 459,
    "last": 366,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Databricks": {
    "best": 928,
    "last": 683,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Datadog": {
    "best": 456,
    "last": 373,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Decagon": {
    "best": 148,
    "last": 86,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Dell Technologies": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Discord": {
    "best": 52,
    "last": 26,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "DoorDash": {
    "best": 475,
-   "last": 393,
-   "last_ok": "2026-12-31"
+   "last": 394,
+   "last_ok": "2027-01-01"
   },
   "Dropbox": {
    "best": 93,
    "last": 88,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Duolingo": {
    "best": 92,
    "last": 61,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Elastic": {
    "best": 430,
-   "last": 294,
-   "last_ok": "2026-12-31"
+   "last": 293,
+   "last_ok": "2027-01-01"
   },
   "ElevenLabs": {
    "best": 256,
-   "last": 66,
-   "last_ok": "2026-12-31"
+   "last": 63,
+   "last_ok": "2027-01-01"
   },
   "Emerson Electric": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Expedia Group": {
    "best": 134,
    "last": 73,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Faire": {
    "best": 82,
    "last": 70,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Fidelity National Information Services": {
    "best": 183,
@@ -433990,17 +434030,17 @@
   "Figma": {
    "best": 165,
    "last": 152,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Flexport": {
    "best": 236,
    "last": 236,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "GM Financial": {
    "best": 132,
    "last": 118,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "General Motors": {
    "best": 199,
@@ -434010,12 +434050,12 @@
   "GitLab": {
    "best": 259,
    "last": 242,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Glean": {
    "best": 137,
    "last": 112,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Google": {
    "best": 100,
@@ -434025,12 +434065,12 @@
   "Gusto": {
    "best": 104,
    "last": 85,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Harvey": {
    "best": 396,
    "last": 324,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Hewlett Packard Enterprise": {
    "best": 200,
@@ -434040,17 +434080,17 @@
   "Honeywell": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "IMC Trading": {
    "best": 176,
    "last": 141,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Instacart": {
    "best": 131,
    "last": 69,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Intel": {
    "best": 173,
@@ -434059,33 +434099,33 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 435,
-   "last_ok": "2026-12-31"
+   "last": 432,
+   "last_ok": "2027-01-01"
   },
   "Komodo Health": {
    "best": 37,
    "last": 21,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Lazard": {
    "best": 137,
    "last": 61,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Linear": {
    "best": 34,
    "last": 31,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 128,
-   "last_ok": "2026-12-31"
+   "last": 70,
+   "last_ok": "2027-01-01"
   },
   "Lyft": {
    "best": 195,
    "last": 155,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Marqeta": {
    "best": 2,
@@ -434100,7 +434140,7 @@
   "Match Group": {
    "best": 81,
    "last": 65,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "McKesson": {
    "best": 194,
@@ -434110,7 +434150,7 @@
   "Mercury": {
    "best": 80,
    "last": 54,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Microsoft": {
    "best": 150,
@@ -434119,18 +434159,18 @@
   },
   "MongoDB": {
    "best": 456,
-   "last": 427,
-   "last_ok": "2026-12-31"
+   "last": 426,
+   "last_ok": "2027-01-01"
   },
   "NOV": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Navy Federal": {
    "best": 189,
-   "last": 114,
-   "last_ok": "2026-12-31"
+   "last": 78,
+   "last_ok": "2027-01-01"
   },
   "Netflix": {
    "best": 10,
@@ -434140,17 +434180,17 @@
   "Nokia": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Notion": {
    "best": 179,
    "last": 174,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Nuro": {
    "best": 111,
    "last": 99,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Nvidia": {
    "best": 197,
@@ -434160,7 +434200,7 @@
   "Okta": {
    "best": 400,
    "last": 306,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "OpenAI": {
    "best": 909,
@@ -434175,37 +434215,37 @@
   "Oracle": {
    "best": 500,
    "last": 500,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "PagerDuty": {
    "best": 61,
    "last": 47,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Palantir": {
    "best": 324,
    "last": 315,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Peloton": {
    "best": 61,
    "last": 56,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Perplexity": {
    "best": 155,
    "last": 155,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Pinterest": {
    "best": 225,
    "last": 135,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Plaid": {
    "best": 149,
    "last": 123,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "RELX": {
    "best": 196,
@@ -434215,67 +434255,67 @@
   "Ramp": {
    "best": 188,
    "last": 175,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Reddit": {
    "best": 183,
    "last": 167,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Replit": {
    "best": 79,
    "last": 31,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Robinhood": {
    "best": 219,
    "last": 214,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Roblox": {
    "best": 277,
    "last": 251,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Salesforce": {
    "best": 178,
    "last": 152,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Samsara": {
    "best": 340,
-   "last": 306,
-   "last_ok": "2026-12-31"
+   "last": 304,
+   "last_ok": "2027-01-01"
   },
   "Scale AI": {
    "best": 228,
    "last": 152,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Sierra": {
    "best": 220,
    "last": 196,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 2127,
-   "last_ok": "2026-12-31"
+   "last": 2108,
+   "last_ok": "2027-01-01"
   },
   "Snowflake": {
    "best": 418,
    "last": 390,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "SoFi": {
    "best": 78,
    "last": 78,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "SpaceX": {
    "best": 3656,
-   "last": 3653,
-   "last_ok": "2026-12-31"
+   "last": 3652,
+   "last_ok": "2027-01-01"
   },
   "Spotify": {
    "best": 110,
@@ -434290,7 +434330,7 @@
   "Suno": {
    "best": 73,
    "last": 43,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Target": {
    "best": 200,
@@ -434321,12 +434361,12 @@
   "Twilio": {
    "best": 154,
    "last": 111,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Two Sigma": {
    "best": 75,
    "last": 65,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Uber": {
    "best": 0,
@@ -434337,22 +434377,22 @@
   "Upstart": {
    "best": 101,
    "last": 55,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Vanta": {
    "best": 112,
    "last": 37,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Verizon": {
    "best": 142,
    "last": 115,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Verkada": {
    "best": 366,
    "last": 366,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Visa": {
    "best": 183,
@@ -434367,7 +434407,7 @@
   "Waymo": {
    "best": 382,
    "last": 292,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "Webflow": {
    "best": 31,
@@ -434377,7 +434417,7 @@
   "Whoop": {
    "best": 173,
    "last": 66,
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "xAI": {
    "best": 312,
@@ -434385,6 +434425,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2027-01-01T00:53:04Z",
+ "updated": "2027-01-01T07:27:21Z",
  "version": 1
 }
