@@ -4448,6 +4448,18 @@
    "title": "Software Engineering Intern - Summer 2027",
    "url": "https://www.linkedin.com/jobs/view/4489644201"
   },
+  "adidas:6d61630d6cad": {
+   "company": "Adidas",
+   "first_seen": "2027-01-01",
+   "location": "Portland, OR",
+   "posted_at": "2027-01-01",
+   "role": "ml-ai",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "AI & Automation Engineering Intern - Software Engineering",
+   "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors"
+  },
   "aditi-consulting:d026d349efa1": {
    "checked_at": "2026-12-12",
    "closed_at": "2026-12-12",
@@ -93439,6 +93451,19 @@
    "tier": "experienced",
    "title": "Agentic AI Engineer",
    "url": "https://www.linkedin.com/jobs/view/4434029303"
+  },
+  "booz-allen-hamilton:179d0a001c23": {
+   "company": "Booz Allen Hamilton",
+   "first_seen": "2027-01-01",
+   "location": "Langley Forest, VA, USA",
+   "posted_at": "2027-01-01",
+   "role": "data",
+   "soft_dedupe": true,
+   "source": "jobspy-linkedin",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Data Scientist",
+   "url": "https://www.linkedin.com/jobs/view/4497287471"
   },
   "booz-allen-hamilton:191a53d38a44": {
    "checked_at": "2026-12-04",
@@ -208568,6 +208593,18 @@
    "title": "HPC Software & Storage Engineering Strategist",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/HPC-Software---Storage-Engineering-Strategist_1216872-2"
   },
+  "hewlett-packard-enterprise:022079dba4a6": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "Andover, Massachusetts, United States of America",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Storage Systems/Software Engineer",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2"
+  },
   "hewlett-packard-enterprise:029badbf7b12": {
    "company": "Hewlett Packard Enterprise",
    "first_seen": "2026-10-09",
@@ -208720,6 +208757,18 @@
    "title": "AI & ML Software Engineer",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Ft-Collins-Colorado-United-States-of-America/AI---ML-Software-Engineer_1215125-3"
   },
+  "hewlett-packard-enterprise:1bb8d5090029": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "Sunnyvale, California, United States of America",
+   "posted_at": "2026-12-24",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer I",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541"
+  },
   "hewlett-packard-enterprise:1bcdfa119f33": {
    "company": "Hewlett Packard Enterprise",
    "first_seen": "2026-11-04",
@@ -208757,6 +208806,18 @@
    "tier": "intern",
    "title": "Systems Software Engineer Intern",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401"
+  },
+  "hewlett-packard-enterprise:1dad6582c312": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "Andover, Massachusetts, United States of America",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Storage Systems/Software Engineer",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2"
   },
   "hewlett-packard-enterprise:215d3e428895": {
    "company": "Hewlett Packard Enterprise",
@@ -208810,6 +208871,18 @@
    "title": "Storage Systems/Software Engineer",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1215479-2"
   },
+  "hewlett-packard-enterprise:2a20b0d8d42c": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "4 Locations",
+   "posted_at": "2026-12-09",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer (OpenSHMEM/MPI)",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Software-Engineer--OpenSHMEM-MPI-_1218629-3"
+  },
   "hewlett-packard-enterprise:2a4fabf94f9c": {
    "company": "Hewlett Packard Enterprise",
    "first_seen": "2026-10-09",
@@ -208830,12 +208903,11 @@
    "location": "Sunnyvale, CA, USA",
    "posted_at": "2026-12-19",
    "role": "software",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "workday",
    "status": "new",
    "tier": "experienced",
    "title": "Software Engineer 2",
-   "url": "https://www.linkedin.com/jobs/view/4503903372"
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1220070-2"
   },
   "hewlett-packard-enterprise:2ba0d09f06e8": {
    "company": "Hewlett Packard Enterprise",
@@ -209526,12 +209598,11 @@
    "location": "Sunnyvale, CA, USA",
    "posted_at": "2026-12-25",
    "role": "software",
-   "soft_dedupe": true,
-   "source": "jobspy-linkedin",
+   "source": "workday",
    "status": "new",
    "tier": "newgrad",
    "title": "Software Engineer I",
-   "url": "https://www.linkedin.com/jobs/view/4506337287"
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543"
   },
   "hewlett-packard-enterprise:8b8f20005ada": {
    "company": "Hewlett Packard Enterprise",
@@ -209801,6 +209872,18 @@
    "tier": "intern",
    "title": "Software Engineer Intern",
    "url": "https://www.linkedin.com/jobs/view/4490603557"
+  },
+  "hewlett-packard-enterprise:ad4ed88b86d9": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "Sunnyvale, California, United States of America",
+   "posted_at": "2026-12-21",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Software Engineer 2",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-2_1210917-2"
   },
   "hewlett-packard-enterprise:ae76401fa8f9": {
    "company": "Hewlett Packard Enterprise",
@@ -210469,6 +210552,18 @@
    "tier": "experienced",
    "title": "System Software Engineer",
    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/System-Software-Engineer_1203998-2"
+  },
+  "hewlett-packard-enterprise:fe8b9103835a": {
+   "company": "Hewlett Packard Enterprise",
+   "first_seen": "2027-01-01",
+   "location": "Herndon, Virginia, United States of America",
+   "posted_at": "2026-12-22",
+   "role": "software",
+   "source": "workday",
+   "status": "new",
+   "tier": "experienced",
+   "title": "Systems Engineer",
+   "url": "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Herndon-Virginia-United-States-of-America/Systems-Engineer_1218432-3"
   },
   "hewlett-packard-enterprise:ff7083600c17": {
    "company": "Hewlett Packard Enterprise",
@@ -268489,6 +268584,7 @@
   "microsoft:a6f546ebc38c": {
    "company": "Microsoft",
    "department": "Site Reliability Engineering",
+   "employer_url": "https://apply.careers.microsoft.com/careers/job/1970393557078045",
    "first_seen": "2026-12-09",
    "location": "Reston, VA, US; Redmond, WA, US; MD,US",
    "posted_at": "2026-12-09",
@@ -278950,6 +279046,18 @@
    "tier": "newgrad",
    "title": "New Grad Software Engineer Interview Day",
    "url": "https://www.linkedin.com/jobs/view/4498752702"
+  },
+  "netjets:ed06308c9d2d": {
+   "company": "NetJets",
+   "first_seen": "2027-01-01",
+   "location": "Columbus, OH",
+   "posted_at": "2026-12-15",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "newgrad",
+   "title": "Software Engineer New Grad",
+   "url": "https://netjets.jobs.hr.cloud.sap/job/Columbus-New-Grad-Software-Engineer-Interview-Day-OH-43219/1386337600/?ats=successfactors"
   },
   "netrolynx-ai:0cf582805dca": {
    "checked_at": "2026-12-06",
@@ -389996,6 +390104,18 @@
    "title": "2026 Software Engineer Technical Intern (Jan and May 2027 hires)",
    "url": "https://www.linkedin.com/jobs/view/4460244469"
   },
+  "the-church-of-jesus-christ-of-latter-day-saints:2291a660ccf2": {
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "first_seen": "2027-01-01",
+   "location": "Riverton, UT; Lehi, UT",
+   "posted_at": "2027-01-01",
+   "role": "software",
+   "source": "simplify-github",
+   "status": "new",
+   "tier": "intern",
+   "title": "Software Engineer Technical Intern",
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280"
+  },
   "the-church-of-jesus-christ-of-latter-day-saints:9c7235f36028": {
    "checked_at": "2026-12-09",
    "closed_at": "2026-12-09",
@@ -433970,12 +434090,12 @@
   },
   "American Express": {
    "best": 500,
-   "last": 248,
+   "last": 247,
    "last_ok": "2027-01-01"
   },
   "Anduril": {
    "best": 2651,
-   "last": 2637,
+   "last": 2638,
    "last_ok": "2027-01-01"
   },
   "Anthropic": {
@@ -434020,7 +434140,7 @@
   },
   "Berkshire Hathaway Energy": {
    "best": 199,
-   "last": 190,
+   "last": 191,
    "last_ok": "2027-01-01"
   },
   "Betterment": {
@@ -434030,7 +434150,7 @@
   },
   "Block": {
    "best": 231,
-   "last": 173,
+   "last": 172,
    "last_ok": "2027-01-01"
   },
   "Boeing": {
@@ -434101,7 +434221,7 @@
   },
   "DTCC": {
    "best": 459,
-   "last": 366,
+   "last": 364,
    "last_ok": "2027-01-01"
   },
   "Databricks": {
@@ -434201,7 +434321,7 @@
   },
   "Glean": {
    "best": 137,
-   "last": 112,
+   "last": 111,
    "last_ok": "2027-01-01"
   },
   "Google": {
@@ -434221,8 +434341,8 @@
   },
   "Hewlett Packard Enterprise": {
    "best": 200,
-   "last": 0,
-   "last_ok": "2026-12-09"
+   "last": 193,
+   "last_ok": "2027-01-01"
   },
   "Honeywell": {
    "best": 500,
@@ -434246,7 +434366,7 @@
   },
   "JP Morgan Chase": {
    "best": 460,
-   "last": 432,
+   "last": 425,
    "last_ok": "2027-01-01"
   },
   "Komodo Health": {
@@ -434266,7 +434386,7 @@
   },
   "LinkedIn (JobSpy)": {
    "best": 1281,
-   "last": 70,
+   "last": 88,
    "last_ok": "2027-01-01"
   },
   "Lyft": {
@@ -434316,7 +434436,7 @@
   },
   "Navy Federal": {
    "best": 189,
-   "last": 78,
+   "last": 79,
    "last_ok": "2027-01-01"
   },
   "Netflix": {
@@ -434386,7 +434506,7 @@
   },
   "Pinterest": {
    "best": 225,
-   "last": 135,
+   "last": 136,
    "last_ok": "2027-01-01"
   },
   "Plaid": {
@@ -434416,7 +434536,7 @@
   },
   "Robinhood": {
    "best": 219,
-   "last": 214,
+   "last": 199,
    "last_ok": "2027-01-01"
   },
   "Roblox": {
@@ -434431,7 +434551,7 @@
   },
   "Samsara": {
    "best": 340,
-   "last": 304,
+   "last": 306,
    "last_ok": "2027-01-01"
   },
   "Scale AI": {
@@ -434446,7 +434566,7 @@
   },
   "Simplify Aggregator": {
    "best": 2489,
-   "last": 2108,
+   "last": 2097,
    "last_ok": "2027-01-01"
   },
   "Snowflake": {
@@ -434572,6 +434692,6 @@
    "last_ok": "2026-11-30"
   }
  },
- "updated": "2027-01-01T11:30:42Z",
+ "updated": "2027-01-01T16:55:35Z",
  "version": 1
 }
